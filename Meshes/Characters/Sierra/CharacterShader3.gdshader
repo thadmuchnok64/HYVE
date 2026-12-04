@@ -1,5 +1,5 @@
 shader_type spatial;
-render_mode blend_mix, depth_draw_opaque, depth_test_default, cull_disabled, diffuse_toon, specular_toon;
+render_mode blend_mix, depth_draw_opaque, depth_test_default, cull_disabled, diffuse_toon, specular_toon, ambient_light_disabled;
 
 
 // Varyings
@@ -15,6 +15,7 @@ uniform float bloodAmount =.7;
 uniform float mouthEyeCutoffMod = .21f; // splits mouth images from eye images
 global uniform vec4 bloodColor;
 global uniform vec4 bloodAccent;
+global uniform float lightProbeIntensity;
 
 uniform bool changeableFaces = false;
 uniform sampler2D faceArray;
@@ -165,13 +166,16 @@ void light() {
 		bool n_out4p0 = impactFrame;
 			float n_in11p1 = 0.01000;
 	float n_in11p2 = 0.01000;
+	//float shine = step(3.5,length(diffuse));
+	diffuse = diffuse*lightProbeIntensity;
+	//diffuse = diffuse + shine;
 		if(abs((n_out4p0 ? 1.0 : 0.0) - n_in11p1) < n_in11p2)
 	{
 		DIFFUSE_LIGHT += vec3(0);	}
 	else if((n_out4p0 ? 1.0 : 0.0) < n_in11p1)
 	{
 
-					DIFFUSE_LIGHT += diffuse;
+		DIFFUSE_LIGHT += diffuse;
 
 
 	}

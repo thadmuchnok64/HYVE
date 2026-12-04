@@ -47,7 +47,7 @@ transform = Transform3D(-4.371139e-08, -0.7485045, 0.6631297, 1, -3.271817e-08, 
 script = ExtResource("3_romi1")
 heldCollectable = ExtResource("4_ml1s4")
 
-[node name="Crowbar" parent="Crowbar" index="0" unique_id=1570130808]
+[node name="Crowbar" parent="Crowbar" index="0" unique_id=1743716423]
 material_override = ExtResource("3_na8v6")
 
 [node name="Area3D" type="Area3D" parent="Crowbar" unique_id=1123787085 node_paths=PackedStringArray("interactable")]
@@ -110,7 +110,7 @@ mesh = ExtResource("12_2ufme")
 [node name="SpotLight3D" type="SpotLight3D" parent="BathroomWest/FakeWindow" unique_id=1488317286]
 transform = Transform3D(0.010000001, 0, 0, 0, -4.371138e-10, 0.010000002, 0, -0.010000002, -4.371138e-10, 0, -0.0019501746, -1.8626451e-09)
 light_color = Color(0.27061334, 0.49556094, 0.65201616, 1)
-light_energy = 1.75
+light_energy = 3.0
 light_bake_mode = 1
 spot_range = 2.356
 spot_attenuation = 1.18
@@ -150,6 +150,10 @@ spot_angle_attenuation = 0.40612686
 [node name="Fluorescent Lamp" parent="BathroomWest" unique_id=292324214 instance=ExtResource("13_d422r")]
 transform = Transform3D(100, 0, 0, 0, -4.3711384e-06, 99.99999, 0, -99.99999, -4.3711384e-06, -2.0635269, 3.989256, -28.205626)
 
+[node name="OmniLight3D" parent="BathroomWest/Fluorescent Lamp" index="0" unique_id=2135986967]
+light_color = Color(0.63869077, 0.5755999, 0.22305968, 1)
+light_energy = 0.5
+
 [node name="Fluorescent Lamp2" type="MeshInstance3D" parent="BathroomWest" unique_id=1102650385]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 1.1694093, 3.989256, -28.205626)
 material_override = ExtResource("7_2w5wg")
@@ -157,8 +161,8 @@ mesh = ExtResource("13_qdefa")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="BathroomWest/Fluorescent Lamp2" unique_id=857324843]
 transform = Transform3D(0.010000001, 0, 0, 0, 0.010000002, -1.110223e-16, 0, 1.110223e-16, 0.010000002, 0, 0, -0.0057214685)
-light_color = Color(0.6047947, 0.49247724, 0.2647636, 1)
-light_energy = 0.8
+light_color = Color(0.63869077, 0.5755999, 0.22305968, 1)
+light_energy = 0.5
 light_bake_mode = 1
 
 [node name="Mens Bathrooms West" type="MeshInstance3D" parent="BathroomWest" unique_id=1346076213]
@@ -247,6 +251,7 @@ mesh = ExtResource("23_83byv")
 shape = SubResource("ConcavePolygonShape3D_bx6c0")
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=875476575]
+interior = true
 environment_mode = 0
 light_data = ExtResource("24_6y7fc")
 
@@ -259,3 +264,4 @@ max_distance = 10.0
 bus = &"Ambience"
 
 [editable path="Crowbar"]
+[editable path="BathroomWest/Fluorescent Lamp"]

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bfigwweefwpdk"]
+
+[ext_resource type="Material" uid="uid://tgd3jnmym0p6" path="res://Materials/Shaders/Light/FakeLightMat.tres" id="1_bv40y"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_674nk"]
+
+[node name="FakeLight" type="Marker3D" unique_id=256416877]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=398192489]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+material_override = ExtResource("1_bv40y")
+mesh = SubResource("SphereMesh_674nk")

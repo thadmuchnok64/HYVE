@@ -200,11 +200,13 @@ debug_color = Color(0.9411765, 0.85882354, 0.6, 1)
 transform = Transform3D(1, 0, 0, 0, -0.7790426, 0.62697095, 0, -0.62697095, -0.7790426, 17.13966, 4.5675206, -10.4507885)
 light_color = Color(0.8186324, 0.20237109, 0.13498515, 1)
 light_energy = 2.0
+light_bake_mode = 1
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=446113873]
 transform = Transform3D(0.880572, 0.2242027, -0.41752377, 0.31013235, 0.39355206, 0.86541, 0.35834467, -0.8915435, 0.2770184, 17.13966, 4.2762613, -14.42263)
-light_color = Color(0.9785817, 0.80665976, 0.737566, 1)
+light_color = Color(0.90787315, 0.7359386, 0.34765062, 1)
 light_energy = 3.0
+light_bake_mode = 1
 spot_angle = 61.94904
 
 [node name="ScrawnyGrunt" parent="." unique_id=604358297 instance=ExtResource("10_4uhwy")]

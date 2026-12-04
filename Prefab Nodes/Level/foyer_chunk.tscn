@@ -21,6 +21,7 @@
 [ext_resource type="Texture2D" uid="uid://fxvy7s6kwkel" path="res://Textures/splatter.png" id="19_ck1pf"]
 [ext_resource type="PackedScene" uid="uid://cgd5ds7sq3rm0" path="res://Prefab Nodes/Decor/Manufactured/Vents/vent_door_segment.tscn" id="20_eg27v"]
 [ext_resource type="PackedScene" uid="uid://dgc2xt7e35v3v" path="res://Prefab Nodes/Decor/Manufactured/Vents/vent_segment.tscn" id="21_bhu1e"]
+[ext_resource type="Material" uid="uid://bey8fugc71e4n" path="res://Materials/Shaders/VFX/DoorwayMat.tres" id="22_bhu1e"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q847i"]
 resource_name = "Glass"
@@ -948,6 +949,8 @@ scale_max = 0.12
 color = Color(0.41995803, 0.61316717, 0.79505175, 1)
 alpha_curve = SubResource("CurveTexture_is6q0")
 
+[sub_resource type="BoxMesh" id="BoxMesh_eg27v"]
+
 [node name="Foyer" type="Node3D" unique_id=1853759377]
 
 [node name="Foyer2" type="Node3D" parent="." unique_id=1853604356]
@@ -1019,7 +1022,7 @@ material_override = ExtResource("6_is6q0")
 mesh = SubResource("ArrayMesh_gm50t")
 
 [node name="Foyer" type="MeshInstance3D" parent="Foyer2" unique_id=1530459414]
-transform = Transform3D(100.000015, 0, 0, 0, -4.3711393e-06, 100, 0, -100.00001, -4.371139e-06, -0.007406175, 0, 0.014957428)
+transform = Transform3D(100.000015, 0, 0, 0, -4.3711393e-06, 100, 0, -100.00001, -4.371139e-06, -0.01788181, 4.7683716e-07, 0.011655331)
 material_override = ExtResource("8_3moxy")
 mesh = ExtResource("8_delvv")
 
@@ -1102,54 +1105,6 @@ transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1
 material_override = ExtResource("4_eo7lt")
 mesh = SubResource("ArrayMesh_j2x1j")
 
-[node name="SpotLight3D2" type="SpotLight3D" parent="Foyer2" unique_id=1699128054]
-transform = Transform3D(0.9246585, -0.36233655, -0.11712839, -0.11992907, -0.56902975, 0.8135246, -0.36141917, -0.73818535, -0.56961274, -0.007750784, 6.106614, 1.0765412)
-light_color = Color(0.79698795, 0.9806014, 1.1688981, 1)
-light_energy = 3.0
-light_indirect_energy = 0.2
-light_volumetric_fog_energy = 1.035
-light_specular = 5.685
-light_bake_mode = 1
-shadow_enabled = true
-spot_range = 26.082762
-spot_angle = 62.478573
-
-[node name="SpotLight3D5" type="SpotLight3D" parent="Foyer2" unique_id=1996685995]
-transform = Transform3D(0.8057008, -0.5356458, -0.25284368, 0.11885835, -0.27197987, 0.9549344, -0.5802749, -0.79944396, -0.15546843, -5.4108157, 5.4955735, 7.200369)
-light_color = Color(0.79698795, 0.9806014, 1.1688981, 1)
-light_energy = 1.1
-light_indirect_energy = 0.2
-light_volumetric_fog_energy = 1.035
-light_specular = 5.685
-light_bake_mode = 1
-shadow_enabled = true
-spot_range = 26.082762
-spot_angle = 33.29
-
-[node name="SpotLight3D4" type="SpotLight3D" parent="Foyer2" unique_id=398814033]
-transform = Transform3D(0.2518571, 0.6643576, -0.7037024, -0.72511417, 0.6111086, 0.31742042, 0.6409192, 0.43031996, 0.6356472, -3.1388893, 4.250064, -1.9485466)
-light_color = Color(0.79698795, 0.9806014, 1.1688981, 1)
-light_energy = 3.73
-light_indirect_energy = 0.2
-light_volumetric_fog_energy = 1.035
-light_specular = 5.685
-light_bake_mode = 1
-shadow_enabled = true
-spot_range = 7.0698314
-spot_angle = 62.478573
-
-[node name="SpotLight3D3" type="SpotLight3D" parent="Foyer2" unique_id=1856344515]
-transform = Transform3D(0.7708559, 0.106273204, -0.62808216, 0.3916692, 0.6985146, 0.5988929, 0.5023707, -0.7076606, 0.49683017, 1.9946284, 4.6325483, 2.2584856)
-light_color = Color(0.79698795, 0.9806014, 1.1688981, 1)
-light_energy = 3.0
-light_indirect_energy = 0.5
-light_volumetric_fog_energy = 1.035
-light_specular = 5.685
-light_bake_mode = 1
-shadow_enabled = true
-spot_range = 16.517866
-spot_angle = 27.872086
-
 [node name="CeilingLight2" parent="Foyer2" unique_id=883501351 instance=ExtResource("11_risvt")]
 transform = Transform3D(-100, 8.74228e-06, -8.742278e-06, 8.7422795e-06, 100, 7.549791e-06, 8.742278e-06, 7.54979e-06, -100, -0.73722863, 6.7853694, -1.529661)
 
@@ -1213,8 +1168,58 @@ transform = Transform3D(0.65386975, 0, -0.7566071, -2.6880087e-15, 1, 4.7824154e
 shape = SubResource("BoxShape3D_vywq4")
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=1189358844]
+interior = true
+environment_mode = 0
 generate_probes_subdiv = 3
 light_data = ExtResource("13_i373o")
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="LightmapGI" unique_id=1699128054]
+transform = Transform3D(0.9246585, -0.3623365, -0.11712835, -0.11992907, -0.5690297, 0.8135246, -0.36141917, -0.7381853, -0.56961274, -0.007750784, 6.106614, 1.0765412)
+light_color = Color(0.34513083, 0.77498734, 1.1689956, 1)
+light_energy = 3.0
+light_indirect_energy = 0.2
+light_volumetric_fog_energy = 1.035
+light_specular = 5.685
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 26.082762
+spot_angle = 62.478573
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="LightmapGI" unique_id=1996685995]
+transform = Transform3D(0.8057008, -0.5356457, -0.25284368, 0.11885835, -0.27197987, 0.9549344, -0.5802749, -0.799444, -0.15546843, -5.4108157, 5.4955735, 7.200369)
+light_color = Color(0.34513083, 0.77498734, 1.1689956, 1)
+light_energy = 1.1
+light_indirect_energy = 0.2
+light_volumetric_fog_energy = 1.035
+light_specular = 5.685
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 26.082762
+spot_angle = 33.29
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="LightmapGI" unique_id=398814033]
+transform = Transform3D(0.2518571, 0.6643576, -0.7037024, -0.72511417, 0.6111086, 0.31742045, 0.6409192, 0.43031994, 0.6356472, -3.1388893, 4.250064, -1.9485466)
+light_color = Color(0.34513083, 0.77498734, 1.1689956, 1)
+light_energy = 3.73
+light_indirect_energy = 0.2
+light_volumetric_fog_energy = 1.035
+light_specular = 5.685
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 7.0698314
+spot_angle = 62.478573
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="LightmapGI" unique_id=1856344515]
+transform = Transform3D(0.7708559, 0.10627319, -0.62808216, 0.3916692, 0.6985145, 0.5988929, 0.5023707, -0.70766056, 0.49683017, 1.9946284, 4.6325483, 2.2584856)
+light_color = Color(0.34513083, 0.77498734, 1.1689956, 1)
+light_energy = 3.0
+light_indirect_energy = 0.5
+light_volumetric_fog_energy = 1.035
+light_specular = 5.685
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 16.517866
+spot_angle = 27.872086
 
 [node name="effects" type="Node3D" parent="." unique_id=775196888]
 
@@ -1239,5 +1244,10 @@ transform = Transform3D(-4.3711393e-06, 100.00001, 1.1920929e-05, 0, -1.1920929e
 
 [node name="VentSegment" parent="." unique_id=1280405715 instance=ExtResource("21_bhu1e")]
 transform = Transform3D(-4.3711393e-06, 100.00001, 1.1920929e-05, 0, -1.1920929e-05, 100.00001, 100.000015, 4.371139e-06, 5.210804e-13, -7.857467, 6.0202007, -9.756971)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=690707597]
+transform = Transform3D(1.3380862, 0, -0.506054, 0, 2.5748086, 0, 1.4510353, 0, 0.46666253, 0.6269009, 0.89638126, -5.6399064)
+material_override = ExtResource("22_bhu1e")
+mesh = SubResource("BoxMesh_eg27v")
 
 [editable path="Foyer2/CeilingLight2"]

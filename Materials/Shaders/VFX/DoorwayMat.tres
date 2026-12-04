@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bey8fugc71e4n"]
+
+[ext_resource type="Shader" uid="uid://bqwmxy4bgxk63" path="res://Materials/Shaders/VFX/Doorway.tres" id="1_h3ar1"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_h3ar1")
+shader_parameter/OuterColor = Color(1, 1, 1, 1)
+shader_parameter/InnerColor = Color(1, 1, 1, 1)

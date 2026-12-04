@@ -1,0 +1,53 @@
+[gd_resource type="VisualShader" format=3 uid="uid://dxcfk3ewovc47"]
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_0mr7b"]
+source = 5
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_0mr7b"]
+function = 18
+
+[sub_resource type="VisualShaderNodeDotProduct" id="VisualShaderNodeDotProduct_x1o4y"]
+output_port_for_preview = 0
+default_input_values = [0, Vector3(1, 1, 1), 1, Vector3(0, 2, 0)]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_7ic6c"]
+input_name = "normal"
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_rnyfo"]
+input_name = "vertex"
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_dco4b"]
+default_input_values = [0, 0.0, 1, 0.5]
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_ixl50"]
+default_input_values = [0, 0.0, 1, 0.5]
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorFunc" id="VisualShaderNodeVectorFunc_w182a"]
+function = 32
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_il7mx"]
+parameter_name = "Texture2DParameter"
+
+[resource]
+flags/depth_test_disabled = true
+nodes/fragment/0/position = Vector2(826.6667, 80)
+nodes/fragment/3/node = SubResource("VisualShaderNodeDotProduct_x1o4y")
+nodes/fragment/3/position = Vector2(-26.666666, 266.66666)
+nodes/fragment/4/node = SubResource("VisualShaderNodeInput_7ic6c")
+nodes/fragment/4/position = Vector2(-680, 360)
+nodes/fragment/5/node = SubResource("VisualShaderNodeInput_rnyfo")
+nodes/fragment/5/position = Vector2(-386.66666, 586.6667)
+nodes/fragment/6/node = SubResource("VisualShaderNodeFloatOp_dco4b")
+nodes/fragment/6/position = Vector2(275.84598, 90.20044)
+nodes/fragment/7/node = SubResource("VisualShaderNodeFloatOp_ixl50")
+nodes/fragment/7/position = Vector2(53.69215, 86.30301)
+nodes/fragment/8/node = SubResource("VisualShaderNodeVectorFunc_w182a")
+nodes/fragment/8/position = Vector2(-373.33334, 186.66667)
+nodes/fragment/9/node = SubResource("VisualShaderNodeTexture2DParameter_il7mx")
+nodes/fragment/9/position = Vector2(-800, -80)
+nodes/fragment/10/node = SubResource("VisualShaderNodeTexture_0mr7b")
+nodes/fragment/10/position = Vector2(-413.33334, -40)
+nodes/fragment/11/node = SubResource("VisualShaderNodeFloatFunc_0mr7b")
+nodes/fragment/11/position = Vector2(520, 106.666664)
+nodes/fragment/connections = PackedInt32Array(5, 0, 3, 1, 3, 0, 7, 0, 7, 0, 6, 0, 4, 0, 8, 0, 9, 0, 10, 2, 10, 0, 3, 0, 6, 0, 11, 0)

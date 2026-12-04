@@ -1256,6 +1256,7 @@ shadow_mesh = SubResource("ArrayMesh_6andr")
 [node name="CultureSection" type="Node3D" unique_id=90287977]
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=766525646]
+environment_mode = 0
 light_data = ExtResource("5_8qap1")
 
 [node name="CeilingLight2" parent="." unique_id=883501351 instance=ExtResource("5_kkshb")]
@@ -1263,7 +1264,7 @@ transform = Transform3D(-100, 8.742277e-06, 1.8189894e-12, 8.7422795e-06, 100, 7
 
 [node name="SpotLight3D" type="SpotLight3D" parent="CeilingLight2" unique_id=1769128004]
 transform = Transform3D(0.009969049, -9.652396e-10, 0.0007861578, -0.0007861578, -3.6469583e-10, 0.009969049, -9.335812e-10, -0.01, -4.3945042e-10, -0.0031829737, -0.012512371, -0.012719259)
-light_color = Color(0.5890018, 0.7746504, 0.79608923, 1)
+light_color = Color(0.49354553, 0.694668, 0.7156393, 1)
 light_energy = 2.942
 light_indirect_energy = 0.625
 light_bake_mode = 1
@@ -1272,6 +1273,7 @@ spot_angle = 63.347507
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="CeilingLight2" unique_id=893801642]
 transform = Transform3D(0.01, -8.742282e-10, 8.742279e-10, -8.7422825e-10, -4.3711357e-10, 0.01, -8.74228e-10, -0.01, -4.3711373e-10, -0.07818657, -0.0125123635, -0.012719259)
+light_color = Color(5.198121e-06, 0.9609844, 0.9690003, 1)
 light_energy = 2.605
 light_indirect_energy = 0.541
 light_bake_mode = 1
@@ -1280,7 +1282,7 @@ spot_angle = 63.347507
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="CeilingLight2" unique_id=94427369]
 transform = Transform3D(0.01, -1.2049707e-09, 8.092491e-10, -1.2049711e-09, -0.0037832556, 0.009256726, -8.092487e-10, -0.009256726, -0.0037832556, -0.1685638, -0.01251233, -0.004394874)
-light_color = Color(0.67058825, 1, 1, 1)
+light_color = Color(0, 0.8775495, 0.88499415, 1)
 light_energy = 0.043
 light_indirect_energy = 0.541
 light_bake_mode = 1
@@ -1289,7 +1291,7 @@ spot_angle = 63.347507
 
 [node name="SpotLight3D4" type="SpotLight3D" parent="CeilingLight2" unique_id=1718610946]
 transform = Transform3D(0.01, -4.6747217e-10, 7.7383755e-10, -4.674723e-10, 0.0046527465, 0.008851664, -7.7383755e-10, -0.008851664, 0.0046527465, -0.1685638, -0.010820381, -0.07981716)
-light_color = Color(0.67058825, 1, 1, 1)
+light_color = Color(0.21820599, 0.89854836, 0.8865056, 1)
 light_energy = 0.043
 light_indirect_energy = 0.541
 light_bake_mode = 1

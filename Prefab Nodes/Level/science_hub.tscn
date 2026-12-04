@@ -1856,7 +1856,7 @@ spot_angle = 41.675602
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="Gizmos" unique_id=188312694]
 transform = Transform3D(0.5132567, -0.77631825, -0.36592016, -3.953922e-08, -0.42636356, 0.9045519, -0.8582352, -0.4642673, -0.21883398, 6.991497, 5.798211, -18.348244)
-light_color = Color(0.5450561, 0.66541326, 0.78244543, 1)
+light_color = Color(0.37786955, 0.5795983, 0.73778576, 1)
 light_energy = 3.0
 light_bake_mode = 1
 spot_range = 8.899038
@@ -1907,8 +1907,8 @@ spot_angle = 83.97
 
 [node name="SpotLight3D9" type="SpotLight3D" parent="Gizmos" unique_id=1917863287]
 transform = Transform3D(0.7674546, -0.49069822, -0.41258746, 0.32163355, -0.26201463, 0.90989006, -0.55458546, -0.8310014, -0.043259367, 7.746074, 5.798211, -14.440012)
-light_color = Color(0.46680892, 0.711941, 0.6173525, 1)
-light_energy = 3.0
+light_color = Color(0.3335284, 0.5532744, 0.46800345, 1)
+light_energy = 4.0
 light_bake_mode = 1
 spot_range = 8.899038
 spot_angle = 49.74533
@@ -2062,6 +2062,8 @@ bus = &"Ambience"
 transform = Transform3D(62.154865, 0, 0, 0, -11.611859, 61.060543, 0, -61.060543, -11.611859, 2.5421379, 2.343495, -16.987932)
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=480882874]
+interior = true
+environment_mode = 0
 light_data = ExtResource("23_f2gbc")
 
 [node name="Hosptital" type="Node3D" parent="." unique_id=1415519176]

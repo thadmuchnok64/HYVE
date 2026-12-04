@@ -126,6 +126,15 @@ public partial class PC_Idle : PCState
 		else
 		{
 			anim.Set($"parameters/{animMetaState}/Transition/transition_request", "stand");
+			if (stateMachine.health > stateMachine.maxHealth / 2f || stateMachine.tracking)
+			{
+				anim.Set($"parameters/{animMetaState}/Hurt/transition_request", "Fine");
+			}
+			else
+			{
+				anim.Set($"parameters/{animMetaState}/Hurt/transition_request", "Hurt");
+
+			}
 
 		}
 		return base.Process(delta);
