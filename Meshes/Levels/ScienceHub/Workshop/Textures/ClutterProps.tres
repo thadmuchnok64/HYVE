@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cyum6w50fhrha"]
+
+[ext_resource type="Shader" uid="uid://itrnkg3h08cb" path="res://Materials/Shaders/BaseSceneShader.tres" id="1_8f0vn"]
+[ext_resource type="Texture2D" uid="uid://5mt23wravk2u" path="res://Meshes/Levels/ScienceHub/Workshop/Textures/ClutterObjects RGB Alpha.png" id="2_8f0vn"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_8f0vn")
+shader_parameter/MainTex2 = ExtResource("2_8f0vn")
+shader_parameter/DepthFade = true
+shader_parameter/EmissiveBoost = 1.0

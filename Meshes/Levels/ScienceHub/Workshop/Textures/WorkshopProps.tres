@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://h2khnb1aoi25"]
+
+[ext_resource type="Shader" uid="uid://itrnkg3h08cb" path="res://Materials/Shaders/BaseSceneShader.tres" id="1_ntqhp"]
+[ext_resource type="Texture2D" uid="uid://mkttw4scciy2" path="res://Meshes/Levels/ScienceHub/Workshop/Textures/WorkshopProps RGB Alpha.png" id="2_ntqhp"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ntqhp")
+shader_parameter/MainTex2 = ExtResource("2_ntqhp")
+shader_parameter/DepthFade = true
+shader_parameter/EmissiveBoost = 1.0
