@@ -121,13 +121,13 @@ light_data = ExtResource("5_0d0xp")
 
 [node name="Hosptital" parent="." unique_id=975569069 instance=ExtResource("1_yr5gn")]
 
-[node name="Brain" parent="Hosptital" index="1" unique_id=1624808532]
+[node name="Brain" parent="Hosptital" index="1" unique_id=1569065527]
 material_override = ExtResource("2_np1yp")
 
-[node name="Cabinents" parent="Hosptital" index="2" unique_id=61983081]
+[node name="Cabinents" parent="Hosptital" index="2" unique_id=1092284137]
 material_override = ExtResource("2_np1yp")
 
-[node name="Gurney" parent="Hosptital" index="4" unique_id=972809687]
+[node name="Gurney" parent="Hosptital" index="4" unique_id=1177178286]
 material_override = ExtResource("2_np1yp")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Hosptital/Gurney" index="0" unique_id=1891580406]
@@ -136,10 +136,10 @@ material_override = ExtResource("2_np1yp")
 transform = Transform3D(1.0000005, 0, 0, 0, 1.0000007, -2.842171e-14, 0, 2.842171e-14, 1.0000007, 0.00036621094, 0, 0.004245607)
 shape = SubResource("BoxShape3D_4uhwy")
 
-[node name="Heart" parent="Hosptital" index="5" unique_id=444197440]
+[node name="Heart" parent="Hosptital" index="5" unique_id=2108109424]
 material_override = ExtResource("2_np1yp")
 
-[node name="Infirmary" parent="Hosptital" index="6" unique_id=66385338]
+[node name="Infirmary" parent="Hosptital" index="6" unique_id=1913173096]
 transform = Transform3D(1.1920929e-05, -100, -1.4901161e-05, -2.9802322e-06, -1.1920929e-05, 99.99999, -100, -5.9604645e-06, 0, 11.940442, 1.0990651, -14.915065)
 material_override = ExtResource("2_w5381")
 
@@ -148,10 +148,10 @@ material_override = ExtResource("2_w5381")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Hosptital/Infirmary/StaticBody3D" unique_id=798607455]
 shape = SubResource("ConcavePolygonShape3D_wiyxw")
 
-[node name="InfirmaryEntrance" parent="Hosptital" index="7" unique_id=1123922132]
+[node name="InfirmaryEntrance" parent="Hosptital" index="7" unique_id=672136499]
 visible = false
 
-[node name="Lungs" parent="Hosptital" index="8" unique_id=1690926959 node_paths=PackedStringArray("playerWarpPosition", "anim", "arrow")]
+[node name="Lungs" parent="Hosptital" index="8" unique_id=182075793 node_paths=PackedStringArray("playerWarpPosition", "anim", "arrow")]
 material_override = ExtResource("2_np1yp")
 script = ExtResource("7_wiyxw")
 playerWarpPosition = NodePath("Pivot")
@@ -166,13 +166,13 @@ transform = Transform3D(1.0000001, 0, 0, 0, -4.3711406e-08, -1.0000001, 0, 1.000
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Hosptital/Lungs" index="1" unique_id=2120950480]
 libraries/ = SubResource("AnimationLibrary_4uhwy")
 
-[node name="OrganStand" parent="Hosptital" index="9" unique_id=1661761932]
+[node name="OrganStand" parent="Hosptital" index="9" unique_id=1250277851]
 material_override = ExtResource("2_np1yp")
 
-[node name="PrescriptionDesk" parent="Hosptital" index="10" unique_id=361961639]
+[node name="PrescriptionDesk" parent="Hosptital" index="10" unique_id=1713441065]
 material_override = ExtResource("2_np1yp")
 
-[node name="PressureTank" parent="Hosptital" index="11" unique_id=187563701]
+[node name="PressureTank" parent="Hosptital" index="11" unique_id=349300741]
 material_override = ExtResource("2_np1yp")
 
 [node name="PressureTankArrow" type="MeshInstance3D" parent="Hosptital/PressureTank" index="0" unique_id=2003561300]
@@ -180,7 +180,7 @@ transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210
 material_override = ExtResource("2_np1yp")
 mesh = SubResource("ArrayMesh_2daxd")
 
-[node name="PressureTankArrow" parent="Hosptital" index="12" unique_id=1432629780]
+[node name="PressureTankArrow" parent="Hosptital" index="12" unique_id=859840008]
 visible = false
 
 [node name="Area3D" type="Area3D" parent="." unique_id=281232609 node_paths=PackedStringArray("interactable")]
@@ -201,12 +201,14 @@ transform = Transform3D(1, 0, 0, 0, -0.7790426, 0.62697095, 0, -0.62697095, -0.7
 light_color = Color(0.8186324, 0.20237109, 0.13498515, 1)
 light_energy = 2.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=446113873]
 transform = Transform3D(0.880572, 0.2242027, -0.41752377, 0.31013235, 0.39355206, 0.86541, 0.35834467, -0.8915435, 0.2770184, 17.13966, 4.2762613, -14.42263)
 light_color = Color(0.90787315, 0.7359386, 0.34765062, 1)
 light_energy = 3.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_angle = 61.94904
 
 [node name="ScrawnyGrunt" parent="." unique_id=604358297 instance=ExtResource("10_4uhwy")]

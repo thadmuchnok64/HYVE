@@ -564,6 +564,7 @@ transform = Transform3D(0.8977279, 0.031114865, -0.43945017, -8.248252e-08, 0.99
 light_color = Color(0.6445696, 0.71220964, 0.79072917, 1)
 light_energy = 8.632
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.0144143
 
 [node name="CeilingLight3" parent="CellRoom" unique_id=902005477 instance=ExtResource("3_gkck1")]
@@ -576,6 +577,7 @@ transform = Transform3D(0.8852916, -0.042668022, 0.46307492, 0.13332334, 0.97726
 light_color = Color(0.6445696, 0.71220964, 0.79072917, 1)
 light_energy = 8.632
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.0144143
 
 [node name="CeilingLight4" parent="CellRoom" unique_id=1343452032 instance=ExtResource("3_gkck1")]
@@ -588,6 +590,7 @@ transform = Transform3D(0.8852916, -0.042668022, 0.46307492, 0.13332334, 0.97726
 light_color = Color(0.6445696, 0.71220964, 0.79072917, 1)
 light_energy = 8.632
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.0144143
 
 [node name="Biology Exhibit Entrance" type="MeshInstance3D" parent="CellRoom" unique_id=474579693]
@@ -720,6 +723,7 @@ transform = Transform3D(1, 0, 0, 0, -0.047821205, 0.99885595, 0, -0.99885595, -0
 light_color = Color(0.43789068, 0.6471972, 0.6754725, 1)
 light_energy = 0.924
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 12.901169
 spot_angle = 72.14059
 
@@ -728,6 +732,7 @@ transform = Transform3D(1, 0, 0, 0, -0.047821205, 0.99885595, 0, -0.99885595, -0
 light_color = Color(0.43789068, 0.6471972, 0.6754725, 1)
 light_energy = 0.924
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 12.901169
 spot_angle = 72.14059
 

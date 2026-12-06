@@ -32,6 +32,7 @@
 [ext_resource type="ArrayMesh" uid="uid://dajpqkxcqxo7o" path="res://Meshes/Levels/ScienceHub/cogItem.tres" id="23_i542l"]
 [ext_resource type="AudioStream" uid="uid://darx8hqv47uik" path="res://Sound/SFX/GizmoSFX/MetalLatch.wav" id="23_ifc1a"]
 [ext_resource type="Material" uid="uid://llhm83xbxqow" path="res://Meshes/Levels/ScienceHub/Infirmary/InfirmaryMat.tres" id="24_wmcgd"]
+[ext_resource type="PackedScene" uid="uid://bfigwweefwpdk" path="res://Prefab Nodes/Experimental/fake_light.tscn" id="25_px4uv"]
 [ext_resource type="PackedScene" uid="uid://dxl4e1f080g55" path="res://Prefab Nodes/Decor/Manufactured/fluorescent_lamp.tscn" id="27_i542l"]
 [ext_resource type="Environment" uid="uid://msnupmdjwrrn" path="res://Enviorments/WebbiesWorldEnv.tres" id="27_q0tp6"]
 
@@ -1266,6 +1267,8 @@ shadow_mesh = SubResource("ArrayMesh_nv2m8")
 [sub_resource type="BoxShape3D" id="BoxShape3D_l3dvi"]
 size = Vector3(1.5529175, 0.97436523, 0.79589844)
 
+[sub_resource type="SphereMesh" id="SphereMesh_l3dvi"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_yticp"]
 size = Vector3(6.39917, 0.26745605, 1.6421204)
 
@@ -1451,7 +1454,7 @@ data = PackedVector3Array(0.0036, 0.0128999995, 0.0185, 0.0036, 0.0128999995, 0.
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.935, 1.004, -0.788)
 
 [node name="ScienceCeiling" type="MeshInstance3D" parent="ScienceHub" unique_id=1493695237]
-transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 0.00010037422, 0.00048685074, 4.4107437e-05)
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 0.0146029, -0.025129795, -0.0044305325)
 mesh = SubResource("ArrayMesh_4ov8o")
 
 [node name="Bathroom Sign" type="MeshInstance3D" parent="ScienceHub" unique_id=806165094]
@@ -1573,7 +1576,7 @@ transform = Transform3D(-4.371139e-08, -0.7485045, 0.6631297, 1, -3.271817e-08, 
 script = ExtResource("8_y8edc")
 note = ExtResource("9_x0owy")
 
-[node name="Crowbar" parent="ScienceHub/Crowbar" index="0" unique_id=1743716423]
+[node name="Crowbar" parent="ScienceHub/Crowbar" index="0" unique_id=1313766783]
 material_override = ExtResource("10_efecf")
 
 [node name="Area3D" type="Area3D" parent="ScienceHub/Crowbar" unique_id=1333049203 node_paths=PackedStringArray("interactable")]
@@ -1593,7 +1596,7 @@ transform = Transform3D(-4.371139e-08, -0.7485045, 0.6631297, 1, -3.271817e-08, 
 script = ExtResource("8_y8edc")
 note = ExtResource("12_xuvwy")
 
-[node name="Crowbar" parent="ScienceHub/Crowbar2" index="0" unique_id=1743716423]
+[node name="Crowbar" parent="ScienceHub/Crowbar2" index="0" unique_id=1313766783]
 material_override = ExtResource("10_efecf")
 
 [node name="Area3D" type="Area3D" parent="ScienceHub/Crowbar2" unique_id=2070788045 node_paths=PackedStringArray("interactable")]
@@ -1613,7 +1616,7 @@ transform = Transform3D(-4.371139e-08, -0.7485045, 0.6631297, 1, -3.271817e-08, 
 script = ExtResource("8_y8edc")
 note = ExtResource("13_2a024")
 
-[node name="Crowbar" parent="ScienceHub/Crowbar3" index="0" unique_id=1743716423]
+[node name="Crowbar" parent="ScienceHub/Crowbar3" index="0" unique_id=1313766783]
 material_override = ExtResource("10_efecf")
 
 [node name="Area3D" type="Area3D" parent="ScienceHub/Crowbar3" unique_id=1227128166 node_paths=PackedStringArray("interactable")]
@@ -1762,7 +1765,7 @@ script = ExtResource("21_602me")
 heldCollectable = ExtResource("22_602me")
 soundOnCollect = ExtResource("7_hpfbv")
 
-[node name="Crowbar" parent="ScienceHub/Cogwheel" index="0" unique_id=1743716423]
+[node name="Crowbar" parent="ScienceHub/Cogwheel" index="0" unique_id=1313766783]
 transform = Transform3D(-4.371139e-06, -99.99999, 9.094947e-13, -1.1920931e-05, 9.094947e-13, 99.99999, -100, 4.3711384e-06, -1.1920929e-05, -1.2945538, 0.5733309, -0.048391093)
 material_override = ExtResource("6_03jnw")
 mesh = ExtResource("23_i542l")
@@ -1777,6 +1780,14 @@ interactable = NodePath("..")
 transform = Transform3D(1, 8.941059e-13, -4.4719518e-13, 0, 1, 0, 0, 0, 1, -0.33145142, 0.5343056, 1.9073486e-06)
 shape = SubResource("BoxShape3D_l3dvi")
 debug_color = Color(0.45031464, 1, 0.48679012, 1)
+
+[node name="FakeLight" parent="ScienceHub" unique_id=256416877 instance=ExtResource("25_px4uv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 3.4304132, 1.2119966, -26.683004)
+visible = false
+
+[node name="MeshInstance3D" parent="ScienceHub/FakeLight" index="0" unique_id=398192489]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.066157, 0.028904915, 0.028381348)
+mesh = SubResource("SphereMesh_l3dvi")
 
 [node name="Gizmos" type="Node3D" parent="." unique_id=1430527195]
 
@@ -1795,17 +1806,19 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.14093018)
 shape = SubResource("BoxShape3D_pneyf")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Gizmos" unique_id=636636]
-transform = Transform3D(-3.090862e-08, -0.7071068, 0.7071068, -3.090862e-08, 0.7071068, 0.7071068, -1, 0, -4.3711392e-08, 6.913646, 4.7592545, -26.708063)
+transform = Transform3D(-3.090862e-08, -0.7071068, 0.7071068, -3.090862e-08, 0.7071068, 0.7071068, -1, 0, -4.3711392e-08, 7.124813, 6.034426, -27.45959)
+layers = 2
 light_color = Color(0.8445484, 0.66203076, 0.71762013, 1)
-light_energy = 2.0
-light_bake_mode = 1
-spot_range = 7.417763
+light_energy = 0.822
+light_cull_mask = 4293918723
+spot_range = 12.284551
 
 [node name="SpotLight3D7" type="SpotLight3D" parent="Gizmos" unique_id=552210708]
 transform = Transform3D(2.4705056e-09, -0.9984016, -0.05651857, -4.364152e-08, -0.05651857, 0.9984016, -1, -4.440892e-16, -4.3711392e-08, 1.9730136, 7.683675, -33.872528)
 light_color = Color(0.83071005, 0.6930643, 0.53227985, 1)
 light_energy = 2.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 16.767893
 
 [node name="SpotLight3D11" type="SpotLight3D" parent="Gizmos" unique_id=614746713]
@@ -1814,6 +1827,7 @@ light_color = Color(0.8754569, 0.685506, 0.36766648, 1)
 light_energy = 6.0
 light_indirect_energy = 1.2
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 23.956816
 
 [node name="SpotLight3D15" type="SpotLight3D" parent="Gizmos" unique_id=1288401105]
@@ -1822,6 +1836,7 @@ light_color = Color(0.8754569, 0.685506, 0.36766648, 1)
 light_energy = 6.0
 light_indirect_energy = 1.2
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 23.956816
 
 [node name="SpotLight3D8" type="SpotLight3D" parent="Gizmos" unique_id=1871675336]
@@ -1829,6 +1844,7 @@ transform = Transform3D(1.866109e-08, -0.9042912, -0.426916, -3.9527826e-08, -0.
 light_color = Color(0.8048653, 0.6508726, 0.89346516, 1)
 light_energy = 4.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 16.767893
 
 [node name="SpotLight3D16" type="SpotLight3D" parent="Gizmos" unique_id=348300026]
@@ -1836,6 +1852,7 @@ transform = Transform3D(1.8661092e-08, -0.23339441, -0.9723821, -3.952783e-08, -
 light_color = Color(0.8563856, 0.6278746, 0.8694, 1)
 light_energy = 3.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 16.767893
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="Gizmos" unique_id=643326890]
@@ -1843,6 +1860,7 @@ transform = Transform3D(-4.5857753e-09, -0.99448174, 0.104910314, -4.3470177e-08
 light_color = Color(0.5450561, 0.66541326, 0.78244543, 1)
 light_energy = 3.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 10.6801815
 spot_angle = 41.675602
 
@@ -1851,6 +1869,7 @@ transform = Transform3D(-0.36310294, -0.33173272, 0.87069505, -0.08372878, 0.942
 light_color = Color(0.9040423, 0.4882794, 0.74344915, 1)
 light_energy = 3.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 6.973019
 spot_angle = 41.675602
 
@@ -1859,6 +1878,7 @@ transform = Transform3D(0.5132567, -0.77631825, -0.36592016, -3.953922e-08, -0.4
 light_color = Color(0.37786955, 0.5795983, 0.73778576, 1)
 light_energy = 3.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 8.899038
 spot_angle = 49.74533
 
@@ -1867,6 +1887,7 @@ transform = Transform3D(-4.5857753e-09, -0.99448174, 0.104910314, -4.3470177e-08
 light_color = Color(0.5450561, 0.66541326, 0.78244543, 1)
 light_energy = 3.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 8.899038
 spot_angle = 49.74533
 
@@ -1875,6 +1896,7 @@ transform = Transform3D(0.30327973, -0.8818177, -0.36113602, 0.3216336, -0.26201
 light_color = Color(0.5450561, 0.66541326, 0.78244543, 1)
 light_energy = 3.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 8.899038
 spot_angle = 49.74533
 
@@ -1883,6 +1905,7 @@ transform = Transform3D(0.58276427, -0.8125746, 0.010424558, -0.006693706, 0.008
 light_color = Color(0.91042984, 0.87666684, 0.7500412, 1)
 light_energy = 4.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 shadow_enabled = true
 spot_range = 3.4007466
 spot_angle = 83.97
@@ -1892,6 +1915,7 @@ transform = Transform3D(0.5827642, -0.81257445, 0.010424556, -0.006693705, 0.008
 light_color = Color(0.91042984, 0.87666684, 0.7500412, 1)
 light_energy = 4.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 shadow_enabled = true
 spot_range = 3.4007466
 spot_angle = 83.97
@@ -1901,6 +1925,7 @@ transform = Transform3D(0.5827642, -0.81257445, 0.010424556, -0.006693705, 0.008
 light_color = Color(0.91042984, 0.87666684, 0.7500412, 1)
 light_energy = 4.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 shadow_enabled = true
 spot_range = 3.4007466
 spot_angle = 83.97
@@ -1910,6 +1935,7 @@ transform = Transform3D(0.7674546, -0.49069822, -0.41258746, 0.32163355, -0.2620
 light_color = Color(0.3335284, 0.5532744, 0.46800345, 1)
 light_energy = 4.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 8.899038
 spot_angle = 49.74533
 
@@ -1918,6 +1944,7 @@ transform = Transform3D(0.059916183, -0.39198142, 0.91801995, -0.8060126, 0.5235
 light_color = Color(0.6895461, 0.6289703, 0.7038583, 1)
 light_energy = 3.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 8.899038
 spot_angle = 49.74533
 
@@ -1964,8 +1991,8 @@ missingGear = NodePath("Node3D/Cogwheel3")
 
 [node name="BigHamsterWheel2" type="MeshInstance3D" parent="Gizmos/RigidBody3D" unique_id=1534380209]
 transform = Transform3D(-4.371139e-06, -100, 0, 100, -4.371139e-06, 0, 0, 0, 100, 0, 0, 0)
+layers = 2
 material_override = ExtResource("6_03jnw")
-gi_mode = 2
 mesh = ExtResource("6_qrf1v")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Gizmos/RigidBody3D" unique_id=1269989613]
@@ -2061,11 +2088,6 @@ bus = &"Ambience"
 [node name="Keypad" parent="." unique_id=1987995785 instance=ExtResource("20_b3rw6")]
 transform = Transform3D(62.154865, 0, 0, 0, -11.611859, 61.060543, 0, -61.060543, -11.611859, 2.5421379, 2.343495, -16.987932)
 
-[node name="LightmapGI" type="LightmapGI" parent="." unique_id=480882874]
-interior = true
-environment_mode = 0
-light_data = ExtResource("23_f2gbc")
-
 [node name="Hosptital" type="Node3D" parent="." unique_id=1415519176]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00033330917, -0.0005874634, -0.0007352829)
 
@@ -2089,13 +2111,18 @@ transform = Transform3D(-4.3711393e-06, 1.1920929e-05, -100.00001, 100.000015, 5
 transform = Transform3D(-1.6420291e-13, -100.00001, -7.5497896e-06, 100.00003, 5.210804e-13, -4.3711393e-06, 4.3711393e-06, -7.5497896e-06, 100.00001, 1.1711278, 5.368888, -31.191944)
 
 [node name="OmniLight3D" parent="Fluorescent Lamp3" index="0" unique_id=2135986967]
-transform = Transform3D(0.009999997, -3.552714e-17, 8.326673e-17, -3.3087225e-24, 0.01, -1.6653345e-16, 2.7755576e-17, 1.6653345e-16, 0.01, 0, 9.313226e-10, -0.013913482)
+transform = Transform3D(1, 3.308723e-22, -2.7755576e-15, -3.3087235e-22, 1, -1.6653345e-14, 2.7755576e-15, 1.6653345e-14, 1, 0, 9.313226e-10, -0.013913482)
 light_color = Color(0.7725696, 0.6461977, 0.38862178, 1)
 light_energy = 4.0
 omni_range = 7.0500956
 
 [node name="Fluorescent Lamp2" parent="." unique_id=691281978 instance=ExtResource("27_i542l")]
 transform = Transform3D(-4.3711393e-06, 1.1920929e-05, -100.00001, 100.000015, 5.210804e-13, -4.371139e-06, 0, -100.00001, -1.1920929e-05, 3.21247, 5.368888, -25.62048)
+
+[node name="LightmapGI" type="LightmapGI" parent="." unique_id=123908385]
+interior = true
+environment_mode = 0
+light_data = ExtResource("23_f2gbc")
 
 [connection signal="body_entered" from="Gizmos/RigidBody3D/Area3D" to="Gizmos/RigidBody3D" method="BodyEntered"]
 [connection signal="body_exited" from="Gizmos/RigidBody3D/Area3D" to="Gizmos/RigidBody3D" method="BodyExited"]
@@ -2104,4 +2131,5 @@ transform = Transform3D(-4.3711393e-06, 1.1920929e-05, -100.00001, 100.000015, 5
 [editable path="ScienceHub/Crowbar2"]
 [editable path="ScienceHub/Crowbar3"]
 [editable path="ScienceHub/Cogwheel"]
+[editable path="ScienceHub/FakeLight"]
 [editable path="Fluorescent Lamp3"]

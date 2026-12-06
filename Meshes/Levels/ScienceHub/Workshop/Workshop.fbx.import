@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://crh6nmnejtai5"
+uid="uid://c8dfljbhalltr"
 path="res://.godot/imported/Workshop.fbx-d5eef4c15cc0dea54df1b48caa83f822.scn"
 
 [deps]
@@ -37,7 +37,19 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"meshes": {
+"Cube_226": {
+"generate/lightmap_uv": 1,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Meshes/Levels/ScienceHub/Workshop/WorkshopMain.res",
+"save_to_file/path": "uid://1ge7u3ro5qxj"
+}
+}
+}
 fbx/importer=0
 fbx/allow_geometry_helper_nodes=false
 fbx/embedded_image_handling=1

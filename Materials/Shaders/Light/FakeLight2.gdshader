@@ -6,6 +6,8 @@ uniform sampler2D normal_roughness_texture : hint_normal_roughness_texture, filt
 varying vec3 vertex_local;
 uniform sampler2D lightNoise;
 uniform vec3 lightColor;
+uniform float lengthMod = 1.5;
+uniform float globalAlphaMod = 1.0;
 
 void vertex() {
 	// Called for every vertex the material is visible on.
@@ -38,14 +40,14 @@ void fragment() {
 	float noise = texture(lightNoise,SCREEN_UV).r/.05f;
     vec3 world_pos = get_world_position(SCREEN_UV, depth, INV_PROJECTION_MATRIX, INV_VIEW_MATRIX);
 	
-	float alph = (1.0-dot(normal_ws,normalize(rawDis)))*0.5 + 0.5;
+	float alph = (1.0-dot(normal_ws,rawDis))*0.5 + 0.5;
 	float lerpVal = length(world_pos - NODE_POSITION_WORLD);
-	float a = mix(1,0,lerpVal/1.5);
+	float a = mix(1,0,lerpVal/lengthMod);
 	alph = clamp((alph*a)-.002*noise,0.0,1.0);
 	alph = floor(alph*9.0)/3.0;
 	alph = clamp(alph,0.0,0.5);
 	ALBEDO = lightColor;
-	ALPHA = alph;
+	ALPHA = alph * globalAlphaMod;
 }
 
 //void light() {

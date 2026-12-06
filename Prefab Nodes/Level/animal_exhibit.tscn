@@ -1495,7 +1495,7 @@ size = Vector3(1.5529175, 0.97436523, 0.79589844)
 [node name="AnimalExhibit" parent="." unique_id=1264057686 instance=ExtResource("1_hfh5m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.52, -0.975, 1.29)
 
-[node name="AnimalExhibit" parent="AnimalExhibit" index="0" unique_id=1444315658]
+[node name="AnimalExhibit" parent="AnimalExhibit" index="0" unique_id=1762752952]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -16.836288, 1.5773811, -28.795002)
 material_override = ExtResource("2_2bwrv")
 
@@ -1504,10 +1504,10 @@ material_override = ExtResource("2_2bwrv")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="AnimalExhibit/AnimalExhibit/StaticBody3D" unique_id=1568792806]
 shape = SubResource("ConcavePolygonShape3D_hfh5m")
 
-[node name="Ball" parent="AnimalExhibit" index="1" unique_id=65846569]
+[node name="Ball" parent="AnimalExhibit" index="1" unique_id=1848296472]
 material_override = SubResource("StandardMaterial3D_jek6q")
 
-[node name="BigTires" parent="AnimalExhibit" index="2" unique_id=1992884020]
+[node name="BigTires" parent="AnimalExhibit" index="2" unique_id=453693650]
 material_override = SubResource("StandardMaterial3D_jek6q")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="AnimalExhibit/BigTires" index="0" unique_id=1533851316]
@@ -1516,14 +1516,14 @@ material_override = SubResource("StandardMaterial3D_jek6q")
 transform = Transform3D(0.010000002, 0, 0, 0, -4.3711434e-10, 0.010000007, 0, -0.010000007, -4.3711434e-10, 0, 0, 0.008702397)
 shape = SubResource("CylinderShape3D_2x5lp")
 
-[node name="Bunny" parent="AnimalExhibit" index="3" unique_id=1705762026]
+[node name="Bunny" parent="AnimalExhibit" index="3" unique_id=1766357414]
 material_override = ExtResource("4_oc8kl")
 
-[node name="Cube_014" parent="AnimalExhibit" index="4" unique_id=590450572]
+[node name="Cube_014" parent="AnimalExhibit" index="4" unique_id=1775577239]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -14.0002, 3.8037467, -20.8541)
 material_override = SubResource("StandardMaterial3D_y1m12")
 
-[node name="ElephantSlide" parent="AnimalExhibit" index="5" unique_id=2110563193]
+[node name="ElephantSlide" parent="AnimalExhibit" index="5" unique_id=952338351]
 material_override = ExtResource("4_oc8kl")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="AnimalExhibit/ElephantSlide" index="0" unique_id=685870037]
@@ -1531,7 +1531,7 @@ material_override = ExtResource("4_oc8kl")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="AnimalExhibit/ElephantSlide/StaticBody3D" unique_id=1291924641]
 shape = SubResource("ConvexPolygonShape3D_2x5lp")
 
-[node name="JungleGym" parent="AnimalExhibit" index="6" unique_id=1448196618 node_paths=PackedStringArray("barPivotParent")]
+[node name="JungleGym" parent="AnimalExhibit" index="6" unique_id=16790973 node_paths=PackedStringArray("barPivotParent")]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -21.476728, 1.4457768, -17.811764)
 material_override = ExtResource("4_oc8kl")
 script = ExtResource("2_kvx52")
@@ -1640,7 +1640,7 @@ transform = Transform3D(-8.4703295e-22, 1.0000001, -4.3711392e-08, -4.3711378e-0
 light_color = Color(0.38170046, 0.86017156, 0.9232404, 1)
 light_energy = 2.0
 
-[node name="LongJungleBars" parent="AnimalExhibit" index="7" unique_id=575669439 node_paths=PackedStringArray("barPivotParent")]
+[node name="LongJungleBars" parent="AnimalExhibit" index="7" unique_id=439029756 node_paths=PackedStringArray("barPivotParent")]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -14.00021, 3.7889776, -20.854055)
 material_override = ExtResource("4_oc8kl")
 script = ExtResource("2_kvx52")
@@ -1753,36 +1753,36 @@ transform = Transform3D(0.010000003, 0, 0, 0, 0.010000007, -2.9531932e-14, 0, 2.
 shape = SubResource("BoxShape3D_kvx52")
 debug_color = Color(1, 0.80859524, 0.39436868, 1)
 
-[node name="MechanicalPress" parent="AnimalExhibit" index="8" unique_id=1949008284]
+[node name="MechanicalPress" parent="AnimalExhibit" index="8" unique_id=1107827001]
 material_override = SubResource("StandardMaterial3D_jek6q")
 
-[node name="MonkeyClamps" parent="AnimalExhibit" index="9" unique_id=1929357478]
+[node name="MonkeyClamps" parent="AnimalExhibit" index="9" unique_id=1159994726]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -13.347354, 4.972523, -18.836065)
 material_override = ExtResource("2_2bwrv")
 
-[node name="PuzzlePieceFloor" parent="AnimalExhibit" index="10" unique_id=373618835]
+[node name="PuzzlePieceFloor" parent="AnimalExhibit" index="10" unique_id=25548589]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -20.755737, 1.2286835, -17.162128)
 material_override = ExtResource("2_2bwrv")
 
-[node name="Sand" parent="AnimalExhibit" index="11" unique_id=118801868]
+[node name="Sand" parent="AnimalExhibit" index="11" unique_id=1860891783]
 material_override = ExtResource("4_oc8kl")
 
-[node name="SandBox" parent="AnimalExhibit" index="12" unique_id=1959154831]
+[node name="SandBox" parent="AnimalExhibit" index="12" unique_id=1523260703]
 material_override = ExtResource("4_oc8kl")
 
-[node name="ToyCube1" parent="AnimalExhibit" index="14" unique_id=133207723]
+[node name="ToyCube1" parent="AnimalExhibit" index="14" unique_id=1369145933]
 material_override = SubResource("StandardMaterial3D_jek6q")
 
-[node name="ToyCube2" parent="AnimalExhibit" index="15" unique_id=1097424514]
+[node name="ToyCube2" parent="AnimalExhibit" index="15" unique_id=1685172268]
 material_override = SubResource("StandardMaterial3D_jek6q")
 
-[node name="ToyCube3" parent="AnimalExhibit" index="16" unique_id=1811762612]
+[node name="ToyCube3" parent="AnimalExhibit" index="16" unique_id=1867880337]
 material_override = SubResource("StandardMaterial3D_jek6q")
 
-[node name="trex head bottom" parent="AnimalExhibit" index="17" unique_id=1373048871]
+[node name="trex head bottom" parent="AnimalExhibit" index="17" unique_id=62855143]
 material_override = SubResource("StandardMaterial3D_jek6q")
 
-[node name="trex head top" parent="AnimalExhibit" index="18" unique_id=283214095]
+[node name="trex head top" parent="AnimalExhibit" index="18" unique_id=1418777921]
 material_override = SubResource("StandardMaterial3D_jek6q")
 
 [node name="Cutscene" type="Node3D" parent="AnimalExhibit" unique_id=426399970 node_paths=PackedStringArray("anim", "animPlayer", "cutsceneCam", "characterPivot", "sierraCutscenePivot")]
@@ -1997,7 +1997,7 @@ max_distance = 25.0
 [node name="Charlie" parent="AnimalExhibit/Cutscene" unique_id=1405375955 instance=ExtResource("11_wemvu")]
 transform = Transform3D(-0.911396, 0, 0.41153026, 0, 1, 0, -0.41153026, 0, -0.911396, 1.1529865, 0.037311196, 7.8311396)
 
-[node name="Skeleton3D" parent="AnimalExhibit/Cutscene/Charlie/root" parent_id_path=PackedInt32Array(1405375955, 185169967) index="0" unique_id=1889874547]
+[node name="Skeleton3D" parent="AnimalExhibit/Cutscene/Charlie/root" parent_id_path=PackedInt32Array(1405375955, 1836030000) index="0" unique_id=423884332]
 bones/0/position = Vector3(-0.16522297, 0.1490132, 1.7559457)
 bones/0/rotation = Quaternion(-0.022662275, 0.7025401, -0.7109266, 0.022522822)
 bones/1/position = Vector3(-1.502037e-07, 0.10087047, -0.019410338)
@@ -2157,7 +2157,7 @@ bones/52/position = Vector3(-0.17228967, 0.015717205, 0.017247593)
 bones/52/rotation = Quaternion(-0.754756, -0.13832238, 0.09748737, 0.6338032)
 bones/52/scale = Vector3(1, 1, 0.99999994)
 
-[node name="Guy" parent="AnimalExhibit/Cutscene/Charlie/root/Skeleton3D" index="0" unique_id=712148379]
+[node name="Guy" parent="AnimalExhibit/Cutscene/Charlie/root/Skeleton3D" index="0" unique_id=884514299]
 layers = 16
 material_override = ExtResource("16_kivvc")
 gi_mode = 2
@@ -2178,7 +2178,7 @@ bone_idx = 28
 [node name="Katana" parent="AnimalExhibit/Cutscene/Charlie/root/Skeleton3D/BoneAttachment3D2" unique_id=1945516965 instance=ExtResource("16_2am1e")]
 transform = Transform3D(0.3121366, 0.039364267, -0.94922084, -0.9500362, 0.011801887, -0.31191516, -0.0010757134, 0.9991553, 0.04108127, 0.07560072, 0.06381603, -0.029591423)
 
-[node name="Katana" parent="AnimalExhibit/Cutscene/Charlie/root/Skeleton3D/BoneAttachment3D2/Katana" index="0" unique_id=928530378]
+[node name="Katana" parent="AnimalExhibit/Cutscene/Charlie/root/Skeleton3D/BoneAttachment3D2/Katana" index="0" unique_id=1160136627]
 transform = Transform3D(100, 0, 0, 0, 99.99999, 0, 0, 0, 99.99999, 0, 0, 0)
 visible = false
 material_override = ExtResource("16_kivvc")
@@ -2194,6 +2194,7 @@ transform = Transform3D(4.371138e-06, 8.742276e-06, -100, -7.5497883e-06, 100, 8
 transform = Transform3D(0.98877156, 0.021564405, -0.14787112, 0.1443302, 0.11862595, 0.9823934, 0.03872608, -0.9927048, 0.114181556, -25.501955, 3.055565, -16.614756)
 light_energy = 0.613
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.2469187
 spot_angle = 52.85224
 
@@ -2202,6 +2203,7 @@ transform = Transform3D(0.9470143, -0.18597794, -0.26187062, 0.31884843, 0.64264
 light_color = Color(0.93759155, 0.039399352, 0.19408804, 1)
 light_energy = 4.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.2469187
 spot_angle = 52.85224
 
@@ -2210,6 +2212,7 @@ transform = Transform3D(0.9843084, 0.17438838, -0.026936129, -0.0050397366, 0.18
 light_color = Color(0.34445837, 0.531877, 0.64384526, 1)
 light_energy = 4.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.2469187
 spot_angle = 52.85224
 
@@ -2218,6 +2221,7 @@ transform = Transform3D(0.605033, -0.27808172, 0.74606013, -0.795731, -0.2433613
 light_color = Color(0.34445837, 0.531877, 0.64384526, 1)
 light_energy = 0.524
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.2469187
 spot_angle = 52.85224
 
@@ -2226,6 +2230,7 @@ transform = Transform3D(0.9843084, 0.17438838, -0.026936129, -0.0050397366, 0.18
 light_color = Color(0.34445837, 0.531877, 0.64384526, 1)
 light_energy = 4.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.2469187
 spot_angle = 52.85224
 
@@ -2234,6 +2239,7 @@ transform = Transform3D(0.50403917, 0.5768616, 0.64278716, -0.8151165, 0.0716760
 light_color = Color(0.85040605, 0.2774463, 0.27878752, 1)
 light_energy = 5.0
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.2469187
 spot_angle = 52.85224
 
@@ -2242,6 +2248,7 @@ transform = Transform3D(-0.10429272, 0.9938218, -0.03796481, 0.9720343, 0.109933
 light_color = Color(0.85040605, 0.2774463, 0.27878752, 1)
 light_energy = 1.92
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.2469187
 spot_angle = 28.459707
 
@@ -2250,6 +2257,7 @@ transform = Transform3D(-0.11858619, 0.9253386, 0.3601195, -0.049005374, -0.3676
 light_color = Color(0.96386784, 0.5331284, 0.5072341, 1)
 light_energy = 0.531
 light_bake_mode = 1
+light_cull_mask = 4293918721
 spot_range = 7.2469187
 spot_angle = 28.459707
 
