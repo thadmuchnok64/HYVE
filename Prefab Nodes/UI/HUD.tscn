@@ -1399,9 +1399,9 @@ anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 242.0
-offset_top = 610.0
+offset_top = 533.0
 offset_right = -241.0
-offset_bottom = -36.0
+offset_bottom = -6.0
 
 [node name="Panel" type="PanelContainer" parent="PanelContainer" unique_id=1403423771]
 self_modulate = Color(0.69803923, 0.06666667, 0.23529412, 1)
@@ -1472,7 +1472,7 @@ anchor_bottom = 1.0
 offset_left = 29.527996
 offset_top = 53.0
 offset_right = 2.5679626
-offset_bottom = -89.99988
+offset_bottom = -89.99982
 split_offsets = PackedInt32Array(200)
 dragging_enabled = false
 split_offset = 200

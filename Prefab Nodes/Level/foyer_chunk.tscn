@@ -1035,6 +1035,7 @@ anim = NodePath("AnimationPlayer")
 timeToFreePlayer = 2.8
 prySfx = ExtResource("9_eo7lt")
 pryOpenSfx = ExtResource("10_delvv")
+defaultMessage = "Think I could pry this open with something."
 animationMeta = "pry"
 
 [node name="LeftPivot" type="Node3D" parent="Foyer2/CultureDoors" unique_id=506948067]
@@ -1251,6 +1252,7 @@ transform = Transform3D(-4.3711393e-06, 100.00001, 1.1920929e-05, 0, -1.1920929e
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=690707597]
 transform = Transform3D(1.3380862, 0, -0.506054, 0, 2.5748086, 0, 1.4510353, 0, 0.46666253, 0.6269009, 0.89638126, -5.6399064)
+visible = false
 material_override = ExtResource("22_bhu1e")
 mesh = SubResource("BoxMesh_eg27v")
 

@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://csf3w6veob7c2"]
+
+[ext_resource type="Shader" uid="uid://dotqnjoimydtx" path="res://Meshes/Characters/Sierra/CharacterShader3.gdshader" id="1_pifp6"]
+[ext_resource type="Texture2D" uid="uid://dxb4uyn055h8y" path="res://Meshes/Weapons/Weapons_Weps_BaseMap.1001.png" id="2_34q4v"]
+
+[sub_resource type="Gradient" id="Gradient_y8sig"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ldf44"]
+gradient = SubResource("Gradient_y8sig")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_pifp6")
+shader_parameter/Albedo = ExtResource("2_34q4v")
+shader_parameter/Emission = SubResource("GradientTexture1D_ldf44")
+shader_parameter/Emissiveness = 1.0
+shader_parameter/bloodAmount = 0.7
+shader_parameter/mouthEyeCutoffMod = 0.21
+shader_parameter/changeableFaces = false
+shader_parameter/eye = 0
+shader_parameter/mouth = 0
