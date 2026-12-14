@@ -45,6 +45,7 @@ public partial class EquipmentScreen : UIState
 		if (slot == null)
 			return null;
 		equippedWeaponSlot.Populate(slot.GetCollectable());
+		currentInventory.EquipWeapon((CollectableWeapon)slot.GetCollectable());
 		return null;
     }
 

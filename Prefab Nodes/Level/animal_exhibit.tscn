@@ -31,7 +31,7 @@
 [ext_resource type="Script" uid="uid://cfgt0c0c2bq8l" path="res://Scripts/Gizmos/CollectablePickup.cs" id="29_n8jto"]
 [ext_resource type="Resource" uid="uid://btbledfptqs72" path="res://Scripts/Data/Collectibles/Screwdriver.tres" id="30_n8jto"]
 [ext_resource type="Material" uid="uid://dxw3ir5t7giak" path="res://Materials/Shaders/VFX/CollectibleMat.tres" id="31_mkp63"]
-[ext_resource type="Resource" uid="uid://cil3x3kqvjc4i" path="res://Scripts/Data/Collectibles/Crowbar.tres" id="32_kpuoy"]
+[ext_resource type="Resource" uid="uid://cil3x3kqvjc4i" path="res://Scripts/Data/Collectibles/CrowbarOld.tres" id="32_kpuoy"]
 [ext_resource type="PackedScene" uid="uid://f2g1nv7v8ctx" path="res://Prefab Nodes/Enemies/clinger.tscn" id="33_lviyi"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_hfh5m"]

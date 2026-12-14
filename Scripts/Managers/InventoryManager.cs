@@ -7,6 +7,7 @@ public partial class InventoryManager : Node3D
 {
 
 	public List<Collectable> items;
+	public CollectableWeapon equippedWeapon;
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
@@ -29,4 +30,10 @@ public partial class InventoryManager : Node3D
 	{
 		return items.Select(i => i.DisplayName == itemName).Count() > 0;
 	}
+
+	public void EquipWeapon(CollectableWeapon wep)
+	{
+		equippedWeapon = wep;
+
+    }
 }

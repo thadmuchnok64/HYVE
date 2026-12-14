@@ -281,34 +281,6 @@ tracks/3/keys = {
 "values": [Vector2(1, 1.1), Vector2(1, 1)]
 }
 
-[sub_resource type="Animation" id="Animation_1iqsm"]
-resource_name = "DialogueIn"
-length = 0.3
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("PanelContainer/Panel:scale")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.12165653, 0.20000002),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
-"values": [Vector2(0.8, 0.8), Vector2(0.922, 0.82), Vector2(1, 1)]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("PanelContainer/Panel:modulate")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.20000002),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
-}
-
 [sub_resource type="Animation" id="Animation_vttpb"]
 resource_name = "InteractTextIn"
 length = 0.2010468
@@ -363,6 +335,34 @@ tracks/1/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(0.8, 0.8), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_1iqsm"]
+resource_name = "InteractableContextIn"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PanelContainer/Panel:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.12165653, 0.20000002),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.8, 0.8), Vector2(0.922, 0.82), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PanelContainer/Panel:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.20000002),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_lbk5n"]
@@ -934,9 +934,9 @@ tracks/2/keys = {
 _data = {
 &"DialogueBranchClose": SubResource("Animation_34c0n"),
 &"DialogueBranchOpen": SubResource("Animation_ioirw"),
-&"DialogueIn": SubResource("Animation_1iqsm"),
 &"InteractTextIn": SubResource("Animation_vttpb"),
 &"InteractTextOut": SubResource("Animation_wtek5"),
+&"InteractableContextIn": SubResource("Animation_1iqsm"),
 &"InventoryIn": SubResource("Animation_lbk5n"),
 &"InventoryOut": SubResource("Animation_645e3"),
 &"ItemCollectIN": SubResource("Animation_y4gm0"),
@@ -1009,7 +1009,7 @@ animation = &"InteractTextIn"
 animation = &"InteractTextOut"
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_2pel7"]
-animation = &"DialogueIn"
+animation = &"InteractableContextIn"
 play_mode = 1
 
 [sub_resource type="AnimationNodeTransition" id="AnimationNodeTransition_3x3ay"]
@@ -1037,7 +1037,7 @@ input_2/break_loop_at_end = false
 input_2/reset = true
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_07sgc"]
-animation = &"DialogueIn"
+animation = &"InteractableContextIn"
 
 [sub_resource type="AnimationNodeTransition" id="AnimationNodeTransition_4stpt"]
 xfade_time = 0.1
@@ -1101,7 +1101,7 @@ input_1/break_loop_at_end = false
 input_1/reset = true
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_2pel7"]
-graph_offset = Vector2(517.29144, 601.7468)
+graph_offset = Vector2(-693.679, -59.904236)
 nodes/output/position = Vector2(1746.6666, 1280)
 nodes/DialogueIn/node = SubResource("AnimationNodeAnimation_07sgc")
 nodes/DialogueIn/position = Vector2(-573.3333, 80)
@@ -1472,7 +1472,7 @@ anchor_bottom = 1.0
 offset_left = 29.527996
 offset_top = 53.0
 offset_right = 2.5679626
-offset_bottom = -89.99982
+offset_bottom = -89.999756
 split_offsets = PackedInt32Array(200)
 dragging_enabled = false
 split_offset = 200

@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://c75shw2582cms" path="res://Meshes/Weapons/Crowbar.fbx" id="2_3rni6"]
 [ext_resource type="Material" uid="uid://bkgehhliamt20" path="res://Meshes/Weapons/Crowbar.tres" id="3_na8v6"]
 [ext_resource type="Script" uid="uid://cfgt0c0c2bq8l" path="res://Scripts/Gizmos/CollectablePickup.cs" id="3_romi1"]
-[ext_resource type="Resource" uid="uid://cil3x3kqvjc4i" path="res://Scripts/Data/Collectibles/Crowbar.tres" id="4_ml1s4"]
+[ext_resource type="Resource" uid="uid://cil3x3kqvjc4i" path="res://Scripts/Data/Collectibles/CrowbarOld.tres" id="4_ml1s4"]
 [ext_resource type="Script" uid="uid://c6igaenalehqd" path="res://Scripts/Gizmos/GizmoTrigger.cs" id="5_ml1s4"]
 [ext_resource type="ArrayMesh" uid="uid://bviawvxdpxhq2" path="res://Meshes/Levels/ScienceHub/BathroomMeshes/BathroomDivider.tres" id="7_2ngou"]
 [ext_resource type="Material" uid="uid://1kumagr8vrer" path="res://Meshes/Levels/ScienceHub/BathroomProps.tres" id="7_2w5wg"]
@@ -47,7 +47,7 @@ transform = Transform3D(-4.371139e-08, -0.7485045, 0.6631297, 1, -3.271817e-08, 
 script = ExtResource("3_romi1")
 heldCollectable = ExtResource("4_ml1s4")
 
-[node name="Crowbar" parent="Crowbar" index="0" unique_id=1743716423]
+[node name="Crowbar" parent="Crowbar" index="0" unique_id=1313766783]
 material_override = ExtResource("3_na8v6")
 
 [node name="Area3D" type="Area3D" parent="Crowbar" unique_id=1123787085 node_paths=PackedStringArray("interactable")]

@@ -10,4 +10,12 @@ public partial class ToolShelf : InteractableObject
 		HUDManager.instance.QueueDialogue(defaultMessage);
 
 	}
+    public override bool ManageInput(InputEvent @event)
+    {
+        if (@event.IsActionPressed("Interact"))
+        {
+            return !HUDManager.instance.TryAdvanceDialogue();
+        }
+        return false;
+    }
 }
