@@ -5,8 +5,6 @@ public partial class PC_Walk : PCState
 {
 
 	[Export] PCState idleState;
-	[Export] PCState attackState;
-	[Export] PCState attackLowState;
 	[Export] PCState sprintState;
 	[Export] PCState recoilState;
 	[Export] PCState blockState;
@@ -43,9 +41,9 @@ public partial class PC_Walk : PCState
 			if (!stateMachine.ConsumeStamina(attackStaminaCost))
 				return null;
 			if (crouching)
-				return attackLowState;
+				return stateMachine.lowAttack;
 			else
-				return attackState;
+				return stateMachine.standardAttack;
 		}
 		if (@event.IsActionPressed("Sprint"))
 		{

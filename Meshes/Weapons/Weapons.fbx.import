@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://drmsnwssbcw30"
+uid="uid://dwgarmhkpngth"
 path="res://.godot/imported/Weapons.fbx-316b58cfac8ad082a002dff0eb154f3a.scn"
 
 [deps]
@@ -37,7 +37,55 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"meshes": {
+"Cube_012": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Meshes/Weapons/PocketKnifeMesh.tres",
+"save_to_file/path": "uid://bmeac4bjgysym"
+},
+"Cube_013": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Meshes/Weapons/AxeMesh.tres",
+"save_to_file/path": "uid://c1kyu5bq5wvpr"
+},
+"Cylinder": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Meshes/Weapons/PipeMesh.tres",
+"save_to_file/path": "uid://cpv47f7j6gtrq"
+},
+"Cylinder_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Meshes/Weapons/SwordMesh.tres",
+"save_to_file/path": "uid://bm2p1vcmwkv2h"
+},
+"Cylinder_002": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Meshes/Weapons/WarhammerMesh.tres",
+"save_to_file/path": "uid://bojvndsh1ebtl"
+}
+}
+}
 fbx/importer=0
 fbx/allow_geometry_helper_nodes=false
 fbx/embedded_image_handling=1

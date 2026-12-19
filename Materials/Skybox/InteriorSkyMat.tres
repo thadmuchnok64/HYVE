@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dwnnekn3r48wg"]
+
+[ext_resource type="Shader" uid="uid://pu476qg82kmf" path="res://Materials/Skybox/InteriorSky.tres" id="1_agp8h"]
+
+[resource]
+shader = ExtResource("1_agp8h")
+shader_parameter/Color2 = Color(0.1939108, 0.011522436, 0, 1)
+shader_parameter/Color1 = Color(0, 0, 0, 1)

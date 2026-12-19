@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CollectableWeapon" format=3 uid="uid://cp2bawerhsl4j"]
+
+[ext_resource type="ArrayMesh" uid="uid://dnl1du2wpeoue" path="res://Meshes/Weapons/CrowbarMesh.tres" id="1_u0l0d"]
+[ext_resource type="Texture2D" uid="uid://jt4h2dou5xy6" path="res://Textures/Icons/Weapons/CrowbarIcon.png" id="2_k0hka"]
+[ext_resource type="Script" uid="uid://ot2xopl52xne" path="res://Scripts/Data/Collectibles/CollectableWeapon.cs" id="3_dis2o"]
+
+[resource]
+script = ExtResource("3_dis2o")
+DisplayName = "Crowbar"
+itemCode = 1
+inventoryIcon = ExtResource("2_k0hka")
+displayMesh = ExtResource("1_u0l0d")
+metadata/_custom_type_script = "uid://ot2xopl52xne"

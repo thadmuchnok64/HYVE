@@ -1,8 +1,15 @@
 [gd_resource type="Environment" format=3 uid="uid://msnupmdjwrrn"]
 
+[ext_resource type="Material" uid="uid://dwnnekn3r48wg" path="res://Materials/Skybox/InteriorSkyMat.tres" id="1_1onoo"]
+
+[sub_resource type="Sky" id="Sky_6dfxi"]
+sky_material = ExtResource("1_1onoo")
+
 [resource]
-background_mode = 1
-ambient_light_source = 2
+background_mode = 2
+background_color = Color(1, 1, 1, 1)
+sky = SubResource("Sky_6dfxi")
+ambient_light_source = 1
 ambient_light_color = Color(0.72479427, 0.9507436, 0.898399, 1)
 ambient_light_energy = 0.0
 reflected_light_source = 1
@@ -12,12 +19,12 @@ ssao_intensity = 2.82
 ssao_power = 1.9792619
 ssao_sharpness = 0.0
 sdfgi_enabled = true
+sdfgi_read_sky_light = false
 glow_enabled = true
 glow_normalized = true
 glow_intensity = 0.06
 glow_strength = 1.7
 glow_bloom = 0.75
-fog_enabled = true
 fog_mode = 1
 fog_light_color = Color(0.09803922, 0.09019608, 0.21960784, 1)
 fog_light_energy = 0.25

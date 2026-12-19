@@ -18,6 +18,7 @@ public partial class PCStateMachine : Entity
 	[Export] Area3D lockOnArea;
 	[Export] Node3D lockonCameraPoint;
 	[Export] Node3D weaponPoint;
+	[Export] Godot.Collections.Array<Weapon> potentialWeapons;
 
 	[Export] PCState startingState;
 	[Export] PCState fallingState;
@@ -50,6 +51,12 @@ public partial class PCStateMachine : Entity
 	public bool tracking = false;
 	private float trackingRotOld = 0;
 	private float trackingRotDelta = 0;
+
+	// attacks
+	public PC_Attack standardAttack;
+	public PC_Attack lowAttack;
+	public PC_Attack runningAttack;
+	public PC_Attack riposteAttack;
 
 
 	public bool ConsumeStamina(float cost)
@@ -103,14 +110,15 @@ public partial class PCStateMachine : Entity
 		health = maxHealth;
 		posture = maxPosture;
 		cam.SetTrackingObject(mainCamPoint);
+		ChangeState(startingState);
 
-        foreach (PCState state in GetChildren())
-		{
+
+		//foreach (PCState state in GetChildren())
+		//{
 			//state.camPoint = camPoint;
 			//state.SetAnimationTree(anim);
-			//state.SetAudioSource(aud);
-		}
-		ChangeState(startingState);
+			//state.SetAudioSource(aud);	
+		//}
 
 	}
 
@@ -341,6 +349,30 @@ public partial class PCStateMachine : Entity
 		weaponPoint.Visible = visible;
 	}
 
+	public void PopulateWeapon(CollectableWeapon wep)
+	{
+		if(currentWeapon != null)
+		{
+			currentWeapon.SetWeaponActive(false);
+			currentWeapon.Visible = false;
+		}
+		var newWep = potentialWeapons.Where(w => w.itemCode == wep.itemCode).First();
+		if(newWep != null)
+		{
+			currentWeapon = newWep;
+			newWep.Visible = true;
+			anim.Set("parameters/attack/Weapon1/transition_request",wep.animMeta);
+			anim.Set("parameters/attack/Weapon2/transition_request", wep.animMeta);
+			anim.Set("parameters/attack/Weapon3/transition_request", wep.animMeta);
+
+			standardAttack = ((MeleeWeapon)newWep).standardAttack;
+			lowAttack = ((MeleeWeapon)newWep).lowAttack;
+			runningAttack = ((MeleeWeapon)newWep).runningAttack;
+			riposteAttack = ((MeleeWeapon)newWep).riposteAttack;
+
+		}
+	}
+
 
 	#region Anim Events
 
@@ -363,5 +395,9 @@ public partial class PCStateMachine : Entity
 		SoundManager.Instance.RequesetSFXSoundAtLocation(sfx[index], GlobalPosition);
 	}
 
+	public void SwooshWeapon()
+	{
+		((MeleeWeapon)currentWeapon).SwooshFX();
+	}
 	#endregion
 }

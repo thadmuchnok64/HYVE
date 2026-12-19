@@ -5,8 +5,6 @@ public partial class PC_Idle : PCState
 {
 
 	[Export] PCState walkState;
-	[Export] PCState attackState;
-	[Export] PCState attackLowState;
 	[Export] PCState recoilState;
 	[Export] PCState blockState;
 	[Export] PCState interactState;
@@ -33,9 +31,9 @@ public partial class PC_Idle : PCState
 			if (!stateMachine.ConsumeStamina(attackStaminaCost))
 				return null;
 			if (crouching)
-				return attackLowState;
+				return stateMachine.lowAttack;
 			else
-				return attackState;
+				return stateMachine.standardAttack;
 		}
 		if (@event.IsActionPressed("Block"))
 		{

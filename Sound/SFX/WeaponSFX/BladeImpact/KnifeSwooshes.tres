@@ -1,0 +1,13 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://blnijmxxel1ou"]
+
+[ext_resource type="AudioStream" uid="uid://ct1iuysfwy0xv" path="res://Sound/SFX/WeaponSFX/BladeImpact/KnifeSwoosh1.wav" id="1_ctmqs"]
+[ext_resource type="AudioStream" uid="uid://c28djk1m7u55" path="res://Sound/SFX/WeaponSFX/BladeImpact/KnifeSwoosh2.wav" id="2_k3tvw"]
+[ext_resource type="AudioStream" uid="uid://b63nvibl87ly6" path="res://Sound/SFX/WeaponSFX/BladeImpact/KnifeSwoosh3.wav" id="3_3mq6d"]
+
+[resource]
+random_pitch = 1.122462
+random_volume_offset_db = 2.0
+streams_count = 3
+stream_0/stream = ExtResource("1_ctmqs")
+stream_1/stream = ExtResource("2_k3tvw")
+stream_2/stream = ExtResource("3_3mq6d")

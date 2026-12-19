@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="CollectableWeapon" format=3 uid="uid://baptpyau36pu5"]
+
+[ext_resource type="ArrayMesh" uid="uid://cpv47f7j6gtrq" path="res://Meshes/Weapons/PipeMesh.tres" id="1_2dbbd"]
+[ext_resource type="Material" uid="uid://csf3w6veob7c2" path="res://Meshes/Weapons/Weapons.tres" id="1_d7n7f"]
+[ext_resource type="Texture2D" uid="uid://cy2gflg5qftxn" path="res://Textures/Icons/Weapons/PipeIcon.png" id="2_7tlpr"]
+[ext_resource type="AudioStream" uid="uid://chk73cj6naran" path="res://Sound/SFX/UISounds/EquipSounds/PipeEquip.wav" id="2_d7n7f"]
+[ext_resource type="Script" uid="uid://ot2xopl52xne" path="res://Scripts/Data/Collectibles/CollectableWeapon.cs" id="3_d7n7f"]
+
+[resource]
+script = ExtResource("3_d7n7f")
+baseDamage = 3.0
+baseSpeed = 2.0
+equipSound = ExtResource("2_d7n7f")
+DisplayName = "Pipe"
+itemCode = 4
+inventoryIcon = ExtResource("2_7tlpr")
+displayMesh = ExtResource("1_2dbbd")
+displayMaterial = ExtResource("1_d7n7f")
+metadata/_custom_type_script = "uid://ot2xopl52xne"

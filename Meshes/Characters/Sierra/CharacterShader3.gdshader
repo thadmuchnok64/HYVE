@@ -159,8 +159,8 @@ void light() {
 
 		float light = max(dot(NORMAL, LIGHT), 0.0) * ATTENUATION;
 
-	light = clamp(smoothstep(0.02,.15, light),.01,.9); // Here
-	
+	light = clamp(smoothstep(0.00,.1, light),.01,.9); // Here
+	light = round(light*3.0)/3.0;
 	vec3 diffuse = vec3(light) * LIGHT_COLOR / PI;
 	diffuse = diffuse* mix(1.0f, 0.9f,bloodMask);
 		bool n_out4p0 = impactFrame;

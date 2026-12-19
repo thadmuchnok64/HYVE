@@ -50,4 +50,31 @@ public partial class EquipmentScreen : UIState
     }
 
 
+	public override UIState NavRight()
+	{
+		var oldIndex = navIndex1D;
+		navIndex1D++;
+		navIndex1D = Mathf.Clamp(navIndex1D, 0, inventoryBacklog.GetChildCount()-1);
+		if (oldIndex != navIndex1D)
+		{
+			((InventorySlot)inventoryBacklog.GetChildren()[oldIndex]).Unhighlight();
+			((InventorySlot)inventoryBacklog.GetChildren()[navIndex1D]).Highlight();
+		}
+		return null;
+	}
+
+	public override UIState NavLeft()
+	{
+		var oldIndex = navIndex1D;
+		navIndex1D--;
+		navIndex1D = Mathf.Clamp(navIndex1D, 0, inventoryBacklog.GetChildCount() - 1);
+		if (oldIndex != navIndex1D)
+		{
+			((InventorySlot)inventoryBacklog.GetChildren()[oldIndex]).Unhighlight();
+			((InventorySlot)inventoryBacklog.GetChildren()[navIndex1D]).Highlight();
+		}
+		return null;
+
+	}
+
 }

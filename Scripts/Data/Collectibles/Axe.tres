@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CollectableWeapon" format=3 uid="uid://crowcampk8yh7"]
+
+[ext_resource type="ArrayMesh" uid="uid://c1kyu5bq5wvpr" path="res://Meshes/Weapons/AxeMesh.tres" id="1_28ksr"]
+[ext_resource type="Texture2D" uid="uid://bq7ntqprc7meh" path="res://Textures/Icons/Weapons/AxeIcon.png" id="2_4kjud"]
+[ext_resource type="AudioStream" uid="uid://ov201iufrpo3" path="res://Sound/SFX/UISounds/EquipSounds/SwordEquip.wav" id="2_283kv"]
+[ext_resource type="Script" uid="uid://ot2xopl52xne" path="res://Scripts/Data/Collectibles/CollectableWeapon.cs" id="3_283kv"]
+
+[resource]
+script = ExtResource("3_283kv")
+baseDamage = 4.0
+baseSpeed = 2.5
+equipSound = ExtResource("2_283kv")
+DisplayName = "Axe"
+itemCode = 6
+inventoryIcon = ExtResource("2_4kjud")
+displayMesh = ExtResource("1_28ksr")
+metadata/_custom_type_script = "uid://ot2xopl52xne"

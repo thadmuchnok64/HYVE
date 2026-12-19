@@ -9,6 +9,7 @@ public partial class Weapon : Node3D
 {
 	[Export] float baseDamage = 20;
 	[Export] protected AudioStreamPlayer3D aud;
+	[Export] public int itemCode;
 
 
 	protected SwingDirection swingDir;

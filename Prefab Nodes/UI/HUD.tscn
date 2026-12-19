@@ -21,6 +21,9 @@
 [ext_resource type="AudioStream" uid="uid://cg3iy1ysg7fw4" path="res://Sound/SFX/CharacterSFX/Alice/AliceVoice.tres" id="10_0y4yj"]
 [ext_resource type="AudioStream" uid="uid://cjhs0ktlvenbd" path="res://Sound/SFX/CharacterSFX/Ernie/ErnieVoice.tres" id="11_jeds5"]
 [ext_resource type="Material" uid="uid://dujk2c1ecb0p5" path="res://Materials/Shaders/UIShaders/ContainerNoiseMat.tres" id="12_ioirw"]
+[ext_resource type="Texture2D" uid="uid://bc7vfhsmjiw70" path="res://Textures/UI/Healthbar.png" id="18_gyo4f"]
+[ext_resource type="Texture2D" uid="uid://vg2jnrk72jy5" path="res://Textures/UI/StaminaBar.png" id="19_g70vw"]
+[ext_resource type="Texture2D" uid="uid://dj1m0ype8kidu" path="res://Textures/UI/PostureCap.png" id="20_g70vw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_swgnb"]
 content_margin_left = 0.0
@@ -88,27 +91,48 @@ colors = PackedColorArray(0, 0, 0, 1, 0.22670749, 0.22670749, 0.22670746, 1)
 gradient = SubResource("Gradient_omhik")
 fill_from = Vector2(1, 1)
 
-[sub_resource type="Gradient" id="Gradient_2npry"]
-colors = PackedColorArray(0.4964097, 1.2032688e-06, 2.4065375e-07, 1, 0.99999994, 0.022353027, 0.28693026, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_teq5n"]
-gradient = SubResource("Gradient_2npry")
-fill_from = Vector2(1, 1)
-
-[sub_resource type="Gradient" id="Gradient_3wuny"]
-offsets = PackedFloat32Array(0.008038585, 1)
-colors = PackedColorArray(0.14195096, 0.37756613, 0.31316406, 1, 0.28939453, 0.645853, 0.25796407, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_2npry"]
-gradient = SubResource("Gradient_3wuny")
-fill_from = Vector2(1, 1)
-
 [sub_resource type="Gradient" id="Gradient_j7cva"]
 colors = PackedColorArray(0.49560577, 0.2641982, 2.8878452e-07, 1, 0.9381065, 0.70219654, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_kjdm0"]
 gradient = SubResource("Gradient_j7cva")
 fill_from = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_g70vw"]
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_xtspl"]
+gradient = SubResource("Gradient_g70vw")
+
+[sub_resource type="Gradient" id="Gradient_lrstg"]
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_p75gr"]
+gradient = SubResource("Gradient_lrstg")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s6gc8"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3vqhx"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 0)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 6
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3x3ay"]
 content_margin_left = 0.0
@@ -1198,13 +1222,15 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
 script = ExtResource("1_07sgc")
 anim = NodePath("AnimationTree")
 aud = NodePath("AudioStreamPlayer2D")
 dialogueBox = NodePath("PanelContainer/Panel/MarginContainer/RichTextLabel")
-staminaBar = NodePath("PlayerInfo/StaminaBar")
+staminaBar = NodePath("PlayerInfo/PanelContainer/StaminaBar")
 healthBar = NodePath("PlayerInfo/HPBar")
-posBar = NodePath("PlayerInfo/PostureBar")
+posBar = NodePath("PlayerInfo/PanelContainer/StaminaCap")
 inventoryInSFX = ExtResource("2_645e3")
 inventoryOutSFX = ExtResource("3_s8js7")
 navSFX = ExtResource("4_34c0n")
@@ -1354,43 +1380,77 @@ pivot_offset_ratio = Vector2(0.5, 0.5)
 
 [node name="PlayerInfo" type="Panel" parent="." unique_id=918683039]
 self_modulate = Color(1, 1, 1, 0)
-layout_mode = 0
-offset_right = 616.0
-offset_bottom = 257.0
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1126.0
+offset_top = 1436.0
+offset_right = -1126.0
+offset_bottom = -1.7399902
+grow_horizontal = 2
+grow_vertical = 2
 scale = Vector2(1.1, 1.1)
+pivot_offset_ratio = Vector2(0.5, 1)
 
 [node name="HPBar" type="TextureProgressBar" parent="PlayerInfo" unique_id=427969215]
 layout_mode = 1
-offset_left = 3.0
-offset_top = 3.0
-offset_right = 351.0
-offset_bottom = 14.0
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.11000001
 value = 100.0
-nine_patch_stretch = true
-texture_under = SubResource("GradientTexture2D_6mp8t")
-texture_progress = SubResource("GradientTexture2D_teq5n")
-
-[node name="StaminaBar" type="TextureProgressBar" parent="PlayerInfo" unique_id=431439518]
-layout_mode = 1
-offset_left = 3.0
-offset_top = 14.0
-offset_right = 330.0
-offset_bottom = 25.0
-value = 100.0
-nine_patch_stretch = true
-texture_under = SubResource("GradientTexture2D_6mp8t")
-texture_progress = SubResource("GradientTexture2D_2npry")
+texture_under = ExtResource("18_gyo4f")
+texture_progress = ExtResource("18_gyo4f")
+tint_under = Color(0, 0, 0, 1)
+tint_progress = Color(0.6262898, 0.0062069176, 0.18791652, 1)
 
 [node name="PostureBar" type="TextureProgressBar" parent="PlayerInfo" unique_id=528049090]
+visible = false
 layout_mode = 1
-offset_left = 3.0
-offset_top = 25.0
-offset_right = 314.0
-offset_bottom = 36.0
+anchors_preset = -1
+anchor_top = 0.21900001
+anchor_right = 1.0
+anchor_bottom = 0.33
+offset_top = 0.099998474
+offset_right = -33.0
 value = 100.0
-nine_patch_stretch = true
 texture_under = SubResource("GradientTexture2D_6mp8t")
 texture_progress = SubResource("GradientTexture2D_kjdm0")
+
+[node name="PanelContainer" type="PanelContainer" parent="PlayerInfo" unique_id=1745484713]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.17300001
+anchor_right = 1.0
+anchor_bottom = 0.268
+offset_left = 24.0
+offset_top = -10.070984
+offset_right = -24.0
+offset_bottom = 10.514317
+pivot_offset_ratio = Vector2(0, 0.5)
+
+[node name="StaminaBar" type="TextureProgressBar" parent="PlayerInfo/PanelContainer" unique_id=431439518]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+value = 100.0
+texture_under = ExtResource("19_g70vw")
+texture_progress = ExtResource("19_g70vw")
+tint_under = Color(0, 0, 0, 1)
+tint_progress = Color(0.2634861, 0.4899876, 0.2603169, 1)
+
+[node name="StaminaCap" type="HSlider" parent="PlayerInfo/PanelContainer" unique_id=1307865268]
+layout_mode = 2
+theme_override_icons/grabber = ExtResource("20_g70vw")
+theme_override_icons/grabber_highlight = SubResource("GradientTexture1D_xtspl")
+theme_override_icons/grabber_disabled = ExtResource("20_g70vw")
+theme_override_icons/tick = SubResource("GradientTexture1D_p75gr")
+theme_override_styles/slider = SubResource("StyleBoxFlat_s6gc8")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_3vqhx")
+value = 1.0
+editable = false
+scrollable = false
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1333990671]
 self_modulate = Color(1, 1, 1, 0)
@@ -1398,10 +1458,10 @@ layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 242.0
-offset_top = 533.0
-offset_right = -241.0
-offset_bottom = -6.0
+offset_left = 243.0
+offset_top = 537.0
+offset_right = -240.0
+offset_bottom = -2.0
 
 [node name="Panel" type="PanelContainer" parent="PanelContainer" unique_id=1403423771]
 self_modulate = Color(0.69803923, 0.06666667, 0.23529412, 1)
@@ -1469,10 +1529,10 @@ anchors_preset = -1
 anchor_left = 0.036000002
 anchor_right = 0.39100003
 anchor_bottom = 1.0
-offset_left = 29.527996
+offset_left = -21.160004
 offset_top = 53.0
-offset_right = 2.5679626
-offset_bottom = -89.999756
+offset_right = -36.07013
+offset_bottom = 65.0
 split_offsets = PackedInt32Array(200)
 dragging_enabled = false
 split_offset = 200
@@ -1700,10 +1760,10 @@ anchors_preset = -1
 anchor_left = 0.33200002
 anchor_right = 0.66800004
 anchor_bottom = 1.0
-offset_left = -21.46402
+offset_left = -488.92004
 offset_top = 58.0
-offset_right = 21.463928
-offset_bottom = -58.0
+offset_right = -445.99243
+offset_bottom = 58.0
 grow_horizontal = 2
 grow_vertical = 2
 pivot_offset_ratio = Vector2(0.5, 0.5)

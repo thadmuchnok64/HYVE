@@ -55,6 +55,7 @@ public partial class PC_ItemCollect : PCState
 	public void PopulateItem(Collectable item)
 	{
 		itemDisplayMesh.Mesh = item.displayMesh;
+		itemDisplayMesh.MaterialOverride = item.displayMaterial;
 		storedCollectable = item; // storing this incase we need it;
 		HUDManager.instance.ItemCollectIn(item);
 

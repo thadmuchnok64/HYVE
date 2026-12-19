@@ -1,13 +1,19 @@
-[gd_resource type="Resource" script_class="CollectibleWeapon" format=3 uid="uid://bx0xmsbnv8lx7"]
+[gd_resource type="Resource" script_class="CollectableWeapon" format=3 uid="uid://bx0xmsbnv8lx7"]
 
 [ext_resource type="ArrayMesh" uid="uid://dnl1du2wpeoue" path="res://Meshes/Weapons/CrowbarMesh.tres" id="1_m2lw8"]
 [ext_resource type="Texture2D" uid="uid://jt4h2dou5xy6" path="res://Textures/Icons/Weapons/CrowbarIcon.png" id="1_ma22m"]
+[ext_resource type="Material" uid="uid://csf3w6veob7c2" path="res://Meshes/Weapons/Weapons.tres" id="1_tirrg"]
 [ext_resource type="Script" uid="uid://ot2xopl52xne" path="res://Scripts/Data/Collectibles/CollectableWeapon.cs" id="1_vi8yf"]
+[ext_resource type="AudioStream" uid="uid://bw1f31jd73j4g" path="res://Sound/SFX/UISounds/EquipSounds/CrowbarEquip.wav" id="2_i68c8"]
 
 [resource]
 script = ExtResource("1_vi8yf")
+baseDamage = 2.5
+baseSpeed = 3.0
+equipSound = ExtResource("2_i68c8")
 DisplayName = "Crowbar"
 itemCode = 1
 inventoryIcon = ExtResource("1_ma22m")
 displayMesh = ExtResource("1_m2lw8")
+displayMaterial = ExtResource("1_tirrg")
 metadata/_custom_type_script = "uid://ot2xopl52xne"

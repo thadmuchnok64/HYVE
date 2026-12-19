@@ -9,7 +9,6 @@ public partial class PC_Sprint : PCState
 
 	[Export] PCState walkState;
 	[Export] PCState recoilState;
-    [Export] PCState attackState;
 	[Export] PCState fallingState;
 	[Export] float attackStaminaCost = 60;
 
@@ -34,7 +33,7 @@ public partial class PC_Sprint : PCState
         {
             if (!stateMachine.ConsumeStamina(attackStaminaCost))
                 return null;
-                return attackState;
+                return stateMachine.runningAttack;
         }
         return null;
 	}

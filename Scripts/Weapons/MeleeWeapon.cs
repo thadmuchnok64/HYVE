@@ -16,6 +16,12 @@ public partial class MeleeWeapon : Weapon
 	List<Enemy> enemiesHitThisSwing;
 	[Export] Godot.Collections.Array<WeaponHitCollider> colliders;
 
+	[Export] public PC_Attack standardAttack;
+	[Export] public PC_Attack lowAttack;
+	[Export] public PC_Attack runningAttack;
+	[Export] public PC_Attack riposteAttack;
+
+
 	private AttackType currentHitboxToScan = AttackType.LIGHT;
 
 
@@ -42,6 +48,12 @@ public partial class MeleeWeapon : Weapon
 		}
 	}
 
+	public void SwooshFX()
+	{
+		aud.Stream = swingSFX;
+
+	}
+
 
 	public override void SetCurrentHitbox(AttackType type)
 	{
@@ -53,7 +65,6 @@ public partial class MeleeWeapon : Weapon
 		enemiesHitThisSwing.Clear();
 		if (_active)
 		{
-			aud.Stream = swingSFX;
 			aud.Play();
 			CheckSwingCollisions();
 		}

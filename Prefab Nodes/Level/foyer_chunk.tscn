@@ -1176,52 +1176,56 @@ light_data = ExtResource("13_i373o")
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="LightmapGI" unique_id=1699128054]
 transform = Transform3D(0.9246585, -0.3623365, -0.11712835, -0.11992907, -0.5690297, 0.8135246, -0.36141917, -0.7381853, -0.56961274, -0.007750784, 6.106614, 1.0765412)
+layers = 3
 light_color = Color(0.34513083, 0.77498734, 1.1689956, 1)
 light_energy = 3.0
 light_indirect_energy = 0.2
 light_volumetric_fog_energy = 1.035
 light_specular = 5.685
 light_bake_mode = 1
-light_cull_mask = 4293918721
+light_cull_mask = 4293918723
 shadow_enabled = true
 spot_range = 26.082762
 spot_angle = 62.478573
 
 [node name="SpotLight3D5" type="SpotLight3D" parent="LightmapGI" unique_id=1996685995]
 transform = Transform3D(0.8057008, -0.5356457, -0.25284368, 0.11885835, -0.27197987, 0.9549344, -0.5802749, -0.799444, -0.15546843, -5.4108157, 5.4955735, 7.200369)
+layers = 3
 light_color = Color(0.34513083, 0.77498734, 1.1689956, 1)
 light_energy = 1.1
 light_indirect_energy = 0.2
 light_volumetric_fog_energy = 1.035
 light_specular = 5.685
 light_bake_mode = 1
-light_cull_mask = 4293918721
+light_cull_mask = 4293918723
 shadow_enabled = true
 spot_range = 26.082762
 spot_angle = 33.29
 
 [node name="SpotLight3D4" type="SpotLight3D" parent="LightmapGI" unique_id=398814033]
 transform = Transform3D(0.2518571, 0.6643576, -0.7037024, -0.72511417, 0.6111086, 0.31742045, 0.6409192, 0.43031994, 0.6356472, -3.1388893, 4.250064, -1.9485466)
+layers = 3
 light_color = Color(0.34513083, 0.77498734, 1.1689956, 1)
 light_energy = 3.73
 light_indirect_energy = 0.2
 light_volumetric_fog_energy = 1.035
 light_specular = 5.685
 light_bake_mode = 1
-light_cull_mask = 4293918721
+light_cull_mask = 4293918723
 shadow_enabled = true
 spot_range = 7.0698314
 spot_angle = 62.478573
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="LightmapGI" unique_id=1856344515]
 transform = Transform3D(0.7708559, 0.10627319, -0.62808216, 0.3916692, 0.6985145, 0.5988929, 0.5023707, -0.70766056, 0.49683017, 1.9946284, 4.6325483, 2.2584856)
+layers = 3
 light_color = Color(0.34513083, 0.77498734, 1.1689956, 1)
 light_energy = 3.0
 light_indirect_energy = 0.5
 light_volumetric_fog_energy = 1.035
 light_specular = 5.685
 light_bake_mode = 1
-light_cull_mask = 4293918721
+light_cull_mask = 4293918723
 shadow_enabled = true
 spot_range = 16.517866
 spot_angle = 27.872086

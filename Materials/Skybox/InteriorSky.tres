@@ -1,0 +1,127 @@
+[gd_resource type="VisualShader" format=3 uid="uid://pu476qg82kmf"]
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_k0202"]
+parameter_name = "Color1"
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_um41p"]
+parameter_name = "Color2"
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_k0202"]
+default_input_values = [0, Vector2(0, 0), 1, Vector2(2, 2)]
+op_type = 0
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_um41p"]
+function = 18
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_ofsna"]
+parameter_name = "GlobalNoise"
+qualifier = 1
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_benju"]
+source = 5
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_f73kf"]
+input_name = "screen_uv"
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_ls7ex"]
+default_input_values = [0, Vector2(0, 0), 1, Vector2(0, 0)]
+op_type = 0
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_wp2ic"]
+input_name = "time"
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_w65c0"]
+default_input_values = [0, 0.0, 1, 0.05]
+operator = 2
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_ofsna"]
+input_name = "screen_uv"
+
+[sub_resource type="VisualShaderNodeVectorLen" id="VisualShaderNodeVectorLen_78848"]
+default_input_values = [0, Quaternion(0, 0, 0, 0)]
+op_type = 2
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_m2r6i"]
+default_input_values = [0, 0.0, 1, 0.3]
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_by471"]
+operator = 1
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_57peo"]
+default_input_values = [0, Vector2(0, 0), 1, Vector2(3, 3)]
+op_type = 0
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_benju"]
+default_input_values = [0, Vector2(0, 0), 1, Vector2(0.5, 0.5)]
+op_type = 0
+operator = 1
+
+[sub_resource type="VisualShaderNodeVectorFunc" id="VisualShaderNodeVectorFunc_f73kf"]
+default_input_values = [0, Vector2(0, 0)]
+op_type = 0
+function = 4
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_j04up"]
+default_input_values = [0, Vector2(0, 0), 1, Vector2(2, 2)]
+op_type = 0
+operator = 5
+
+[sub_resource type="VisualShaderNodeVectorLen" id="VisualShaderNodeVectorLen_ls7ex"]
+default_input_values = [0, Vector2(0, 0)]
+op_type = 0
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_wp2ic"]
+default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, Vector3(0.5, 0.5, 0.5)]
+op_type = 3
+
+[resource]
+mode = 3
+flags/use_half_res_pass = false
+flags/use_quarter_res_pass = false
+flags/disable_fog = false
+flags/use_debanding = false
+nodes/sky/0/position = Vector2(1093.3334, 506.66666)
+nodes/sky/2/node = SubResource("VisualShaderNodeInput_ofsna")
+nodes/sky/2/position = Vector2(-1026.6666, 80)
+nodes/sky/5/node = SubResource("VisualShaderNodeVectorOp_benju")
+nodes/sky/5/position = Vector2(-693.3333, -40)
+nodes/sky/6/node = SubResource("VisualShaderNodeVectorFunc_f73kf")
+nodes/sky/6/position = Vector2(-253.33333, 13.333333)
+nodes/sky/7/node = SubResource("VisualShaderNodeVectorOp_j04up")
+nodes/sky/7/position = Vector2(-53.333332, 66.666664)
+nodes/sky/8/node = SubResource("VisualShaderNodeVectorLen_ls7ex")
+nodes/sky/8/position = Vector2(213.33333, 186.66667)
+nodes/sky/9/node = SubResource("VisualShaderNodeMix_wp2ic")
+nodes/sky/9/position = Vector2(840, 480)
+nodes/sky/10/node = SubResource("VisualShaderNodeColorParameter_k0202")
+nodes/sky/10/position = Vector2(-93.333336, 506.66666)
+nodes/sky/11/node = SubResource("VisualShaderNodeColorParameter_um41p")
+nodes/sky/11/position = Vector2(-66.666664, 760)
+nodes/sky/12/node = SubResource("VisualShaderNodeVectorOp_k0202")
+nodes/sky/12/position = Vector2(-506.66666, 120)
+nodes/sky/13/node = SubResource("VisualShaderNodeFloatFunc_um41p")
+nodes/sky/13/position = Vector2(453.33334, 320)
+nodes/sky/14/node = SubResource("VisualShaderNodeTexture2DParameter_ofsna")
+nodes/sky/14/position = Vector2(-26.666666, -693.3333)
+nodes/sky/15/node = SubResource("VisualShaderNodeTexture_benju")
+nodes/sky/15/position = Vector2(586.6667, -306.66666)
+nodes/sky/16/node = SubResource("VisualShaderNodeInput_f73kf")
+nodes/sky/16/position = Vector2(-320, -360)
+nodes/sky/17/node = SubResource("VisualShaderNodeVectorOp_ls7ex")
+nodes/sky/17/position = Vector2(276.11896, -220.29512)
+nodes/sky/18/node = SubResource("VisualShaderNodeInput_wp2ic")
+nodes/sky/18/position = Vector2(-240, -226.66667)
+nodes/sky/19/node = SubResource("VisualShaderNodeFloatOp_w65c0")
+nodes/sky/19/position = Vector2(40, -146.66667)
+nodes/sky/20/node = SubResource("VisualShaderNodeVectorLen_78848")
+nodes/sky/20/position = Vector2(828.4483, -61.25844)
+nodes/sky/21/node = SubResource("VisualShaderNodeFloatOp_m2r6i")
+nodes/sky/21/position = Vector2(1080, 13.333333)
+nodes/sky/22/node = SubResource("VisualShaderNodeFloatOp_by471")
+nodes/sky/22/position = Vector2(613.3333, 706.6667)
+nodes/sky/23/node = SubResource("VisualShaderNodeVectorOp_57peo")
+nodes/sky/23/position = Vector2(-13.333333, -373.33334)
+nodes/sky/connections = PackedInt32Array(2, 0, 5, 0, 6, 0, 7, 0, 7, 0, 8, 0, 9, 0, 0, 0, 5, 0, 12, 0, 12, 0, 6, 0, 8, 0, 13, 0, 14, 0, 15, 2, 18, 0, 19, 0, 19, 0, 17, 1, 17, 0, 15, 0, 15, 0, 20, 0, 10, 0, 9, 1, 11, 0, 9, 0, 20, 0, 21, 0, 13, 0, 22, 0, 21, 0, 22, 1, 22, 0, 9, 2, 16, 0, 23, 0, 23, 0, 17, 0)

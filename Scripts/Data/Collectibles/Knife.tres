@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CollectableWeapon" format=3 uid="uid://cyvcpp8lkxsgp"]
+
+[ext_resource type="Material" uid="uid://csf3w6veob7c2" path="res://Meshes/Weapons/Weapons.tres" id="1_ayp22"]
+[ext_resource type="ArrayMesh" uid="uid://bmeac4bjgysym" path="res://Meshes/Weapons/PocketKnifeMesh.tres" id="1_diwpx"]
+[ext_resource type="AudioStream" uid="uid://cdo4bfl5tygb3" path="res://Sound/SFX/UISounds/EquipSounds/KnifeEquip.wav" id="2_ayp22"]
+[ext_resource type="Texture2D" uid="uid://ohymq01rgtwc" path="res://Textures/Icons/Weapons/PocketKnifeIcon.png" id="2_l60lq"]
+[ext_resource type="Script" uid="uid://ot2xopl52xne" path="res://Scripts/Data/Collectibles/CollectableWeapon.cs" id="3_ayp22"]
+
+[resource]
+script = ExtResource("3_ayp22")
+baseDamage = 1.0
+baseSpeed = 5.0
+equipSound = ExtResource("2_ayp22")
+animMeta = "shortBlade"
+DisplayName = "PocketKnife"
+itemCode = 5
+inventoryIcon = ExtResource("2_l60lq")
+displayMesh = ExtResource("1_diwpx")
+displayMaterial = ExtResource("1_ayp22")
+metadata/_custom_type_script = "uid://ot2xopl52xne"

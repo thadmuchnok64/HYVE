@@ -15,7 +15,7 @@ public partial class HUDManager : Control
 
 	[Export] TextureProgressBar staminaBar;
 	[Export] TextureProgressBar healthBar;
-	[Export] TextureProgressBar posBar;
+	[Export] HSlider posBar;
 	[Export] AudioStream inventoryInSFX, inventoryOutSFX;
 	[Export] AudioStream navSFX;
 	[Export] AudioStream uiConfirmSFX;
@@ -255,7 +255,7 @@ public partial class HUDManager : Control
 	public void SetPosture(float current, float max)
 	{
 		posBar.MaxValue = max;
-		posBar.Value = current;
+		posBar.Value = max-current;
 	}
     #endregion
 

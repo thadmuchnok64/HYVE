@@ -21,7 +21,10 @@ buses/default_bus_layout="uid://d4b3r8cupuudt"
 
 [display]
 
-window/stretch/mode="viewport"
+window/size/viewport_width=2560
+window/size/viewport_height=1600
+window/size/mode=4
+window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
 [dotnet]
@@ -184,6 +187,7 @@ UIBack={
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+scaling_3d/scale=0.3
 
 [shader_globals]
 

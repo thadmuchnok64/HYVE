@@ -8,6 +8,7 @@ public partial class InventoryManager : Node3D
 
 	public List<Collectable> items;
 	public CollectableWeapon equippedWeapon;
+	[Export] PCStateMachine pc;
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
@@ -34,6 +35,7 @@ public partial class InventoryManager : Node3D
 	public void EquipWeapon(CollectableWeapon wep)
 	{
 		equippedWeapon = wep;
-
+		pc.PopulateWeapon(wep);
+		HUDManager.instance.PlaySound(wep.equipSound);
     }
 }
