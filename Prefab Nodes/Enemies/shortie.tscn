@@ -20,6 +20,7 @@
 [ext_resource type="Script" uid="uid://taxtjnlta0dm" path="res://Scripts/Entities/Enemies/Shortie/LandState.cs" id="12_5271s"]
 [ext_resource type="Script" uid="uid://b8snm5xkoqgnw" path="res://Scripts/Entities/Enemies/IHE_Attack.cs" id="13_3cn22"]
 [ext_resource type="AudioStream" uid="uid://36rga01nwrtq" path="res://Sound/SFX/GoreSFX/Splats/Small/SmallSpalts.tres" id="13_o6i8n"]
+[ext_resource type="Curve" uid="uid://dl1ef7gft47vi" path="res://Curves/SmoothDownward.tres" id="19_yf42r"]
 [ext_resource type="Script" uid="uid://btk3dx0kmybmp" path="res://Scripts/Entities/Enemies/Shortie/LungeAttack.cs" id="21_yf42r"]
 [ext_resource type="Script" uid="uid://c1xj313qt8lx3" path="res://Scripts/Entities/Enemies/EnemyMeleeContact.cs" id="23_yf42r"]
 [ext_resource type="AudioStream" uid="uid://yc7s5e605cwt" path="res://Sound/SFX/GoreSFX/BRS_Stab_Meat_Wood_Fork.wav" id="24_3cn22"]
@@ -703,7 +704,7 @@ height = 0.7089844
 collision_layer = 4
 collision_mask = 3
 
-[node name="Enemy" type="Node3D" parent="." unique_id=157910386 node_paths=PackedStringArray("nav", "cb", "meshRoot", "anim", "startingState", "detectionSphere", "meshInstance", "bloodPoint", "trackingPoint")]
+[node name="Enemy" type="Node3D" parent="." unique_id=157910386 node_paths=PackedStringArray("nav", "cb", "meshRoot", "anim", "startingState", "detectionSphere", "meshInstance", "recoilStates", "bloodPoint", "trackingPoint")]
 script = ExtResource("7_yeeg1")
 nav = NodePath("../NavigationAgent3D")
 cb = NodePath("..")
@@ -716,6 +717,7 @@ headlessMesh = ExtResource("10_6hdvg")
 bloodSplat = ExtResource("9_5271s")
 bloodSplatSmall = ExtResource("9_5271s")
 sfx = Array[AudioStream]([ExtResource("5_oayco")])
+recoilStates = [NodePath("../States2/RecoilState")]
 bloodPoint = NodePath("../root/root/Skeleton3D/BoneAttachment3D/blud")
 trackingPoint = NodePath("../root/root/Skeleton3D/BoneAttachment3D/Tracker")
 maxHealth = 15
@@ -1017,7 +1019,7 @@ transform = Transform3D(1.00034, 0.016833616, 0.0058599324, -0.012305964, 1.0068
 [node name="BloodMist" type="GPUParticles3D" parent="root/root" unique_id=707862322]
 transform = Transform3D(1.0000002, 0, 0, 0, 0.042433776, 0.9990992, 0, -0.99909914, 0.042433776, 0.0081134625, 0, -0.014973462)
 layers = 2
-emitting = false
+gi_mode = 2
 lifetime = 0.6
 process_material = SubResource("ParticleProcessMaterial_cd861")
 draw_pass_1 = SubResource("QuadMesh_4d3fi")
@@ -1106,6 +1108,7 @@ script = ExtResource("10_oayco")
 recoilTime = 0.9
 movingState = NodePath("../ShambleState")
 deadState = NodePath("../DeadState")
+recoilOverTime = ExtResource("19_yf42r")
 animMetaState = "recoil"
 animMeta = "OneShot"
 
@@ -1144,6 +1147,7 @@ debug_path_custom_color = Color(0.981883, 0.6417844, 0.7220246, 1)
 [node name="BloodSplat" type="GPUParticles3D" parent="." unique_id=654158978]
 transform = Transform3D(-4.37114e-08, -0.9999999, 3.7252903e-09, -0.99909955, 4.3888576e-08, 0.042433776, -0.04243379, -3.7252903e-09, -0.99909925, 0.0081134625, 0.14534225, -0.010179881)
 layers = 2
+gi_mode = 2
 emitting = false
 amount = 12
 lifetime = 0.3

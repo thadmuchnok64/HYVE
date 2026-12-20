@@ -13,7 +13,6 @@ public partial class PC_Idle : PCState
 	[Export] PCState fallingState;
 
 
-    [Export] float attackStaminaCost = 25f;
 
 	[Export] float dragForce;
 
@@ -28,12 +27,10 @@ public partial class PC_Idle : PCState
         }
         if (@event.IsActionPressed("Attack"))
 		{
-			if (!stateMachine.ConsumeStamina(attackStaminaCost))
-				return null;
 			if (crouching)
-				return stateMachine.lowAttack;
+				return stateMachine.AttemptAttack(AttackType.OVERHEAD);
 			else
-				return stateMachine.standardAttack;
+				return stateMachine.AttemptAttack(AttackType.LIGHT);
 		}
 		if (@event.IsActionPressed("Block"))
 		{

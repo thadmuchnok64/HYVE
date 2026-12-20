@@ -28,7 +28,7 @@ public partial class HUDManager : Control
 	[Export] float shakeLevel = 4;
 	[Export] AudioStream trackOnSFX, trackOffSFX;
 	[Export] RichTextLabel itemCollectText;
-
+	[Export] Panel playerInfo;
 
 
 	[Export] float trackerOffset = 32;
@@ -61,7 +61,15 @@ public partial class HUDManager : Control
 			AnimateInDialogue();
 		}
 	}
+	public override void _PhysicsProcess(double delta)
+	{
+		playerInfo.Position = GetCurrentCam().UnprojectPosition(((PCStateMachine)GameMaster.Instance.GetPlayer().GetChild(0)).playerInfoPivot.GlobalPosition) - (playerInfo.Size / 2f);// - new Vector2(0, trackerOffset);
 
+	}
+	public Camera3D GetCurrentCam()
+	{
+		return GetViewport().GetCamera3D();
+	}
 
 	public void QueueDialogue(string msg)
 	{

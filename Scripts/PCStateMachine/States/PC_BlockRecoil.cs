@@ -28,11 +28,18 @@ public partial class PC_BlockRecoil : PCState
 	{
 		if (@event.IsActionPressed("Attack"))
 		{
-
+			var atak = stateMachine.AttemptAttack(AttackType.BLOCKFOLLOWUP);
+			if (atak != null)
+			{
+				anim.Set($"parameters/{animMetaState}/{animMeta}/request", (int)AnimationNodeOneShot.OneShotRequest.Abort);
+			}
+			return atak;
+			/*
 			if (!stateMachine.ConsumeStamina(stateMachine.riposteAttack.attackStaminaCost))
 				return null;
 			anim.Set($"parameters/{animMetaState}/{animMeta}/request", (int)AnimationNodeOneShot.OneShotRequest.Abort);
 			return stateMachine.riposteAttack;
+*/
 		}
 		if (@event.IsActionReleased("Block"))
 		{
@@ -53,7 +60,7 @@ public partial class PC_BlockRecoil : PCState
 		return null;
 	}
 
-	public virtual void _Move(Vector2 forw, double delta)
+	public override void _Move(Vector2 forw, double delta)
 	{
 		var force = forw.Normalized() * moveSpeed;
 		var addedForce = new Vector3(force.X, 0, force.Y);
@@ -66,8 +73,6 @@ public partial class PC_BlockRecoil : PCState
 		else
 		{
 			cb.Velocity = (new Vector3(addedForce.X, cb.Velocity.Y, addedForce.Z));
-			//GD.Print("trigger backflip");
-
 		}
 		//anim.Run();
 		//storedHForc 

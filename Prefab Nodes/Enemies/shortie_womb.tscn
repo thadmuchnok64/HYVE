@@ -477,6 +477,7 @@ script = ExtResource("13_kx5mp")
 
 [node name="BloodMistStream" parent="DeathParticles" unique_id=686913373 instance=ExtResource("7_0tsns")]
 transform = Transform3D(1, 7.404996e-29, 5.04871e-29, -7.1054274e-15, 1, -7.1054274e-15, 0, 7.1054274e-15, 1, 0, 0, 0)
+gi_mode = 2
 amount = 24
 lifetime = 1.2
 explosiveness = 0.0
@@ -484,6 +485,7 @@ process_material = SubResource("ParticleProcessMaterial_baxu1")
 
 [node name="BloodMistStream2" parent="DeathParticles" unique_id=725114850 instance=ExtResource("7_0tsns")]
 transform = Transform3D(1, 7.404996e-29, 5.04871e-29, -7.1054274e-15, 1, -7.1054274e-15, 0, 7.1054274e-15, 1, 0, 0, 0)
+gi_mode = 2
 amount = 14
 lifetime = 1.2
 explosiveness = 0.0

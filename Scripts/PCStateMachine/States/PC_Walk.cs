@@ -15,7 +15,6 @@ public partial class PC_Walk : PCState
 
 
 
-    [Export] float attackStaminaCost = 25f;
 
 
 
@@ -37,13 +36,10 @@ public partial class PC_Walk : PCState
                 return interactState;
         }
         if (@event.IsActionPressed("Attack")) {
-
-			if (!stateMachine.ConsumeStamina(attackStaminaCost))
-				return null;
 			if (crouching)
-				return stateMachine.lowAttack;
+				return stateMachine.AttemptAttack(AttackType.OVERHEAD);
 			else
-				return stateMachine.standardAttack;
+				return stateMachine.AttemptAttack(AttackType.LIGHT);
 		}
 		if (@event.IsActionPressed("Sprint"))
 		{

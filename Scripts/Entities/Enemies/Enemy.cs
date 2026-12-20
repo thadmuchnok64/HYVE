@@ -17,6 +17,7 @@ public partial class Enemy : Entity
 	[Export] Godot.Collections.Array<AudioStream> sfx;
 	[Export] AudioStream agroSFX;
 	[Export] AudioStream painSFX;
+	[Export] Godot.Collections.Array<IHE_Recoil> recoilStates;
 
 
 	[Export] protected Node3D bloodPoint;
@@ -71,12 +72,16 @@ public partial class Enemy : Entity
 
 	}
 
-	public virtual void HitEnemyFromDirection(float damage, float postureDamage, SwingDirection dir)
+	public virtual void HitEnemyFromDirection(float damage, float postureDamage, SwingDirection dir,float recoilForce)
 	{
 		TakeDamage(damage);
 		TakePostureDamage(postureDamage);
+		foreach (IHE_Recoil rec in recoilStates)
+		{
+			rec.SetRecoilForce(GameMaster.Instance.GetPlayer().GlobalPosition.DirectionTo(GlobalPosition).ReplaceY(0).Normalized(), recoilForce);
+		}
 
-        var inst = bloodSplatSmall.Instantiate();
+		var inst = bloodSplatSmall.Instantiate();
         cb.AddSibling(inst);
         ((Node3D)inst).GlobalPosition = bloodPoint.GlobalPosition;
 		if (alive && painSFX != null)

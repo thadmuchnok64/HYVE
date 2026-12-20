@@ -36,6 +36,7 @@ public partial class CameraController : Camera3D
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
+	/*
 	public override void _Process(double delta)
 	{
 		timer += (float)delta;
@@ -50,6 +51,21 @@ public partial class CameraController : Camera3D
 		UpdateFov(delta);
 		base._Process(delta);
     }
+	*/
+	public override void _PhysicsProcess(double delta)
+	{
+		timer += (float)delta;
+		var val = switchPositionCurve.Sample(Math.Clamp(timer / timeToSwitchPos, 0, 1));
+
+		GlobalPosition = prevPosition.Lerp(currentTrackingObject.GlobalPosition, val);
+		GlobalRotation = prevRot.Slerp(currentTrackingObject.GlobalBasis.GetRotationQuaternion(), cameraCurve.Sample(val)).GetEuler();
+		//Quaternion = prevRot.Slerp(currentTrackingObject.Basis.GetRotationQuaternion(), val);
+		mouseRay.GlobalPosition = ProjectPosition(GetViewport().GetMousePosition(), .1f);
+		mouseRay.LookAt(ProjectPosition(GetViewport().GetMousePosition(), 1f));
+		MouseUpdate();
+		UpdateFov(delta);
+		base._PhysicsProcess(delta);
+	}
 
 	private void MouseUpdate()
 	{

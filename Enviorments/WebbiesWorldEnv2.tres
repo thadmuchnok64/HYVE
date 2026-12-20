@@ -1,8 +1,11 @@
 [gd_resource type="Environment" format=3 uid="uid://6mjohnmvk0na"]
 
+[sub_resource type="Sky" id="Sky_srjyy"]
+
 [resource]
 background_mode = 2
 background_color = Color(1, 1, 1, 1)
+sky = SubResource("Sky_srjyy")
 ambient_light_source = 2
 ambient_light_color = Color(0.72479427, 0.9507436, 0.898399, 1)
 ambient_light_energy = 0.0

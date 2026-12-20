@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://b78xs5awfq6e7" path="res://Prefab Nodes/Effects/blood_chunks_Single_narrow.tscn" id="3_jkkfu"]
 [ext_resource type="Script" uid="uid://do173n15lvf0a" path="res://Scripts/Entities/Enemies/Centaur/Centaur.cs" id="4_8pvjw"]
 [ext_resource type="Script" uid="uid://dn60qksmgdtgc" path="res://Scripts/Entities/Enemies/IHE_Idle.cs" id="5_h8r3k"]
-[ext_resource type="ArrayMesh" uid="uid://80rpoonhyhyo" path="res://Meshes/Characters/Enemies/Centaur/HeadlessCentaur2.tres" id="6_h8r3k"]
+[ext_resource type="ArrayMesh" uid="uid://bxs746gapf1o1" path="res://Meshes/Characters/Enemies/Centaur/HeadlessCentaur2.tres" id="6_h8r3k"]
 [ext_resource type="Script" uid="uid://xh1sunvigxw0" path="res://Scripts/Entities/Enemies/IHE_Shamble.cs" id="6_jm8pr"]
 [ext_resource type="AudioStream" uid="uid://uhuprni5gvsb" path="res://Sound/SFX/GoreSFX/Sprays/BloodSpray1.wav" id="7_3ekps"]
 [ext_resource type="PackedScene" uid="uid://crat431nw3eln" path="res://Prefab Nodes/Effects/blood_chunks.tscn" id="7_jm8pr"]
@@ -19,7 +19,8 @@
 [ext_resource type="Script" uid="uid://b7buriel0y11c" path="res://Scripts/Entities/Enemies/IHE_Death.cs" id="9_wplv4"]
 [ext_resource type="Script" uid="uid://bg0cqgqescqt0" path="res://Scripts/Entities/Enemies/Centaur/BackwardsAttack.cs" id="13_2y8xp"]
 [ext_resource type="Animation" uid="uid://cnkve14061apj" path="res://Meshes/Characters/Enemies/Centaur/Anims/Limp.anim" id="14_2t50i"]
-[ext_resource type="Animation" uid="uid://blyxgdjlouvuq" path="res://Meshes/Characters/Enemies/Centaur/Anims/TongueRetract.anim" id="15_jkkfu"]
+[ext_resource type="Animation" uid="uid://b64h25i4qen4g" path="res://Meshes/Characters/Enemies/Centaur/Anims/TongueRetract.anim" id="15_jkkfu"]
+[ext_resource type="Curve" uid="uid://dl1ef7gft47vi" path="res://Curves/SmoothDownward.tres" id="15_q33vx"]
 [ext_resource type="Script" uid="uid://cgr0vs3rit0ml" path="res://Scripts/Gizmos/ChainParticleTrigger.cs" id="15_qbj3q"]
 [ext_resource type="PackedScene" uid="uid://cfi035g1ieqqq" path="res://Prefab Nodes/Effects/blood_mist.tscn" id="16_3ekps"]
 [ext_resource type="Animation" uid="uid://bllwk1pitqqep" path="res://Meshes/Characters/Enemies/Centaur/Anims/Twitch.anim" id="16_olbu4"]
@@ -6023,7 +6024,7 @@ radius = 5.0
 collision_layer = 4
 collision_mask = 7
 
-[node name="Enemy" type="Node3D" parent="." unique_id=1652376623 node_paths=PackedStringArray("headPoint", "head2Point", "bloodpoint2", "bloodMistNeck", "bloodMistTail", "nav", "cb", "meshRoot", "anim", "startingState", "detectionSphere", "meshInstance", "bloodPoint", "trackingPoint")]
+[node name="Enemy" type="Node3D" parent="." unique_id=1652376623 node_paths=PackedStringArray("headPoint", "head2Point", "bloodpoint2", "bloodMistNeck", "bloodMistTail", "nav", "cb", "meshRoot", "anim", "startingState", "detectionSphere", "meshInstance", "recoilStates", "bloodPoint", "trackingPoint")]
 script = ExtResource("4_8pvjw")
 headlessMesh2 = ExtResource("2_2t50i")
 headPoint = NodePath("../MeshRoot/root/Skeleton3D/BoneAttachment3D3")
@@ -6043,6 +6044,7 @@ headlessMesh = ExtResource("6_h8r3k")
 bloodSplat = ExtResource("7_jm8pr")
 bloodSplatSmall = ExtResource("8_olo3s")
 sfx = Array[AudioStream]([ExtResource("7_3ekps"), ExtResource("8_ewuy8"), ExtResource("9_d33vv")])
+recoilStates = [NodePath("States/RECOIL")]
 bloodPoint = NodePath("../MeshRoot/root/Skeleton3D/BoneAttachment3D2")
 trackingPoint = NodePath("../MeshRoot/root/Skeleton3D/BoneAttachment3D3/Trackpoint")
 maxHealth = 250
@@ -6101,6 +6103,7 @@ animMeta = "backscratch"
 script = ExtResource("9_bu1u3")
 movingState = NodePath("../PERSUE")
 deadState = NodePath("../DEATH")
+recoilOverTime = ExtResource("15_q33vx")
 animMetaState = "recoil"
 animMeta = "strike"
 
@@ -6557,9 +6560,11 @@ script = ExtResource("15_qbj3q")
 
 [node name="BloodMist" parent="MeshRoot/root/Skeleton3D/BoneAttachment3D3/DeathParticles" unique_id=707862322 instance=ExtResource("16_3ekps")]
 transform = Transform3D(1.0000004, -3.7252903e-09, -7.450581e-09, -7.450581e-09, 1, 0, 0, 0, 1, 0, 0, 0)
+gi_mode = 2
 
 [node name="BloodMistPulse" parent="MeshRoot/root/Skeleton3D/BoneAttachment3D3/DeathParticles" unique_id=554541527 instance=ExtResource("17_ewuy8")]
 transform = Transform3D(1.0000004, -3.7252903e-09, -7.450581e-09, -7.450581e-09, 1, 0, 0, 0, 1, 0, 0, 0)
+gi_mode = 2
 
 [node name="BoneAttachment3D4" type="BoneAttachment3D" parent="MeshRoot/root/Skeleton3D" unique_id=112784467]
 transform = Transform3D(1, 5.5084037e-14, -2.8277193e-06, -2.8277188e-06, -1.1920928e-07, -0.9999999, -3.8459592e-13, 0.9999999, -1.1920928e-07, 1.110223e-16, -0.003884524, 0.008036642)
@@ -6572,12 +6577,14 @@ script = ExtResource("15_qbj3q")
 
 [node name="BloodMist" parent="MeshRoot/root/Skeleton3D/BoneAttachment3D4/DeathParticles" unique_id=446086289 instance=ExtResource("16_3ekps")]
 transform = Transform3D(1.0000004, -4.502182e-09, -4.138024e-09, -7.450581e-09, 0.8957273, 0.44460392, 0, -0.44460392, 0.8957273, 2.233218e-09, 0.043818057, -0.10312529)
+gi_mode = 2
 amount = 16
 lifetime = 1.0
 process_material = SubResource("ParticleProcessMaterial_pliud")
 
 [node name="BloodMistPulse" parent="MeshRoot/root/Skeleton3D/BoneAttachment3D4/DeathParticles" unique_id=889309468 instance=ExtResource("17_ewuy8")]
 transform = Transform3D(1.0000004, -3.7252903e-09, -7.450581e-09, -7.450581e-09, 1, 0, 0, 0, 1, -4.393337e-08, 0.15290566, -0.23049204)
+gi_mode = 2
 
 [node name="BloodPoint2" type="Node3D" parent="MeshRoot/root/Skeleton3D/BoneAttachment3D4" unique_id=1420227515]
 transform = Transform3D(1, 0, 0, 0, -0.23638032, 0.9716606, 0, -0.9716606, -0.23638032, -2.302969e-11, 0.00063660694, -0.0017274687)

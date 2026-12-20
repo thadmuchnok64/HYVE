@@ -11,6 +11,7 @@ public partial class PC_Attack : PCState
 	[Export] PCState blockState;
 
 	[Export] float followUpMinTime = -1; // -1 = cant followup
+	[Export] float followUpMaxTime = -1;
 	[Export] float tempLength = .8f;
 	[Export] public float attackStaminaCost = 25f;
 	[Export] string animMeta2;
@@ -24,7 +25,7 @@ public partial class PC_Attack : PCState
 	// Called when the node enters the scene tree for the first time.
 	public override PCState ManageInput(InputEvent @event)
 	{
-		if(followUpMinTime>-1 && timer >= followUpMinTime)
+		if(followUpMinTime>-1 && timer >= followUpMinTime && timer <= followUpMaxTime)
 		if (@event.IsActionPressed("Attack"))
 		{
 				if (attackFollowup == null || !stateMachine.ConsumeStamina(attackStaminaCost))
@@ -35,6 +36,17 @@ public partial class PC_Attack : PCState
 				return attackFollowup;
 		}
 		return null;
+	}
+
+	public PC_Attack IsFollowupValid() // Returns followup if valid, otherwise returns itself
+	{
+		if (attackFollowup != null &&
+			(followUpMinTime > -1 && timer >= followUpMinTime && timer <= followUpMaxTime))
+		{
+			return (PC_Attack)attackFollowup;
+		}
+		else
+			return this;
 	}
 	public override PCState PhysicsProcess(double delta)
 	{
@@ -80,9 +92,13 @@ public partial class PC_Attack : PCState
 
 	}
 
+	public override void _Process(double delta)
+	{
+		timer += (float)delta; // This timer is independent of the statemachine timer because 
+	}
+
 	public override PCState Process(double delta)
 	{
-		timer += (float)delta;
 		if (timer > tempLength)
 		{
 			if (Input.IsActionPressed("Block"))

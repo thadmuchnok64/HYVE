@@ -10,7 +10,6 @@ public partial class PC_Sprint : PCState
 	[Export] PCState walkState;
 	[Export] PCState recoilState;
 	[Export] PCState fallingState;
-	[Export] float attackStaminaCost = 60;
 
 
     [Export] float minSpeed = .05f;
@@ -31,9 +30,7 @@ public partial class PC_Sprint : PCState
 		}
         if (@event.IsActionPressed("Attack"))
         {
-            if (!stateMachine.ConsumeStamina(attackStaminaCost))
-                return null;
-                return stateMachine.runningAttack;
+			return stateMachine.AttemptAttack(AttackType.RUNNING);
         }
         return null;
 	}

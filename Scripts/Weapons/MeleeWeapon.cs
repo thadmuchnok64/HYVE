@@ -15,6 +15,7 @@ public partial class MeleeWeapon : Weapon
     [Export] float heavyPosture = 120;
 	List<Enemy> enemiesHitThisSwing;
 	[Export] Godot.Collections.Array<WeaponHitCollider> colliders;
+	[Export] public float knockbackForce = .5f;
 
 	[Export] public PC_Attack standardAttack;
 	[Export] public PC_Attack lowAttack;
@@ -134,7 +135,7 @@ public partial class MeleeWeapon : Weapon
 				if (em is Enemy && ((Enemy)em).alive)
 				{
 					if (!enemiesHitThisSwing.Contains(em))
-						((Enemy)em).HitEnemyFromDirection(NetDamage(), NetPosture(), swingDir);
+						((Enemy)em).HitEnemyFromDirection(NetDamage(), NetPosture(), swingDir, knockbackForce);
 					if (((Enemy)em).alive)
 					{
 						if (enemiesHitThisSwing.Count <= 0)

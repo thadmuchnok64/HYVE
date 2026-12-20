@@ -7,7 +7,7 @@ public partial class ShortieWomb : Enemy
 	[Export] Node3D childrenParent;
 	[Export] ChainParticleTrigger deathParticles;
 	int currentChildren;
-	public override void HitEnemyFromDirection(float damage, float postureDamage, SwingDirection dir)
+	public override void HitEnemyFromDirection(float damage, float postureDamage, SwingDirection dir,float recoilForce)
 	{
 		TakeDamage(damage);
 		TakePostureDamage(postureDamage);

@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
+using System.Security.Cryptography;
 
 public partial class PCStateMachine : Entity
 {
@@ -19,6 +20,7 @@ public partial class PCStateMachine : Entity
 	[Export] Node3D lockonCameraPoint;
 	[Export] Node3D weaponPoint;
 	[Export] Godot.Collections.Array<Weapon> potentialWeapons;
+	[Export] public Node3D playerInfoPivot;
 
 	[Export] PCState startingState;
 	[Export] PCState fallingState;
@@ -373,6 +375,36 @@ public partial class PCStateMachine : Entity
 		}
 	}
 
+	public PC_Attack AttemptAttack(AttackType type)
+	{
+		PC_Attack pendingAttack = null;
+		if (type == AttackType.OVERHEAD && ConsumeStamina(lowAttack.attackStaminaCost))
+		{
+			if (lowAttack == null)
+				return null;
+			pendingAttack = lowAttack;
+		}
+		else if (type == AttackType.LIGHT && ConsumeStamina(standardAttack.attackStaminaCost))
+		{
+			if (standardAttack == null)
+				return null;
+			pendingAttack = standardAttack;
+		}
+		else if (type == AttackType.RUNNING && ConsumeStamina(runningAttack.attackStaminaCost))
+		{
+			if (runningAttack == null)
+				return null;
+			pendingAttack = runningAttack;
+		}
+		else if (type == AttackType.BLOCKFOLLOWUP && ConsumeStamina(riposteAttack.attackStaminaCost))
+		{
+			if (riposteAttack == null)
+				return null;
+			pendingAttack = riposteAttack;
+		}
+
+		return (pendingAttack.IsFollowupValid());
+	}
 
 	#region Anim Events
 
