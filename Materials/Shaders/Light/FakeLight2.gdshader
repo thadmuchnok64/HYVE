@@ -15,17 +15,17 @@ void vertex() {
 }
 
 vec3 get_world_position(vec2 uv, float depth, mat4 inv_proj, mat4 inv_view) {
-    // Convert UV and depth to Normalized Device Coordinates (NDC)
-    // Note: In Godot 4 (Vulkan/Forward+), depth is already in the [0, 1] range
-    vec3 ndc = vec3(uv * 2.0 - 1.0, depth);
-    
-    // Transform from clip space to view space
-    vec4 view_pos = inv_proj * vec4(ndc, 1.0);
-    view_pos.xyz /= view_pos.w;
-    
-    // Transform from view space to world space
-    vec4 world_pos = inv_view * vec4(view_pos.xyz, 1.0);
-    return world_pos.xyz;
+	// Convert UV and depth to Normalized Device Coordinates (NDC)
+	// Note: In Godot 4 (Vulkan/Forward+), depth is already in the [0, 1] range
+	vec3 ndc = vec3(uv * 2.0 - 1.0, depth);
+	
+	// Transform from clip space to view space
+	vec4 view_pos = inv_proj * vec4(ndc, 1.0);
+	view_pos.xyz /= view_pos.w;
+	
+	// Transform from view space to world space
+	vec4 world_pos = inv_view * vec4(view_pos.xyz, 1.0);
+	return world_pos.xyz;
 }
 void fragment() {
 	// Sample view-space normal in [0.0, 1.0]
@@ -38,7 +38,7 @@ void fragment() {
 	vec3 rawDis = vertex_local;
 	float depth = texture(depth_texture, SCREEN_UV).r;
 	float noise = texture(lightNoise,SCREEN_UV).r/.05f;
-    vec3 world_pos = get_world_position(SCREEN_UV, depth, INV_PROJECTION_MATRIX, INV_VIEW_MATRIX);
+	vec3 world_pos = get_world_position(SCREEN_UV, depth, INV_PROJECTION_MATRIX, INV_VIEW_MATRIX);
 	
 	float alph = (1.0-dot(normal_ws,rawDis))*0.5 + 0.5;
 	float lerpVal = length(world_pos - NODE_POSITION_WORLD);

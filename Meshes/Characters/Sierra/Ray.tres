@@ -1,8 +1,7 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://guitsb6ognur"]
 
-[ext_resource type="Texture2D" uid="uid://bya1ujjx87rye" path="res://Meshes/Characters/Sierra/Rav_0.png" id="1_5xnoy"]
-[ext_resource type="Texture2D" uid="uid://cgw8hwpvilkn8" path="res://Meshes/Characters/Sierra/Rav_1.png" id="2_r867g"]
-
+[ext_resource type="Texture2D" uid="uid://cwoxrx7xihwq7" path="res://Meshes/Characters/Sierra/Rav_0.png" id="1_5xnoy"]
+[ext_resource type="Texture2D" uid="uid://cyvocnwle6cnq" path="res://Meshes/Characters/Sierra/Rav_1.png" id="2_r867g"]
 
 [resource]
 diffuse_mode = 3

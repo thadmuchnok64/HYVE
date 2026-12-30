@@ -1,0 +1,214 @@
+[gd_scene format=3 uid="uid://b3cpvph6tg4px"]
+
+[ext_resource type="Script" uid="uid://d1nptl0lpmm8j" path="res://Scripts/Entities/Enemies/EnemyHitBox.cs" id="1_bdp38"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v5iva"]
+radius = 0.11425781
+height = 0.4086914
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_c52w7"]
+radius = 0.08496094
+height = 0.3334961
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mjy4e"]
+radius = 0.0625
+height = 0.3334961
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0w3xj"]
+radius = 0.0546875
+height = 0.39379883
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_o4mtg"]
+radius = 0.03466797
+height = 0.21691895
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_no4jc"]
+radius = 0.049804688
+height = 0.32720947
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mjy4e"]
+radius = 0.087
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bdp38"]
+radius = 0.068359375
+height = 0.16503906
+
+[node name="DefaultHitboxKit" type="Node3D" unique_id=587987610]
+
+[node name="Spine1" type="BoneAttachment3D" parent="." unique_id=1151056149]
+transform = Transform3D(0.99787676, -0.064798385, -0.0065547028, 0.064967565, 0.9832654, 0.17020099, -0.004583737, -0.1702655, 0.98538756, 0.016614515, 0.6918504, -0.029276328)
+bone_name = "spine_01.x"
+bone_idx = 1
+
+[node name="Area3D" type="Area3D" parent="Spine1" unique_id=69742994]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Spine1/Area3D" unique_id=750810073]
+transform = Transform3D(0.99997234, 0.006525807, 0.0037268163, -0.0067525604, 0.9979004, 0.064446, -0.0032984116, -0.064469315, 0.9979162, -0.008035645, 0.09825015, 0.016010426)
+shape = SubResource("CapsuleShape3D_v5iva")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="Spine2" type="BoneAttachment3D" parent="." unique_id=171935896]
+transform = Transform3D(0.9990474, -0.03586503, 0.024849864, 0.043442298, 0.76445526, -0.64321125, 0.0040721777, 0.6436782, 0.76528525, 0.0013642749, 0.9243813, -0.019636197)
+bone_name = "spine_03.x"
+bone_idx = 3
+
+[node name="Area3D" type="Area3D" parent="Spine2" unique_id=545237134]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Spine2/Area3D" unique_id=1474454917]
+transform = Transform3D(-0.0065280125, 0.9999062, 0.0037268493, -0.9978956, -0.006750757, 0.064447016, 0.06447241, -0.0033117405, 0.9979147, -0.008520361, 0.024137497, 0.020799577)
+shape = SubResource("CapsuleShape3D_c52w7")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="LeftThigh" type="BoneAttachment3D" parent="." unique_id=793111460]
+transform = Transform3D(0.6749955, 0.33203107, -0.65889084, 0.41366622, -0.90976816, -0.034677323, -0.6109518, -0.24915372, -0.7514393, 0.090868086, 0.58020794, -0.0026166218)
+bone_name = "thigh_stretch.l"
+bone_idx = 27
+
+[node name="Area3D" type="Area3D" parent="LeftThigh" unique_id=1195510865]
+transform = Transform3D(0.0411781, 0.9991518, 0, -0.9991518, 0.0411781, 0, 0, 0, 1, 0, 0, 0)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LeftThigh/Area3D" unique_id=749557733]
+transform = Transform3D(-0.0065281093, 0.9999061, 0.0037271082, -0.9978989, -0.006750673, 0.064447194, 0.064469784, -0.003311649, 0.99791586, -0.052705556, 0.02443561, 0.020945728)
+shape = SubResource("CapsuleShape3D_mjy4e")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="LeftCalf" type="BoneAttachment3D" parent="." unique_id=2138799976]
+transform = Transform3D(0.75064874, -0.048881356, -0.658891, -0.09522124, -0.99485195, -0.03467656, -0.6538039, 0.08877038, -0.751439, 0.16972618, 0.36413604, -0.061791167)
+bone_name = "leg_stretch.l"
+bone_idx = 29
+
+[node name="Area3D" type="Area3D" parent="LeftCalf" unique_id=165066012]
+transform = Transform3D(0.0411781, 0.9991518, 0, -0.9991518, 0.0411781, 0, 0, 0, 1, -0.005124493, 0.124341495, 0)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LeftCalf/Area3D" unique_id=707976231]
+transform = Transform3D(-0.006528139, 0.9999061, 0.0037271082, -0.9979008, -0.0067505836, 0.064447284, 0.06447026, -0.0033115, 0.9979161, -0.052705556, 0.02443561, 0.02094572)
+shape = SubResource("CapsuleShape3D_0w3xj")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="RightCalf" type="BoneAttachment3D" parent="." unique_id=348398802]
+transform = Transform3D(0.80497414, 0.017421434, 0.5930542, 0.06305666, -0.99641967, -0.056318652, 0.5899496, 0.08273111, -0.80319065, -0.1429248, 0.36460006, -0.060005702)
+bone_name = "leg_stretch.r"
+bone_idx = 35
+
+[node name="Area3D" type="Area3D" parent="RightCalf" unique_id=84015925]
+transform = Transform3D(0.0411781, 0.9991518, 0, -0.9991518, 0.0411781, 0, 0, 0, 1, -0.005124493, 0.124341495, 0)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RightCalf/Area3D" unique_id=663475008]
+transform = Transform3D(-0.0065288767, 0.9999124, 0.003726609, -0.9979005, -0.006750785, 0.06444472, 0.06447041, -0.0033114478, 0.99791795, -0.08285412, 0.024639137, 0.02104558)
+shape = SubResource("CapsuleShape3D_0w3xj")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="LeftUpperArm" type="BoneAttachment3D" parent="." unique_id=796726467]
+transform = Transform3D(-0.17087346, 0.19959727, 0.9648641, 0.20671168, -0.95020807, 0.2331742, 0.96336496, 0.23929144, 0.12110662, 0.1639111, 0.9320577, -0.024183165)
+bone_name = "arm_stretch.l"
+bone_idx = 17
+
+[node name="Area3D" type="Area3D" parent="LeftUpperArm" unique_id=1723232721]
+transform = Transform3D(0.0411781, 0.9991518, 0, -0.9991518, 0.0411781, 0, 0, 0, 1, -0.005124493, 0.124341495, 0)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LeftUpperArm/Area3D" unique_id=243688804]
+transform = Transform3D(-0.006527856, 0.9999061, 0.0037270915, -0.99790317, -0.0067506284, 0.06444729, 0.064470604, -0.0033115344, 0.99791616, 0.03570392, 0.02346073, 0.014801802)
+shape = SubResource("CapsuleShape3D_o4mtg")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="RightUpperArm" type="BoneAttachment3D" parent="." unique_id=825908402]
+transform = Transform3D(-0.10470929, 0.0064882967, -0.9944817, 0.19035599, -0.9813573, -0.026445357, -0.97611475, -0.19207442, 0.10152231, -0.16119297, 0.9179209, -0.02550827)
+bone_name = "arm_stretch.r"
+bone_idx = 7
+
+[node name="Area3D" type="Area3D" parent="RightUpperArm" unique_id=789288585]
+transform = Transform3D(0.0411781, 0.9991518, 0, -0.9991518, 0.0411781, 0, 0, 0, 1, -0.005124493, 0.124341495, 0)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RightUpperArm/Area3D" unique_id=819783139]
+transform = Transform3D(-0.006527856, 0.9999061, 0.0037270915, -0.99790317, -0.0067506284, 0.06444729, 0.064470604, -0.0033115344, 0.99791616, 0.03570392, 0.02346073, 0.014801802)
+shape = SubResource("CapsuleShape3D_o4mtg")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="LeftForearm" type="BoneAttachment3D" parent="." unique_id=1609823119]
+transform = Transform3D(-0.2622429, -0.016299658, 0.96486413, 0.88320374, -0.4069148, 0.23317413, 0.38881928, 0.91331995, 0.12110651, 0.19675076, 0.7757202, 0.015187419)
+bone_name = "forearm_stretch.l"
+bone_idx = 19
+
+[node name="Area3D" type="Area3D" parent="LeftForearm" unique_id=1194139058]
+transform = Transform3D(0.0411781, 0.9991518, 0, -0.9991518, 0.0411781, 0, 0, 0, 1, -0.005124493, 0.124341495, 0)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LeftForearm/Area3D" unique_id=520395299]
+transform = Transform3D(-0.006527841, 0.9999069, 0.0037270933, -0.9979032, -0.0067507327, 0.064447105, 0.06447058, -0.0033114403, 0.99791694, -0.01947783, 0.017452504, 0.015396587)
+shape = SubResource("CapsuleShape3D_no4jc")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="RightForearm" type="BoneAttachment3D" parent="." unique_id=337457803]
+transform = Transform3D(-0.0051297466, 0.10478439, -0.9944818, -0.9542921, -0.2977013, -0.026445182, -0.2988299, 0.94889027, 0.101522155, -0.16012543, 0.7564584, -0.057110213)
+bone_name = "forearm_stretch.r"
+bone_idx = 9
+
+[node name="Area3D" type="Area3D" parent="RightForearm" unique_id=324489447]
+transform = Transform3D(0.0411781, 0.9991518, 0, -0.9991518, 0.0411781, 0, 0, 0, 1, -0.005124493, 0.124341495, 0)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RightForearm/Area3D" unique_id=447694857]
+transform = Transform3D(-0.006527841, 0.9999069, 0.0037270933, -0.9979032, -0.0067507327, 0.064447105, 0.06447058, -0.0033114403, 0.99791694, -0.01947783, 0.017452504, 0.015396587)
+shape = SubResource("CapsuleShape3D_no4jc")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="RightThigh" type="BoneAttachment3D" parent="." unique_id=1749543619]
+transform = Transform3D(0.68897295, -0.4166581, 0.5930534, -0.48071906, -0.8750643, -0.056319218, 0.54242575, -0.24628961, -0.803191, -0.04396753, 0.5724299, -0.0015113553)
+bone_name = "thigh_stretch.r"
+bone_idx = 33
+
+[node name="Area3D" type="Area3D" parent="RightThigh" unique_id=846308935]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -0.02218521, 2.8323914e-09, -0.023444436)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RightThigh/Area3D" unique_id=1097708124]
+transform = Transform3D(-0.0065281093, 0.9999061, 0.0037271082, -0.9978989, -0.006750673, 0.064447194, 0.064469784, -0.003311649, 0.99791586, -0.052705556, 0.02443561, 0.020945728)
+shape = SubResource("CapsuleShape3D_mjy4e")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="Head" type="BoneAttachment3D" parent="." unique_id=1993382664]
+transform = Transform3D(0.9906081, -0.13015482, 0.041890956, 0.12737432, 0.9898301, 0.06333566, -0.0497084, -0.05740505, 0.9971124, -0.0047342908, 1.0552409, 0.08053355)
+bone_name = "head.x"
+bone_idx = 5
+
+[node name="Area3D" type="Area3D" parent="Head" unique_id=1545294279]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bdp38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Head/Area3D" unique_id=278537816]
+transform = Transform3D(0.99997234, 0.006525807, 0.0037268163, -0.0067525604, 0.9979004, 0.064446, -0.0032984116, -0.064469315, 0.9979162, -0.008035645, 0.09825015, 0.016010426)
+shape = SubResource("SphereShape3D_mjy4e")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Head/Area3D" unique_id=144350415]
+transform = Transform3D(0.99997187, 0.0065258183, 0.0037268177, -0.0067520454, 0.9979004, 0.06444601, -0.0032981262, -0.06446931, 0.9979162, -0.00846763, 0.03219819, 0.020277739)
+shape = SubResource("CapsuleShape3D_bdp38")
+debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)

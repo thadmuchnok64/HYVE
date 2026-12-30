@@ -37,7 +37,7 @@ _surfaces = [{
 "primitive": 3,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 16,
-"vertex_data": PackedByteArray("/1uSObGGgzmp7nM5VCVDOrGGgzmp7nM5VCVDOuRm2Lip7nO5VCVDOrGGgzmp7nO5/1uSObGGgzmp7nO5VCVDOrGGgzmp7nO5/1uSObGGgzmp7nO5/1uSOeRm2Lip7nM5VCVDOuRm2Lip7nM5VCVDOrGGgzmp7nM5/1uSOeRm2Lip7nO5/1uSObGGgzmp7nM5o8SxOSOsEblhHTU5o8SxOSOsEblhHTW5A3EzOiOsEblhHTU5A3EzOiOsEblhHTW5/z//f7q/Q8D/v/9/SoDs/5fdyy7/uG/a////v7R/7P8AAP+/SoASgP///7+6v7q/AAD/v0v/0p8zUZdd/7iPpcuul12uyobj/7//f0v/LOBnIssursp3nP8//3+0fxKA4mw5JtnkB7bGWRwTzuqVsxyTOSbO6mnMOKYcE9nk9sk=")
+"vertex_data": PackedByteArray("/1uSObGGgzmp7nM5VCVDOrGGgzmp7nM5VCVDOuRm2Lip7nO5VCVDOrGGgzmp7nO5/1uSObGGgzmp7nO5VCVDOrGGgzmp7nO5/1uSObGGgzmp7nO5/1uSOeRm2Lip7nM5VCVDOuRm2Lip7nM5VCVDOrGGgzmp7nM5/1uSOeRm2Lip7nO5/1uSObGGgzmp7nM5o8SxOSOsEblhHTU5o8SxOSOsEblhHTW5A3EzOiOsEblhHTU5A3EzOiOsEblhHTW5/z//f7q/Q8D/v/9/SoDs/5fdyy4+uEnd////v7R/7P8AAP+/SoASgP///7+6v7q/AAD/v0n/0p8zUZddPri1osuul11ZwwLk/7//f0n/LOBnIssuWcP7m/8//3+0fxKA4mw5JuzlvbXGWRwTeOrlsxyTOSZ46hnMOKYcE+zlQco=")
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_56amt")

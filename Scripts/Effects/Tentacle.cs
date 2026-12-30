@@ -26,8 +26,11 @@ public partial class Tentacle : Tendral
 		base._Ready();
 		foreach (var contact in contacts)
 		{
-			contact.enemyRef = enem;
-			contact.tentacle = this;
+			if (contact != null) // TODO: Review this. i forget what this does and its causing bugs.
+			{
+				contact.enemyRef = enem;
+				contact.tentacle = this;
+			}
 		}
 		//projectile.Launch(Vector3.Up);
 	}

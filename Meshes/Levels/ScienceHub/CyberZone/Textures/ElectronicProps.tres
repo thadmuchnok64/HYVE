@@ -10,3 +10,4 @@ shader = ExtResource("1_0mj43")
 shader_parameter/MainTex2 = ExtResource("3_6imyu")
 shader_parameter/DepthFade = false
 shader_parameter/Emission = ExtResource("2_0mj43")
+shader_parameter/EmissiveBoost = 1.0

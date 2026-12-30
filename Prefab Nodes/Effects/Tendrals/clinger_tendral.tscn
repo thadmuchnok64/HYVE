@@ -82,8 +82,8 @@ projectilePrefab = ExtResource("2_erlle")
 ik = NodePath("Armature/Skeleton3D/FABRIK3D")
 retractAngle = 1.5
 retractSound = ExtResource("3_6ne15")
-tendralStretchPoint = NodePath("Armature/Skeleton3D/BoneAttachment3D")
-contacts = [NodePath("Armature/Skeleton3D/BoneAttachment3D/Area3D"), NodePath("Armature/Skeleton3D/BoneAttachment3D4/Area3D"), NodePath("Armature/Skeleton3D/BoneAttachment3D2/Area3D"), NodePath("Armature/Skeleton3D/BoneAttachment3D3/Area3D")]
+tendralStretchPoint = NodePath("Armature/Skeleton3D/TendralPoint1")
+contacts = [NodePath("Armature/Skeleton3D/TentralSegmentArea1"), NodePath("Armature/Skeleton3D/TentralSegmentArea2"), NodePath("Armature/Skeleton3D/TentralSegmentArea3"), NodePath("Armature/Skeleton3D/TendralSegmentArea4")]
 baseLength = 0.987
 path = NodePath("Armature/Skeleton3D/Path3D")
 skeleton = NodePath("Armature/Skeleton3D")
@@ -100,6 +100,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(0, -8.952132e-05, 0)
 bones/0/rotation = Quaternion(0.99999976, -1.495036e-08, 6.327538e-08, 0.000742034)
 bones/0/scale = Vector3(1, 1, 1.0000001)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/name = "TendralBone.001"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 4.69759e-09, -1.4302365e-11, -4.697593e-09, 1.0000001, -0.00023390757, 1.32035615e-11, 0.00023390757, 1.0000001, 8.940702e-11, 0.002980767, -3.090719e-10)
@@ -107,6 +108,7 @@ bones/1/enabled = true
 bones/1/position = Vector3(8.940702e-11, 0.002980767, -3.090719e-10)
 bones/1/rotation = Quaternion(0.00011695377, -6.876481e-12, -2.3487958e-09, 1)
 bones/1/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/1/skin_scale = Vector3(1, 1, 1)
 bones/2/name = "TendralBone.002"
 bones/2/parent = 1
 bones/2/rest = Transform3D(1, 3.5602715e-10, 6.836518e-12, -3.560271e-10, 0.9999999, -1.7728249e-05, -6.8428306e-12, 1.7728249e-05, 0.9999999, 8.940687e-11, 0.0035384246, 4.517471e-10)
@@ -114,6 +116,7 @@ bones/2/enabled = true
 bones/2/position = Vector3(8.940687e-11, 0.0035384246, 4.517471e-10)
 bones/2/rotation = Quaternion(8.864125e-06, 3.4198373e-12, -1.7801358e-10, 1)
 bones/2/scale = Vector3(1, 0.9999999, 0.9999999)
+bones/2/skin_scale = Vector3(1, 1, 1)
 bones/3/name = "TendralBone.003"
 bones/3/parent = 2
 bones/3/rest = Transform3D(1, 4.0363668e-10, 3.1698045e-12, -4.0363662e-10, 1, -2.0098094e-05, -3.177917e-12, 2.0098094e-05, 1, 8.940705e-11, 0.0035893219, -3.089656e-10)
@@ -121,6 +124,7 @@ bones/3/enabled = true
 bones/3/position = Vector3(8.940705e-11, 0.0035893219, -3.089656e-10)
 bones/3/rotation = Quaternion(1.0049047e-05, 1.5869303e-12, -2.0181833e-10, 1)
 bones/3/scale = Vector3(1, 1, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
 bones/4/name = "TendralBone.004"
 bones/4/parent = 3
 bones/4/rest = Transform3D(1, -1.1749526e-08, -1.1141618e-11, 1.1749531e-08, 0.9999998, 0.0005850455, 4.267609e-12, -0.00058504555, 0.99999976, 8.940702e-11, 0.0036488203, -3.0926223e-10)
@@ -128,6 +132,7 @@ bones/4/enabled = true
 bones/4/position = Vector3(8.940702e-11, 0.0036488203, -3.0926223e-10)
 bones/4/rotation = Quaternion(-0.0002925228, -3.852308e-12, 5.8747656e-09, 0.99999994)
 bones/4/scale = Vector3(1, 1, 0.99999994)
+bones/4/skin_scale = Vector3(1, 1, 1)
 bones/5/name = "TendralBoneTarget"
 bones/5/parent = 4
 bones/5/rest = Transform3D(1, 3.6099095e-08, 2.4423649e-08, -3.605513e-08, 0.9999985, -0.0017974854, -2.4488497e-08, 0.0017974856, 0.9999984, 8.940684e-11, 0.0024612008, 4.4951204e-10)
@@ -135,6 +140,7 @@ bones/5/enabled = true
 bones/5/position = Vector3(8.940684e-11, 0.0024612008, 4.4951204e-10)
 bones/5/rotation = Quaternion(0.0008987431, 1.2228043e-08, -1.8038564e-08, 0.9999996)
 bones/5/scale = Vector3(1, 1.0000001, 1)
+bones/5/skin_scale = Vector3(1, 1, 1)
 bones/6/name = "TendralBoneTarget_end"
 bones/6/parent = 5
 bones/6/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000509851, 0)
@@ -142,6 +148,7 @@ bones/6/enabled = true
 bones/6/position = Vector3(0, 0.000509851, 0)
 bones/6/rotation = Quaternion(0, 0, 0, 1)
 bones/6/scale = Vector3(1, 1, 1)
+bones/6/skin_scale = Vector3(1, 1, 1)
 
 [node name="Cube_001" type="MeshInstance3D" parent="Armature/Skeleton3D" unique_id=1691644448]
 layers = 4
@@ -167,10 +174,12 @@ settings/0/joints/0/rotation_axis = 3
 settings/0/joints/0/limitation = SubResource("JointLimitationCone3D_6ne15")
 settings/0/joints/0/limitation/right_axis = 0
 settings/0/joints/0/limitation/rotation_offset = Quaternion(0, 0, 0, 1)
+settings/0/joints/0/use_rest_for_limitation = false
 settings/0/joints/1/rotation_axis = 3
 settings/0/joints/1/limitation = SubResource("JointLimitationCone3D_erlle")
 settings/0/joints/1/limitation/right_axis = 0
 settings/0/joints/1/limitation/rotation_offset = Quaternion(0, 0, 0, 1)
+settings/0/joints/1/use_rest_for_limitation = false
 settings/0/joints/2/rotation_axis = 3
 settings/0/joints/2/limitation = null
 settings/0/joints/3/rotation_axis = 3
@@ -180,86 +189,86 @@ settings/0/joints/4/limitation = null
 settings/0/joints/5/rotation_axis = 3
 settings/0/joints/5/limitation = null
 
-[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Armature/Skeleton3D" unique_id=1865615199]
-transform = Transform3D(0.9999436, 0.010514255, 0.0014830497, 0.010567683, -0.9990451, -0.04239409, 0.0010358912, 0.04240741, -0.99909997, 6.8598296e-05, -0.006547504, -0.00043332903)
-bone_name = "TendralBone.002"
-bone_idx = 2
-
-[node name="Area3D" type="Area3D" parent="Armature/Skeleton3D/BoneAttachment3D" unique_id=298313115 node_paths=PackedStringArray("tentacle")]
-transform = Transform3D(1, 3.7252903e-09, 3.783498e-10, 0, 1, -7.450581e-09, 2.910383e-10, 0, 0.9999998, 0, 0, 0)
+[node name="TentralSegmentArea1" type="Area3D" parent="Armature/Skeleton3D" unique_id=298313115 node_paths=PackedStringArray("tentacle", "trackingPoint")]
+transform = Transform3D(0.9999437, 0.010514259, 0.0014830498, 0.010567684, -0.9990452, -0.04239407, 0.001035891, 0.04240741, -0.9990999, 6.85983e-05, -0.0065475046, -0.00043332909)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("5_t4d4t")
-tentacle = NodePath("../../../..")
+tentacle = NodePath("../../..")
+trackingPoint = NodePath("../TendralPoint1")
 baseDamage = 10.0
 attackHitSFX = ExtResource("6_j70ge")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Armature/Skeleton3D/BoneAttachment3D/Area3D" unique_id=1056497042]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Armature/Skeleton3D/TentralSegmentArea1" unique_id=1056497042]
 transform = Transform3D(0.040000003, 1.3271347e-08, -5.802576e-10, -9.749783e-09, 0.04, 4.156027e-08, 2.05182e-09, -4.4121407e-08, 0.03999966, 3.8475991e-07, 0.0018090867, -5.529728e-09)
 shape = SubResource("CapsuleShape3D_6ne15")
 debug_color = Color(0.99607843, 0, 0.16862746, 1)
 
-[node name="BoneAttachment3D4" type="BoneAttachment3D" parent="Armature/Skeleton3D" unique_id=136266769]
-transform = Transform3D(0.9999436, 0.01051423, 0.0014832363, 0.010567683, -0.9990444, -0.042411804, 0.0010358912, 0.042425126, -0.9990993, 3.13944e-05, -0.0030124607, -0.0005834467)
-bone_name = "TendralBone.001"
-bone_idx = 1
-
-[node name="Area3D" type="Area3D" parent="Armature/Skeleton3D/BoneAttachment3D4" unique_id=1724075641 node_paths=PackedStringArray("tentacle")]
-transform = Transform3D(1, -1.8626451e-09, -6.1118044e-10, 0, 1.0000004, 1.1175871e-08, 8.731149e-11, -1.4901161e-08, 1.0000004, 0, 0, 0)
+[node name="TentralSegmentArea2" type="Area3D" parent="Armature/Skeleton3D" unique_id=1724075641 node_paths=PackedStringArray("tentacle", "trackingPoint")]
+transform = Transform3D(0.9999437, 0.010514231, 0.0014832366, 0.010567684, -0.9990449, -0.04241183, 0.0010358912, 0.042425156, -0.9990998, 3.13944e-05, -0.003012461, -0.0005834467)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("5_t4d4t")
-tentacle = NodePath("../../../..")
+tentacle = NodePath("../../..")
+trackingPoint = NodePath("../TendralPoint2")
 baseDamage = 10.0
 attackHitSFX = ExtResource("6_j70ge")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Armature/Skeleton3D/BoneAttachment3D4/Area3D" unique_id=2064367302]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Armature/Skeleton3D/TentralSegmentArea2" unique_id=2064367302]
 transform = Transform3D(0.040000003, 1.3271347e-08, -5.802576e-10, -9.749783e-09, 0.04, 4.156027e-08, 2.05182e-09, -4.4121407e-08, 0.03999966, 3.8475991e-07, 0.0018090867, -5.529728e-09)
 shape = SubResource("CapsuleShape3D_6ne15")
 debug_color = Color(0.99607843, 0, 0.16862746, 1)
 
-[node name="BoneAttachment3D2" type="BoneAttachment3D" parent="Armature/Skeleton3D" unique_id=1918746895]
-transform = Transform3D(0.9999436, 0.0105142845, 0.0014828384, 0.010567683, -0.9990459, -0.04237401, 0.0010358912, 0.04238733, -0.9991008, 0.00010633743, -0.010133399, -0.0002811149)
-bone_name = "TendralBone.003"
-bone_idx = 3
-
-[node name="Area3D" type="Area3D" parent="Armature/Skeleton3D/BoneAttachment3D2" unique_id=1694933436 node_paths=PackedStringArray("tentacle")]
-transform = Transform3D(1, -9.313226e-10, -4.0745363e-10, 0, 1.0000004, 0, 0, -3.7252903e-09, 1.0000002, 0, 0, 0)
+[node name="TentralSegmentArea3" type="Area3D" parent="Armature/Skeleton3D" unique_id=1694933436 node_paths=PackedStringArray("tentacle", "trackingPoint")]
+transform = Transform3D(0.9999438, 0.010514289, 0.0014828383, 0.010567684, -0.9990464, -0.04237403, 0.0010358914, 0.04238736, -0.9991011, 0.00010633745, -0.010133401, -0.00028111483)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("5_t4d4t")
-tentacle = NodePath("../../../..")
+tentacle = NodePath("../../..")
+trackingPoint = NodePath("../TendralPoint3")
 baseDamage = 10.0
 attackHitSFX = ExtResource("6_j70ge")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Armature/Skeleton3D/BoneAttachment3D2/Area3D" unique_id=1226501570]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Armature/Skeleton3D/TentralSegmentArea3" unique_id=1226501570]
 transform = Transform3D(0.040000003, 1.3271347e-08, -5.802576e-10, -9.749783e-09, 0.04, 4.156027e-08, 2.05182e-09, -4.4121407e-08, 0.03999966, 3.8475991e-07, 0.0018090867, -5.529728e-09)
 shape = SubResource("CapsuleShape3D_6ne15")
 debug_color = Color(0.99607843, 0, 0.16862746, 1)
 
-[node name="BoneAttachment3D3" type="BoneAttachment3D" parent="Armature/Skeleton3D" unique_id=1257536098]
-transform = Transform3D(0.99994344, 0.010527294, 0.0015107635, 0.010584651, -0.99892974, -0.04502608, 0.0010351439, 0.045039568, -0.9989847, 0.00014470225, -0.013778738, -0.00012645083)
-bone_name = "TendralBone.004"
-bone_idx = 4
-
-[node name="Area3D" type="Area3D" parent="Armature/Skeleton3D/BoneAttachment3D3" unique_id=554551879 node_paths=PackedStringArray("tentacle")]
-transform = Transform3D(0.9999999, -3.7252903e-09, -1.4551915e-10, -1.8626451e-09, 1, -7.450581e-09, 1.7462298e-10, -7.450581e-09, 1, 0, 0, 0)
+[node name="TendralSegmentArea4" type="Area3D" parent="Armature/Skeleton3D" unique_id=554551879 node_paths=PackedStringArray("tentacle", "trackingPoint")]
+transform = Transform3D(0.9999434, 0.01052729, 0.0015107633, 0.010584653, -0.99892986, -0.04502607, 0.0010351436, 0.04503958, -0.99898475, 0.00014470227, -0.013778739, -0.00012645083)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("5_t4d4t")
-tentacle = NodePath("../../../..")
+tentacle = NodePath("../../..")
+trackingPoint = NodePath("../TendralPoint4")
 baseDamage = 10.0
 attackHitSFX = ExtResource("6_j70ge")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Armature/Skeleton3D/BoneAttachment3D3/Area3D" unique_id=416320517]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Armature/Skeleton3D/TendralSegmentArea4" unique_id=416320517]
 transform = Transform3D(0.040000003, 2.910383e-09, -6.1299943e-10, -9.749783e-09, 0.04, 4.1676685e-08, 2.057277e-09, -4.4121407e-08, 0.039999675, 3.8465078e-07, 0.0012719799, -4.8894435e-09)
 shape = SubResource("CapsuleShape3D_erlle")
 debug_color = Color(0.99607843, 0, 0.16862746, 1)
 
+[node name="TendralPoint1" type="BoneAttachment3D" parent="Armature/Skeleton3D" unique_id=1865615199]
+bone_name = "TendralBone.002"
+bone_idx = 2
+
+[node name="TendralPoint2" type="BoneAttachment3D" parent="Armature/Skeleton3D" unique_id=136266769]
+bone_name = "TendralBone.001"
+bone_idx = 1
+
+[node name="TendralPoint3" type="BoneAttachment3D" parent="Armature/Skeleton3D" unique_id=1918746895]
+bone_name = "TendralBone.003"
+bone_idx = 3
+
+[node name="TendralPoint4" type="BoneAttachment3D" parent="Armature/Skeleton3D" unique_id=1257536098]
+bone_name = "TendralBone.004"
+bone_idx = 4
+
 [node name="Marker3D" type="Marker3D" parent="." unique_id=420951773]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017405301, 0, 1.6563354)
 
-[connection signal="body_entered" from="Armature/Skeleton3D/BoneAttachment3D/Area3D" to="Armature/Skeleton3D/BoneAttachment3D/Area3D" method="OnWeaponHit"]
-[connection signal="body_entered" from="Armature/Skeleton3D/BoneAttachment3D4/Area3D" to="Armature/Skeleton3D/BoneAttachment3D4/Area3D" method="OnWeaponHit"]
-[connection signal="body_entered" from="Armature/Skeleton3D/BoneAttachment3D2/Area3D" to="Armature/Skeleton3D/BoneAttachment3D2/Area3D" method="OnWeaponHit"]
-[connection signal="body_entered" from="Armature/Skeleton3D/BoneAttachment3D3/Area3D" to="Armature/Skeleton3D/BoneAttachment3D3/Area3D" method="OnWeaponHit"]
+[connection signal="body_entered" from="Armature/Skeleton3D/TentralSegmentArea1" to="Armature/Skeleton3D/TentralSegmentArea1" method="OnWeaponHit"]
+[connection signal="body_entered" from="Armature/Skeleton3D/TentralSegmentArea2" to="Armature/Skeleton3D/TentralSegmentArea2" method="OnWeaponHit"]
+[connection signal="body_entered" from="Armature/Skeleton3D/TentralSegmentArea3" to="Armature/Skeleton3D/TentralSegmentArea3" method="OnWeaponHit"]
+[connection signal="body_entered" from="Armature/Skeleton3D/TendralSegmentArea4" to="Armature/Skeleton3D/TendralSegmentArea4" method="OnWeaponHit"]

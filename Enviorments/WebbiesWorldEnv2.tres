@@ -21,7 +21,6 @@ glow_normalized = true
 glow_intensity = 0.06
 glow_strength = 1.7
 glow_bloom = 0.75
-fog_enabled = true
 fog_mode = 1
 fog_light_color = Color(0.09803922, 0.09019608, 0.21960784, 1)
 fog_light_energy = 0.25

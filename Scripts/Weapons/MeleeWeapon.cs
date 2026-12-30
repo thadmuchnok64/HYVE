@@ -21,6 +21,7 @@ public partial class MeleeWeapon : Weapon
 	[Export] public PC_Attack lowAttack;
 	[Export] public PC_Attack runningAttack;
 	[Export] public PC_Attack riposteAttack;
+	[Export] float cameraRumblePerAttack = .1f;
 
 
 	private AttackType currentHitboxToScan = AttackType.LIGHT;
@@ -76,6 +77,10 @@ public partial class MeleeWeapon : Weapon
 		base.FirstHitEvent();
 		aud.Stream = impactSFX.PickRandom();
 		aud.Play();
+		((CameraController)GameMaster.Instance.mainCamRef).AddCameraRumble(cameraRumblePerAttack);
+
+		//this.GetFirstParentOfType<CharacterBody3D>().GetChild<PCStateMachine>(0)?.AnimationStun();
+
 	}
 
 	public override void KillingBlow()
@@ -158,8 +163,17 @@ public partial class MeleeWeapon : Weapon
 		if (validCols.Any())
 		{
 			var col = colliders.Where(c => c.attackType == currentHitboxToScan).First();
-			var bodiesDetectedThisFrame = col.GetOverlappingBodies();
-			return bodiesDetectedThisFrame.ToList();
+			var bodiesDetectedThisFrame = col.GetOverlappingAreas();
+			List<Node3D> hitboxes = new List<Node3D>();
+			foreach(Area3D area in bodiesDetectedThisFrame)
+			{
+				Node3D foundBody = area.GetFirstParentOfType<CharacterBody3D>();
+				if (foundBody != null)
+				{
+					hitboxes.Add(foundBody);
+				}
+			}
+			return hitboxes;
 		}
 		else
 			return null;

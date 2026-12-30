@@ -389,7 +389,7 @@ radius = 0.6748047
 collision_layer = 5
 collision_mask = 3
 
-[node name="Enemy" type="Node3D" parent="." unique_id=925876736 node_paths=PackedStringArray("childrenParent", "deathParticles", "anim", "startingState", "detectionSphere", "bloodPoint", "trackingPoint")]
+[node name="Enemy" type="Node3D" parent="." unique_id=925876736 node_paths=PackedStringArray("childrenParent", "deathParticles", "anim", "startingState", "detectionSphere", "recoilStates", "bloodPoint", "trackingPoint")]
 script = ExtResource("2_qut1e")
 childrenParent = NodePath("../Children")
 deathParticles = NodePath("../DeathParticles")
@@ -399,6 +399,7 @@ detectionSphere = NodePath("../Area3D")
 bloodSplat = ExtResource("2_kx5mp")
 bloodSplatSmall = ExtResource("3_kx5mp")
 sfx = Array[AudioStream]([ExtResource("4_bqr42")])
+recoilStates = []
 bloodPoint = NodePath("../SpawnPoint")
 trackingPoint = NodePath("../TrackingPoint")
 maxHealth = 125

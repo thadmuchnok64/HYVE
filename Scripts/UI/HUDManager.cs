@@ -34,6 +34,8 @@ public partial class HUDManager : Control
 	[Export] float trackerOffset = 32;
 
 	[Export] Control tracker;
+	float playerInfoFadeTimer = 0;
+	[Export] float timeToFadeOutPlayerInfo = 4f;
 
 	Queue<string> pendingDialogues;
 	bool dialoguePending = false;
@@ -54,11 +56,23 @@ public partial class HUDManager : Control
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
+	bool showingInfo = false;
 	public override void _Process(double delta)
 	{
 		if (dialoguePending)
 		{
 			AnimateInDialogue();
+		}
+		playerInfoFadeTimer += (float)delta;
+		if(playerInfoFadeTimer > timeToFadeOutPlayerInfo && showingInfo == true)
+		{
+			showingInfo = false;
+			PlayerInfoOut();
+		}
+		else if (playerInfoFadeTimer < timeToFadeOutPlayerInfo && showingInfo == false)
+		{
+			showingInfo = true;
+			PlayerInfoIn();
 		}
 	}
 	public override void _PhysicsProcess(double delta)
@@ -144,6 +158,7 @@ public partial class HUDManager : Control
 	public void SnapTrackerToPoint(Vector3 globalPos,Camera3D cam)
 	{
 		tracker.Position = cam.UnprojectPosition(globalPos)-(tracker.Size/2f) - new Vector2(0,trackerOffset);
+		playerInfoFadeTimer = 0f;
 	}
 
 	public void ShowTracker(bool showing)
@@ -252,24 +267,29 @@ public partial class HUDManager : Control
 	{
 		staminaBar.MaxValue = max;
 		staminaBar.Value = current;
+		playerInfoFadeTimer = 0;
 	}
 
 	public void SetHealth(float current, float max)
 	{
 		healthBar.MaxValue = max;
 		healthBar.Value = current;
+		playerInfoFadeTimer = 0;
+
 	}
 
 	public void SetPosture(float current, float max)
 	{
 		posBar.MaxValue = max;
 		posBar.Value = max-current;
+		playerInfoFadeTimer = 0;
+
 	}
-    #endregion
+	#endregion
 
 
-    #region State Machine Functions
-    public void SwitchState(UIState deltaState)
+	#region State Machine Functions
+	public void SwitchState(UIState deltaState)
 	{
 		if (currentState != null)
 			currentState.Exit();

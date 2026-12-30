@@ -2,8 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cwmc2cqj36b6r" path="res://Scripts/Effects/BloodSplatter/PhysicalParticleLauncher.cs" id="1_55pbt"]
 [ext_resource type="Script" uid="uid://tuhebbbw3okh" path="res://Scripts/Effects/BloodSplatter/BloodSplatChunk.cs" id="2_rm202"]
-[ext_resource type="PackedScene" uid="uid://bnd2rkg4wcmwh" path="res://Prefab Nodes/Effects/blood_splat_small.tscn" id="3_55pbt"]
-[ext_resource type="ArrayMesh" uid="uid://bckq4b5k7clx3" path="res://Meshes/Effects/GoreFX/BloodParticle.tres" id="4_b016n"]
+[ext_resource type="ArrayMesh" uid="uid://cpbw2t1f0dpch" path="res://Meshes/Effects/GoreFX/BloodParticle.tres" id="4_b016n"]
 [ext_resource type="Material" uid="uid://b21mb6fxi1pr0" path="res://Materials/Organic/Flesh/Flesh.tres" id="4_ka6s8"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_teq5n"]
@@ -16,7 +15,6 @@ force = 2.0
 [node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=2069152545]
 contact_monitor = true
 script = ExtResource("2_rm202")
-bloodSplatDecal = ExtResource("3_55pbt")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=1891651353]
 material_override = ExtResource("4_ka6s8")
@@ -30,7 +28,6 @@ shape = SubResource("BoxShape3D_teq5n")
 [node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=1337533463]
 contact_monitor = true
 script = ExtResource("2_rm202")
-bloodSplatDecal = ExtResource("3_55pbt")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D2" unique_id=840863520]
 material_override = ExtResource("4_ka6s8")
@@ -44,7 +41,6 @@ shape = SubResource("BoxShape3D_teq5n")
 [node name="RigidBody3D3" type="RigidBody3D" parent="." unique_id=1673148562]
 contact_monitor = true
 script = ExtResource("2_rm202")
-bloodSplatDecal = ExtResource("3_55pbt")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D3" unique_id=139530604]
 material_override = ExtResource("4_ka6s8")

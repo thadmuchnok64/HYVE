@@ -334,7 +334,7 @@ shadow_mesh = SubResource("ArrayMesh_ah6kr")
 
 [node name="Entrance" parent="." unique_id=1083778342 instance=ExtResource("1_qerx1")]
 
-[node name="BathroomSouth" parent="Entrance" index="0" unique_id=2001807629]
+[node name="BathroomSouth" parent="Entrance" index="0" unique_id=717188704]
 material_override = ExtResource("2_ue2rx")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Entrance/BathroomSouth" index="0" unique_id=2002156665]
@@ -342,14 +342,14 @@ material_override = ExtResource("2_ue2rx")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Entrance/BathroomSouth/StaticBody3D" unique_id=2036828269]
 shape = SubResource("ConcavePolygonShape3D_0vr8b")
 
-[node name="Cabinent" parent="Entrance" index="1" unique_id=363481251]
+[node name="Cabinent" parent="Entrance" index="1" unique_id=1020862740]
 material_override = ExtResource("3_r6ksl")
 
-[node name="Coffee Table" parent="Entrance" index="2" unique_id=1558127885]
+[node name="Coffee Table" parent="Entrance" index="2" unique_id=459977316]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -17.205046, 1.0044031, -9.459252)
 material_override = ExtResource("3_r6ksl")
 
-[node name="Desk" parent="Entrance" index="3" unique_id=1133627087]
+[node name="Desk" parent="Entrance" index="3" unique_id=562274233]
 material_override = ExtResource("3_r6ksl")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Entrance/Desk" index="0" unique_id=881542043]
@@ -357,22 +357,22 @@ material_override = ExtResource("3_r6ksl")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Entrance/Desk/StaticBody3D" unique_id=1974723042]
 shape = SubResource("ConcavePolygonShape3D_h2obu")
 
-[node name="Door" parent="Entrance" index="4" unique_id=145447582]
+[node name="Door" parent="Entrance" index="4" unique_id=424813132]
 material_override = ExtResource("3_r6ksl")
 
-[node name="Door_001" parent="Entrance" index="5" unique_id=551949666]
+[node name="Door_001" parent="Entrance" index="5" unique_id=1445082498]
 material_override = ExtResource("3_r6ksl")
 
-[node name="ElevatorDoor1" parent="Entrance" index="6" unique_id=1392727056]
+[node name="ElevatorDoor1" parent="Entrance" index="6" unique_id=438691583]
 material_override = ExtResource("3_r6ksl")
 
-[node name="ElevatorDoor2" parent="Entrance" index="7" unique_id=92370839]
+[node name="ElevatorDoor2" parent="Entrance" index="7" unique_id=1780327787]
 material_override = ExtResource("3_r6ksl")
 
-[node name="ElevatorFrame" parent="Entrance" index="8" unique_id=936370998]
+[node name="ElevatorFrame" parent="Entrance" index="8" unique_id=1309308723]
 material_override = ExtResource("3_r6ksl")
 
-[node name="Entrance" parent="Entrance" index="9" unique_id=950950749]
+[node name="Entrance" parent="Entrance" index="9" unique_id=1017077307]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 0.9247641, 0.997471, -0.75961185)
 material_override = ExtResource("2_ue2rx")
 
@@ -381,7 +381,7 @@ material_override = ExtResource("2_ue2rx")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Entrance/Entrance/StaticBody3D" unique_id=172777214]
 shape = SubResource("ConcavePolygonShape3D_p552r")
 
-[node name="Revolving Door Frame" parent="Entrance" index="10" unique_id=1552281373]
+[node name="Revolving Door Frame" parent="Entrance" index="10" unique_id=1348767706]
 material_override = ExtResource("3_r6ksl")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Entrance/Revolving Door Frame" index="0" unique_id=6061943]
@@ -389,10 +389,10 @@ material_override = ExtResource("3_r6ksl")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Entrance/Revolving Door Frame/StaticBody3D" unique_id=1279744876]
 shape = SubResource("ConvexPolygonShape3D_0vr8b")
 
-[node name="RevolvingDoorRevolver" parent="Entrance" index="11" unique_id=1215074914]
+[node name="RevolvingDoorRevolver" parent="Entrance" index="11" unique_id=504315490]
 material_override = ExtResource("3_r6ksl")
 
-[node name="Shelf" parent="Entrance" index="12" unique_id=80242581]
+[node name="Shelf" parent="Entrance" index="12" unique_id=1221416175]
 material_override = ExtResource("3_r6ksl")
 
 [node name="Fluorescent Lamp" parent="Entrance" unique_id=292324214 instance=ExtResource("4_r6ksl")]

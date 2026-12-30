@@ -5,5 +5,5 @@
 
 [node name="Rav" unique_id=848185395 instance=ExtResource("1_iej68")]
 
-[node name="Rav" parent="root/Skeleton3D" parent_id_path=PackedInt32Array(1158873206) index="0" unique_id=472653491]
+[node name="Rav" parent="root/Skeleton3D" parent_id_path=PackedInt32Array(930025262) index="0" unique_id=1015399577]
 material_override = ExtResource("2_nbfut")

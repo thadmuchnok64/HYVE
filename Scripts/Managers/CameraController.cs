@@ -20,7 +20,11 @@ public partial class CameraController : Camera3D
 	float targetFOV = 30f;
 	float oldFOV;
 	float fovTimer = 0;
+	
 	[Export] float timeToShiftFov = .3f;
+	[Export] float rumbleDecayFactorPerSec = 4f;
+
+	float currentCameraRumbleEnergy = 0;
 	public void SetTrackingObject(Node3D newObj) // might change this later to use camera states instead.
 	{
 		prevPosition = GlobalPosition;
@@ -33,6 +37,11 @@ public partial class CameraController : Camera3D
 	{
 		base._Ready();
 		targetFOV = typicalFOV;
+	}
+
+	public void AddCameraRumble(float intensity)
+	{
+		currentCameraRumbleEnergy += intensity;
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -57,7 +66,7 @@ public partial class CameraController : Camera3D
 		timer += (float)delta;
 		var val = switchPositionCurve.Sample(Math.Clamp(timer / timeToSwitchPos, 0, 1));
 
-		GlobalPosition = prevPosition.Lerp(currentTrackingObject.GlobalPosition, val);
+		GlobalPosition = prevPosition.Lerp(currentTrackingObject.GlobalPosition, val) + StaticHelpers.RandomVector()*currentCameraRumbleEnergy;
 		GlobalRotation = prevRot.Slerp(currentTrackingObject.GlobalBasis.GetRotationQuaternion(), cameraCurve.Sample(val)).GetEuler();
 		//Quaternion = prevRot.Slerp(currentTrackingObject.Basis.GetRotationQuaternion(), val);
 		mouseRay.GlobalPosition = ProjectPosition(GetViewport().GetMousePosition(), .1f);
@@ -65,6 +74,12 @@ public partial class CameraController : Camera3D
 		MouseUpdate();
 		UpdateFov(delta);
 		base._PhysicsProcess(delta);
+	}
+
+	public override void _Process(double delta)
+	{
+
+		currentCameraRumbleEnergy = (currentCameraRumbleEnergy - (float)delta* rumbleDecayFactorPerSec).Floor0();
 	}
 
 	private void MouseUpdate()

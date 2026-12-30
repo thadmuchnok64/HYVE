@@ -4,6 +4,7 @@ using System.Linq;
 
 public partial class Enemy : Entity
 {
+	[Export] public bool debugStates = false;
 	[Export] public NavigationAgent3D nav;
 	[Export] public CharacterBody3D cb;
 	[Export] public Node3D meshRoot;
@@ -37,6 +38,9 @@ public partial class Enemy : Entity
 			currentState.Exit();
 		}
 		state.Enter(this);
+
+		if(debugStates)
+		GD.Print($"{Name} current state: {state.Name}");
 
 		currentState = state;
 	}

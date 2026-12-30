@@ -915,9 +915,6 @@ albedo_color = Color(0.8627451, 0.92941177, 1, 0.05490196)
 albedo_texture = ExtResource("19_ck1pf")
 billboard_mode = 3
 billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_risvt"]
 material = SubResource("ORMMaterial3D_end7w")

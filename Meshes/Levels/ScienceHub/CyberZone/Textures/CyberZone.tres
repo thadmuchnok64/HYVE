@@ -10,3 +10,4 @@ shader = ExtResource("1_lf5kc")
 shader_parameter/MainTex2 = ExtResource("3_r4fub")
 shader_parameter/DepthFade = true
 shader_parameter/Emission = ExtResource("2_cs5do")
+shader_parameter/EmissiveBoost = 1.0

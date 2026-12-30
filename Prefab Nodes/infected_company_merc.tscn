@@ -4,7 +4,7 @@
 
 [node name="InfectedCompanyMerc" unique_id=1025595691 instance=ExtResource("1_807ws")]
 
-[node name="Skeleton3D" parent="root" parent_id_path=PackedInt32Array(741547445) index="0" unique_id=1848730305]
+[node name="Skeleton3D" parent="root" parent_id_path=PackedInt32Array(1276881284) index="0" unique_id=393637971]
 bones/0/position = Vector3(0, 0.18627968, 0.8514963)
 bones/0/rotation = Quaternion(0.7875658, 0.014013664, 0.00951139, 0.6159978)
 bones/1/position = Vector3(-6.431341e-07, 0.16473094, -0.092910014)

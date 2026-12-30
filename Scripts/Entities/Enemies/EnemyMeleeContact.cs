@@ -36,7 +36,7 @@ public partial class EnemyMeleeContact : Area3D
 
 		if (!active)
 			return;
-		foreach (Node3D pc in body.GetChildren())
+		foreach (Node pc in body.GetChildren())
 		{
 
 			if (pc is PCStateMachine)
@@ -48,7 +48,7 @@ public partial class EnemyMeleeContact : Area3D
 					if (((PCStateMachine)pc).alive)
 					{
 						if (hitEnemiesThisSwing.Count <= 0)
-							FirstHitEvent(pc);
+							FirstHitEvent((Node3D)pc);
 					}
 					else
 					{

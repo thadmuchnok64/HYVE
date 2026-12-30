@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="DA_DialogueTree" format=3]
+[gd_resource type="Resource" script_class="DA_DialogueTree" format=3 uid="uid://cf75uqijg70in"]
 
-[ext_resource type="Script" path="res://Scripts/Data/Dialogue/DA_DialogueTree.cs" id="1_nmw8l"]
-[ext_resource type="Script" path="res://Scripts/Data/Dialogue/DA_DialogueNPCStatement.cs" id="2_bhl2t"]
+[ext_resource type="Script" uid="uid://dqcxnp70j7tlg" path="res://Scripts/Data/Dialogue/DA_DialogueTree.cs" id="1_nmw8l"]
+[ext_resource type="Script" uid="uid://b17g4joiablx4" path="res://Scripts/Data/Dialogue/DA_DialogueNPCStatement.cs" id="2_bhl2t"]
 
 [sub_resource type="Resource" id="Resource_dfnjl"]
 script = ExtResource("2_bhl2t")

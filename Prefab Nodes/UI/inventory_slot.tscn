@@ -84,8 +84,8 @@ _data = {
 }
 
 [node name="InventorySlot" type="Panel" unique_id=301320801 node_paths=PackedStringArray("icon", "anim")]
-clip_contents = true
 custom_minimum_size = Vector2(64, 64)
+clip_contents = true
 offset_right = 64.0
 offset_bottom = 64.0
 grow_horizontal = 2

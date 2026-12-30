@@ -1,0 +1,13 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://jalv32as1hk8"]
+
+[ext_resource type="AudioStream" uid="uid://dxkmnyqrxf43o" path="res://Sound/SFX/Impacts/HeadBump1.wav" id="1_ve4fe"]
+[ext_resource type="AudioStream" uid="uid://bm0b0uhmr8td0" path="res://Sound/SFX/Impacts/HeadBump2.wav" id="2_6mx1c"]
+[ext_resource type="AudioStream" uid="uid://b411divep3jmm" path="res://Sound/SFX/Impacts/HeadBump3.wav" id="3_l6lbm"]
+
+[resource]
+random_pitch = 1.122462
+random_volume_offset_db = 2.0
+streams_count = 3
+stream_0/stream = ExtResource("1_ve4fe")
+stream_1/stream = ExtResource("2_6mx1c")
+stream_2/stream = ExtResource("3_l6lbm")

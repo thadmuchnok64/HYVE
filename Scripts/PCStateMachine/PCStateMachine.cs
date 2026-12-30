@@ -44,6 +44,9 @@ public partial class PCStateMachine : Entity
 
 
 	[Export] Godot.Collections.Array<GpuParticles3D> slidingParticles;
+	[Export] GpuParticles3D leftFootParticles;
+	[Export] GpuParticles3D rightFootParticles;
+
 	PCState currentState;
 
 	public float stamina;
@@ -269,6 +272,15 @@ public partial class PCStateMachine : Entity
 		currentWeapon.SetWeaponActive(false);
 	}
 
+	public async void AnimationStun()
+	{
+		await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+		anim.ProcessMode = ProcessModeEnum.Disabled;
+		await ToSignal(GetTree().CreateTimer(StaticHelpers.animationStunTime), SceneTreeTimer.SignalName.Timeout);
+		anim.ProcessMode = ProcessModeEnum.Inherit;
+
+	}
+
 	public void HitByEnemy(float damage,Enemy enemyRef)
 	{
 		if (currentState is not PC_Block)
@@ -408,12 +420,21 @@ public partial class PCStateMachine : Entity
 
 	#region Anim Events
 
+	public void Footstep(bool left)
+	{
+		aud.Stream = footsteps.ToList().GetRandomElement();
+		aud.Play();
+		if (left)
+			leftFootParticles.Emitting = true;
+		else
+			rightFootParticles.Emitting = true;
+	}
+
 	public void Footstep()
 	{
 		aud.Stream = footsteps.ToList().GetRandomElement();
 		aud.Play();
 	}
-
 	#endregion
 
 	#region Helper Functions

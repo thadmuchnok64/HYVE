@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://btukm5vtkhi76"
+uid="uid://datfamcomeg2s"
 path="res://.godot/imported/Sierra.fbx-43ada1a77998ac39b3c2b4cfa287f23a.scn"
 
 [deps]
@@ -16,6 +16,9 @@ dest_files=["res://.godot/imported/Sierra.fbx-43ada1a77998ac39b3c2b4cfa287f23a.s
 nodes/root_type=""
 nodes/root_name=""
 nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true
 nodes/root_scale=1.0
 nodes/import_as_skeleton_bones=false
@@ -39,12 +42,12 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "animations": {
-"root|KnifeSlash": {
+"root|AimPistol": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://Meshes/Characters/Sierra/AttackAnims/KnifeSlash1.anim",
+"save_to_file/fallback_path": "res://Meshes/Characters/Sierra/AttackAnims/PistolAim.anim",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://cwp13i1rccdo4",
-"settings/loop_mode": 0,
+"save_to_file/path": "uid://bijft4r0umhnr",
+"settings/loop_mode": 1,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
 "slice_1/name": "",
@@ -2095,12 +2098,12 @@ _subresources={
 "slice_99/start_frame": 0,
 "slices/amount": 0
 },
-"root|KnifeSlash2": {
+"root|PistolIdle": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://Meshes/Characters/Sierra/AttackAnims/KnifeSlash2.anim",
+"save_to_file/fallback_path": "res://Meshes/Characters/Sierra/AttackAnims/PistolIdle.anim",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://giienmmofg2t",
-"settings/loop_mode": 0,
+"save_to_file/path": "uid://7qos4q5fbboh",
+"settings/loop_mode": 1,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
 "slice_1/name": "",
@@ -4151,11 +4154,11 @@ _subresources={
 "slice_99/start_frame": 0,
 "slices/amount": 0
 },
-"root|OverheadKnife": {
+"root|ShootPistol": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://Meshes/Characters/Sierra/AttackAnims/KnifeOverhead.anim",
+"save_to_file/fallback_path": "res://Meshes/Characters/Sierra/AttackAnims/PistolShoot.anim",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://dyy5rqg1mttm",
+"save_to_file/path": "uid://b8r8avhjoejn4",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,

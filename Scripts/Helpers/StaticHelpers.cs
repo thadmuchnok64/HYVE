@@ -6,6 +6,8 @@ using static Godot.TextServer;
 public static class StaticHelpers
 {
 
+	public static float animationStunTime = .1f;
+
 	public static List<T> GetChildrenOfType<T>(Node3D root, bool recursive = false) where T : Node3D
 	{
 		var result = new List<T>();
@@ -97,5 +99,25 @@ public static class StaticHelpers
 	public static float Clamp01(this float val)
 	{
 		return Mathf.Clamp(val, 0, 1);
+	}
+
+	public static float Floor0(this float val)
+	{
+		return Mathf.Clamp(val, 0, 9999999999999999);
+	}
+
+	public static T GetFirstParentOfType<T>(this Node node) where T : Node
+	{
+		var matchingParents = new List<T>();
+		Node current = node.GetParent();
+		while (current != null)
+		{
+			if (current is T typedParent)
+			{
+				return typedParent;
+			}
+			current = current.GetParent();
+		}
+		return null;
 	}
 }

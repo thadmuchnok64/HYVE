@@ -898,22 +898,13 @@ bones/33/rotation = Quaternion(0.21441457, 0.13895877, 0.30698648, 0.9167749)
 bones/37/rotation = Quaternion(5.078135e-08, 0.092967816, -2.2958018e-08, 0.9956691)
 bones/38/rotation = Quaternion(2.2923704e-08, -0.066910416, -7.4227636e-08, 0.9977591)
 
-[node name="BoneAttachment3D" parent="LittleLexingtonn/Clinger/Clinger/root/Skeleton3D" index="2" unique_id=936356501]
-transform = Transform3D(0.9967507, 0.078549094, -0.017828576, 0.03992955, -0.6740948, -0.73756444, -0.06995317, 0.7344562, -0.67504096, 0.00022005594, -1.0622374e-05, 0.008090379)
-
-[node name="TrackingAttachment" parent="LittleLexingtonn/Clinger/Clinger/root/Skeleton3D" index="4" unique_id=244468498]
-transform = Transform3D(0.98605406, 0.07470899, 0.14871453, 0.16345087, -0.26654133, -0.9498627, -0.03132478, 0.9609237, -0.27503493, 0.00053936295, -0.003114109, 0.010873819)
-
-[node name="BoneAttachment3D3" parent="LittleLexingtonn/Clinger/Clinger/root/Skeleton3D" index="5" unique_id=1941067075]
-transform = Transform3D(0.98605406, 0.07470899, 0.14871453, 0.16345087, -0.26654133, -0.9498627, -0.03132478, 0.9609237, -0.27503493, 0.00053936295, -0.003114109, 0.010873819)
-
 [node name="ScrawnyGrunt" parent="." unique_id=604358297 instance=ExtResource("11_6s2re")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -12.237039, 1.2094456, 49.27918)
 
 [node name="Enemy" parent="ScrawnyGrunt" index="0" unique_id=43244516]
 maxHealth = 70
 
-[node name="Skeleton3D" parent="ScrawnyGrunt/Scrawny2/root" parent_id_path=PackedInt32Array(604358297, 1384273446, 1124182840) index="0" unique_id=581664211]
+[node name="Skeleton3D" parent="ScrawnyGrunt/Scrawny2/root" parent_id_path=PackedInt32Array(604358297, 1384273446, 149674215) index="0" unique_id=627900890]
 bones/0/position = Vector3(0.0033530258, 0.548208, -0.044330385)
 bones/0/rotation = Quaternion(0.11771864, 0.008027137, 0.01545397, 0.9928943)
 bones/1/position = Vector3(0.00037720083, 0.10867242, -0.029870467)
@@ -942,15 +933,6 @@ bones/34/rotation = Quaternion(5.7963717e-08, -0.3631696, -2.2764306e-07, 0.9317
 bones/35/rotation = Quaternion(3.2547862e-07, 3.589569e-07, -0.4304405, 0.90261906)
 bones/36/rotation = Quaternion(0.22147176, 0.76245, -0.3148507, 0.52008593)
 bones/38/rotation = Quaternion(5.223498e-08, -0.30600682, 4.8281443e-08, 0.9520294)
-
-[node name="BoneAttachment3D" parent="ScrawnyGrunt/Scrawny2/root/Skeleton3D" index="1" unique_id=846720400]
-transform = Transform3D(0.98895544, -0.13616484, 0.058531597, 0.14512956, 0.96979684, -0.19603708, -0.03007041, 0.20236662, 0.97884774, -0.012119447, 0.9975224, 0.11330593)
-
-[node name="RightArmPivot" parent="ScrawnyGrunt/Scrawny2/root/Skeleton3D" index="2" unique_id=1209744935]
-transform = Transform3D(-0.6460235, -0.60666, -0.46326816, 0.5026076, -0.79485077, 0.33999366, -0.57448983, -0.013198759, 0.8184052, -0.20290595, 0.60138124, 0.052583836)
-
-[node name="BoneAttachment3D2" parent="ScrawnyGrunt/Scrawny2/root/Skeleton3D" index="4" unique_id=709762502]
-transform = Transform3D(0.98895544, -0.13616484, 0.058531597, 0.14512956, 0.96979684, -0.19603708, -0.03007041, 0.20236662, 0.97884774, -0.012119447, 0.9975224, 0.11330593)
 
 [node name="ScrawnyGrunt2" parent="." unique_id=146266754 instance=ExtResource("11_6s2re")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -23.087013, 1.2094451, 55.242455)
@@ -964,7 +946,7 @@ attacks = [NodePath("../../../ScrawnyGrunt/States/AttackRightState"), NodePath("
 [node name="ShambleState" parent="ScrawnyGrunt2/States" parent_id_path=PackedInt32Array(146266754, 1173449663) index="1" unique_id=500887347 node_paths=PackedStringArray("attacks")]
 attacks = [NodePath("../../../ScrawnyGrunt/States/AttackRightState"), NodePath("../../../ScrawnyGrunt/States/AttackLeftState")]
 
-[node name="Skeleton3D" parent="ScrawnyGrunt2/Scrawny2/root" parent_id_path=PackedInt32Array(146266754, 1384273446, 1124182840) index="0" unique_id=581664211]
+[node name="Skeleton3D" parent="ScrawnyGrunt2/Scrawny2/root" parent_id_path=PackedInt32Array(146266754, 1384273446, 149674215) index="0" unique_id=627900890]
 bones/0/position = Vector3(0.0033530258, 0.548208, -0.044330385)
 bones/0/rotation = Quaternion(0.11771864, 0.008027137, 0.01545397, 0.9928943)
 bones/1/position = Vector3(0.00037720083, 0.10867242, -0.029870467)
@@ -993,15 +975,6 @@ bones/34/rotation = Quaternion(5.7963717e-08, -0.3631696, -2.2764306e-07, 0.9317
 bones/35/rotation = Quaternion(3.2547862e-07, 3.589569e-07, -0.4304405, 0.90261906)
 bones/36/rotation = Quaternion(0.22147176, 0.76245, -0.3148507, 0.52008593)
 bones/38/rotation = Quaternion(5.223498e-08, -0.30600682, 4.8281443e-08, 0.9520294)
-
-[node name="BoneAttachment3D" parent="ScrawnyGrunt2/Scrawny2/root/Skeleton3D" index="1" unique_id=846720400]
-transform = Transform3D(0.98895544, -0.13616484, 0.058531597, 0.14512956, 0.96979684, -0.19603708, -0.03007041, 0.20236662, 0.97884774, -0.012119447, 0.9975224, 0.11330593)
-
-[node name="RightArmPivot" parent="ScrawnyGrunt2/Scrawny2/root/Skeleton3D" index="2" unique_id=1209744935]
-transform = Transform3D(-0.6460235, -0.60666, -0.46326816, 0.5026076, -0.79485077, 0.33999366, -0.57448983, -0.013198759, 0.8184052, -0.20290595, 0.60138124, 0.052583836)
-
-[node name="BoneAttachment3D2" parent="ScrawnyGrunt2/Scrawny2/root/Skeleton3D" index="4" unique_id=709762502]
-transform = Transform3D(0.98895544, -0.13616484, 0.058531597, 0.14512956, 0.96979684, -0.19603708, -0.03007041, 0.20236662, 0.97884774, -0.012119447, 0.9975224, 0.11330593)
 
 [editable path="LittleLexingtonn/StreetLamp2"]
 [editable path="LittleLexingtonn/Clinger"]

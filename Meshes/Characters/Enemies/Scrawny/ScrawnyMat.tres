@@ -11,3 +11,7 @@ shader_parameter/Albedo = ExtResource("2_xm3in")
 shader_parameter/Emission = ExtResource("3_jt6js")
 shader_parameter/Emissiveness = 2.775
 shader_parameter/bloodAmount = 0.7
+shader_parameter/mouthEyeCutoffMod = 0.21
+shader_parameter/changeableFaces = false
+shader_parameter/eye = 0
+shader_parameter/mouth = 0

@@ -1,4 +1,4 @@
-[gd_resource type="ArrayMesh" format=4 uid="uid://hfg35llwfd38"]
+[gd_resource type="ArrayMesh" format=4 uid="uid://crlfosknt3joq"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m4tdh"]
 resource_name = "Keypad"
@@ -37,7 +37,7 @@ _surfaces = [{
 "primitive": 3,
 "uv_scale": Vector4(0, 0, 0, 0),
 "vertex_count": 16,
-"vertex_data": PackedByteArray("qe5zubGGgzmp7nM5qe5zueRm2Lip7nM5qe5zubGGgzmp7nO5qe5zObGGgzmp7nO5qe5zObGGgzmp7nM5qe5zubGGgzmp7nM5qe5zObGGgzmp7nM5qe5zueRm2Lip7nO5qe5zOeRm2Lip7nM5qe5zOeRm2Lip7nO5qe5zubGGgzmp7nO5qe5zObGGgzmp7nO5YR01uSOsEblhHTW5YR01uSOsEblhHTU5YR01OSOsEblhHTW5YR01OSOsEblhHTU5/z//f7R/EoAzUZdd/7iPpQAA/79KgBKA////v7R/7P//v/9/SoDs//8//3+6v0PA/7//f0v/LOBnIssuILyBm8uul1133Ujil93LLt26YdMAAP+/S//Sn////7+6v7q/xlkcE87qlbPibDkm2eQHtjimHBPZ5PbJHJM5Js7qacw=")
+"vertex_data": PackedByteArray("qe5zubGGgzmp7nM5qe5zueRm2Lip7nM5qe5zubGGgzmp7nO5qe5zObGGgzmp7nO5qe5zObGGgzmp7nM5qe5zubGGgzmp7nM5qe5zObGGgzmp7nM5qe5zueRm2Lip7nO5qe5zOeRm2Lip7nM5qe5zOeRm2Lip7nO5qe5zubGGgzmp7nO5qe5zObGGgzmp7nO5YR01uSOsEblhHTW5YR01uSOsEblhHTU5YR01OSOsEblhHTW5YR01OSOsEblhHTU5/z//f7R/EoAzUZddPri1ogAA/79KgBKA////v7R/7P//v/9/SoDs//8//3+6v0PA/7//f0n/LOBnIssuWcP7m8uul11ZwwLkl93LLj64Sd0AAP+/Sf/Sn////7+6v7q/xlkcE3jq5bPibDkm7OW9tTimHBPs5UHKHJM5JnjqGcw=")
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_n82ux")

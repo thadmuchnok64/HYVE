@@ -8,4 +8,6 @@
 render_priority = 0
 shader = ExtResource("1_0qbuj")
 shader_parameter/MainTex2 = ExtResource("2_0qbuj")
+shader_parameter/DepthFade = true
 shader_parameter/Emission = ExtResource("2_1u3r0")
+shader_parameter/EmissiveBoost = 1.0

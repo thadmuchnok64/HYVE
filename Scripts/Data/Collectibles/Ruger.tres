@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CollectableGun" format=3 uid="uid://b2ut6ur73ouvo"]
+
+[ext_resource type="Material" uid="uid://csf3w6veob7c2" path="res://Meshes/Weapons/Weapons.tres" id="1_qnhn3"]
+[ext_resource type="ArrayMesh" uid="uid://bmeac4bjgysym" path="res://Meshes/Weapons/PocketKnifeMesh.tres" id="2_gmiop"]
+[ext_resource type="AudioStream" uid="uid://cdo4bfl5tygb3" path="res://Sound/SFX/UISounds/EquipSounds/KnifeEquip.wav" id="3_qjb7o"]
+[ext_resource type="Texture2D" uid="uid://ohymq01rgtwc" path="res://Textures/Icons/Weapons/PocketKnifeIcon.png" id="4_gwp42"]
+[ext_resource type="Script" uid="uid://cwk8q7pfbtqfc" path="res://Scripts/Data/Collectibles/CollectableGun.cs" id="5_qnhn3"]
+
+[resource]
+script = ExtResource("5_qnhn3")
+baseDamage = 1.0
+baseSpeed = 5.0
+equipSound = ExtResource("3_qjb7o")
+animMeta = "pistol"
+DisplayName = "Ruger"
+itemCode = 6
+inventoryIcon = ExtResource("4_gwp42")
+displayMesh = ExtResource("2_gmiop")
+displayMaterial = ExtResource("1_qnhn3")
+metadata/_custom_type_script = "uid://ot2xopl52xne"

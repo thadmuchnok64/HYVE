@@ -630,6 +630,18 @@ tracks/1/keys = {
 "update": 0,
 "values": [Vector2(1.1, 1.1), Vector2(1, 1)]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PlayerInfo:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(0.21022414, 0.21022414),
+"update": 0,
+"values": [-0.34906584, 0.0]
+}
 
 [sub_resource type="Animation" id="Animation_3gvfd"]
 resource_name = "PlayerInfoOut"
@@ -656,7 +668,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0, 0.2),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(1, 1), Vector2(1.1, 1.1)]
+"values": [Vector2(1, 1), Vector2(0.7, 1.5)]
 }
 
 [sub_resource type="Animation" id="Animation_dpc2c"]
@@ -912,6 +924,18 @@ tracks/20/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Vector2(1.1, 1.1)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("PlayerInfo:rotation")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
 }
 
 [sub_resource type="Animation" id="Animation_6edwv"]
@@ -1721,35 +1745,43 @@ anim_player = NodePath("../AnimationPlayer")
 parameters/Main/Dialogue/current_state = "out"
 parameters/Main/Dialogue/transition_request = ""
 parameters/Main/Dialogue/current_index = 1
+parameters/Main/Dialogue/observer = null
 parameters/Main/Add2/add_amount = 1.0
 parameters/Main/LockOn/current_state = "in"
 parameters/Main/LockOn/transition_request = ""
 parameters/Main/LockOn/current_index = 0
+parameters/Main/LockOn/observer = null
 parameters/Main/Inventory/current_state = "out"
 parameters/Main/Inventory/transition_request = ""
 parameters/Main/Inventory/current_index = 1
+parameters/Main/Inventory/observer = null
 "parameters/Main/Add2 2/add_amount" = 1.0
 "parameters/Main/Add2 3/add_amount" = 1.0
 parameters/Main/Lore/current_state = "out"
 parameters/Main/Lore/transition_request = ""
 parameters/Main/Lore/current_index = 1
+parameters/Main/Lore/observer = null
 parameters/Main/Interact/current_state = "out"
 parameters/Main/Interact/transition_request = ""
 parameters/Main/Interact/current_index = 1
+parameters/Main/Interact/observer = null
 "parameters/Main/Add2 4/add_amount" = 0.0
 "parameters/Main/Add2 5/add_amount" = 1.0
 parameters/Main/Branch/current_state = "out"
 parameters/Main/Branch/transition_request = ""
 parameters/Main/Branch/current_index = 1
+parameters/Main/Branch/observer = null
 "parameters/Main/Add2 6/add_amount" = 1.0
 "parameters/Main/Add2 7/add_amount" = 1.0
 parameters/Main/PlayerInfo/current_state = "in"
 parameters/Main/PlayerInfo/transition_request = ""
 parameters/Main/PlayerInfo/current_index = 0
+parameters/Main/PlayerInfo/observer = null
 "parameters/Main/Add2 9/add_amount" = 1.0
 parameters/Main/ItemCollect/current_state = "out"
 parameters/Main/ItemCollect/transition_request = ""
 parameters/Main/ItemCollect/current_index = 1
+parameters/Main/ItemCollect/observer = null
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1852951004]
 bus = &"UI"

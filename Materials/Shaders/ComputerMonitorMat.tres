@@ -6,4 +6,5 @@
 resource_local_to_scene = true
 render_priority = 0
 shader = ExtResource("1_ivn7k")
-shader_parameter/FloatParameter = 64.0
+shader_parameter/Segments = 64.0
+shader_parameter/EmissiveBoost = 1.2

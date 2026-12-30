@@ -1,0 +1,11 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://dbcoj7lbwrydu"]
+
+[ext_resource type="AudioStream" uid="uid://dv6tmggghsguh" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorseHeadImpact1.wav" id="1_483ak"]
+[ext_resource type="AudioStream" uid="uid://c2mgqxahvkd2k" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorseHeadImpact2.wav" id="2_1r3ev"]
+
+[resource]
+random_pitch = 1.122462
+random_volume_offset_db = 2.0
+streams_count = 2
+stream_0/stream = ExtResource("1_483ak")
+stream_1/stream = ExtResource("2_1r3ev")

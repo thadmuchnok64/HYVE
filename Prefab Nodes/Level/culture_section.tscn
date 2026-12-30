@@ -1299,13 +1299,16 @@ spot_range = 11.138937
 spot_angle = 63.347507
 
 [node name="CeilingLight3" parent="." unique_id=169994049 instance=ExtResource("5_kkshb")]
-transform = Transform3D(100, -8.742274e-06, -8.7422795e-06, 8.742279e-06, 100, 7.549791e-06, 8.742278e-06, -7.5497915e-06, 100, 3.3681607, 7.367433, 26.777708)
+transform = Transform3D(100, -8.742274e-06, -8.7422795e-06, 8.742279e-06, 100, 7.549791e-06, 8.742278e-06, -7.5497915e-06, 100, 3.3681607, 7.367433, 25.304903)
 
-[node name="CeilingLight4" parent="." unique_id=1851371800 instance=ExtResource("5_kkshb")]
-transform = Transform3D(-100, 8.742277e-06, 1.8189894e-12, 8.7422795e-06, 100, 7.549791e-06, 0, 7.5497906e-06, -100, 11.418854, 7.367433, 24.215435)
+[node name="CeilingLight" parent="CeilingLight3/CeilingLightSupport" parent_id_path=PackedInt32Array(169994049, 513434480) index="0" unique_id=1562096865]
+transform = Transform3D(1.0000001, 8.974979e-09, 8.774489e-08, -2.0984302e-08, 0.9904543, 0.13784225, -8.567018e-08, -0.13784225, 0.9904543, 0, 2.7894974e-05, -0.0040600896)
 
 [node name="CeilingLight5" parent="." unique_id=990080774 instance=ExtResource("5_kkshb")]
-transform = Transform3D(100, -8.742274e-06, -8.7422795e-06, 8.742279e-06, 100, 7.549791e-06, 8.742278e-06, -7.5497915e-06, 100, 11.418854, 7.367433, 26.777708)
+transform = Transform3D(100, -8.742274e-06, -8.7422795e-06, 8.742279e-06, 100, 7.549791e-06, 8.742278e-06, -7.5497915e-06, 100, 11.418854, 7.367433, 25.428528)
+
+[node name="CeilingLight" parent="CeilingLight5/CeilingLightSupport" parent_id_path=PackedInt32Array(990080774, 513434480) index="0" unique_id=1562096865]
+transform = Transform3D(1.0000001, 1.2688268e-08, 9.2419725e-08, -2.0942522e-08, 0.9959538, 0.089867815, -9.0905516e-08, -0.089867815, 0.9959538, 0, 2.7894974e-05, -0.0040600896)
 
 [node name="CeilingLight6" parent="." unique_id=1087378128 instance=ExtResource("5_kkshb")]
 transform = Transform3D(-100, 8.742277e-06, 1.8189894e-12, 8.7422795e-06, 100, 7.549791e-06, 0, 7.5497906e-06, -100, 19.976763, 7.367433, 24.215435)
@@ -1659,3 +1662,6 @@ script = ExtResource("18_meo7q")
 audToPlay = ExtResource("21_m676j")
 minTimeForNextSound = 6.0
 maxTimeForNextSound = 24.0
+
+[editable path="CeilingLight3"]
+[editable path="CeilingLight5"]

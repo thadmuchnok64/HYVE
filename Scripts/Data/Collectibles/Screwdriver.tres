@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Collectable" format=3 uid="uid://btbledfptqs72"]
 
-[ext_resource type="ArrayMesh" uid="uid://cwr3178e4jjk0" path="res://Meshes/Items/ScrewDriverMesh.tres" id="1_o413u"]
+[ext_resource type="ArrayMesh" uid="uid://q7k00fibtiba" path="res://Meshes/Items/ScrewDriverMesh.tres" id="1_o413u"]
 [ext_resource type="Texture2D" uid="uid://jt4h2dou5xy6" path="res://Textures/Icons/Weapons/CrowbarIcon.png" id="1_xmkpr"]
 [ext_resource type="Script" uid="uid://crmcnabb76ixv" path="res://Scripts/Data/Collectibles/Collectable.cs" id="2_o413u"]
 

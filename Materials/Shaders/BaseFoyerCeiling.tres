@@ -8,3 +8,4 @@ render_priority = 0
 shader = ExtResource("1_gnplb")
 shader_parameter/MainTex2 = ExtResource("2_gnplb")
 shader_parameter/DepthFade = true
+shader_parameter/EmissiveBoost = 1.0

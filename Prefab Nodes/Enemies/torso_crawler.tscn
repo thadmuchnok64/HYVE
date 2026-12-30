@@ -2428,7 +2428,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46303707, 0.18756586, 0)
 
 [node name="TorsoCrawler" parent="." unique_id=175449300 instance=ExtResource("1_772lt")]
 
-[node name="Skeleton3D" parent="TorsoCrawler/root" parent_id_path=PackedInt32Array(175449300, 1295656937) index="0" unique_id=175117090]
+[node name="Skeleton3D" parent="TorsoCrawler/root" parent_id_path=PackedInt32Array(175449300, 550849358) index="0" unique_id=677907528]
 bones/0/position = Vector3(-0.037526116, 0.14544788, 0.13003875)
 bones/0/rotation = Quaternion(0.9103157, 0.4007551, -0.06309623, 0.0820948)
 bones/0/scale = Vector3(1.0000001, 0.99999994, 0.99999994)
@@ -2620,12 +2620,11 @@ bones/63/position = Vector3(-0.07671934, 0.09812889, 4.677781e-05)
 bones/63/rotation = Quaternion(0.38993198, 0.54630345, 0.24928196, 0.69811475)
 bones/63/scale = Vector3(1.0000001, 1, 1.0000001)
 
-[node name="Hound" parent="TorsoCrawler/root/Skeleton3D" index="0" unique_id=1598990637]
+[node name="Hound" parent="TorsoCrawler/root/Skeleton3D" index="0" unique_id=765637691]
 layers = 4
 material_override = ExtResource("2_d67fp")
 
 [node name="NeckBone" type="BoneAttachment3D" parent="TorsoCrawler/root/Skeleton3D" index="1" unique_id=246938104]
-transform = Transform3D(0.6480923, -0.75095594, 0.12665483, -0.71005917, -0.5357281, 0.45695844, -0.27530304, -0.38608372, -0.8804243, 0.07547261, -0.31556016, 0.1407688)
 bone_name = "neck.x"
 bone_idx = 3
 
@@ -2633,7 +2632,6 @@ bone_idx = 3
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9849193e-10, 0.13079293, -0.16108122)
 
 [node name="BackBone" type="BoneAttachment3D" parent="TorsoCrawler/root/Skeleton3D" index="2" unique_id=1061084960]
-transform = Transform3D(0.969216, 0.012299111, -0.24590455, -0.08171355, -0.9260742, -0.36838716, -0.23225673, 0.37714043, -0.8965609, 0.07339604, -0.15920284, 0.07709285)
 bone_name = "spine_02.x"
 bone_idx = 2
 
@@ -2644,7 +2642,7 @@ transform = Transform3D(0.9999999, 7.450581e-09, 3.7252903e-09, 0, 0.9999999, 0,
 transform = Transform3D(0.71299165, -0.61758643, -0.3320094, 0.5629725, 0.22195597, 0.7961139, -0.41797796, -0.7545345, 0.5059367, -0.038052075, -0.057923667, -0.16155015)
 gi_mode = 2
 
-[node name="AnimationPlayer" parent="TorsoCrawler" index="1" unique_id=939472716]
+[node name="AnimationPlayer" parent="TorsoCrawler" index="1" unique_id=1717384880]
 libraries/ = SubResource("AnimationLibrary_nd8ga")
 
 [node name="AnimationTree" type="AnimationTree" parent="TorsoCrawler" unique_id=1764037801]
@@ -2658,8 +2656,10 @@ parameters/conditions/recoil = false
 parameters/death/OneShot/active = false
 parameters/death/OneShot/internal_active = false
 parameters/death/OneShot/request = 0
+parameters/death/OneShot/observer = null
 parameters/recoil/OneShot/active = false
 parameters/recoil/OneShot/internal_active = false
 parameters/recoil/OneShot/request = 0
+parameters/recoil/OneShot/observer = null
 
 [editable path="TorsoCrawler"]

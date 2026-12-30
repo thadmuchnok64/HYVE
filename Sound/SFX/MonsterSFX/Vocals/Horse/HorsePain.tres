@@ -1,0 +1,17 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://dmnuah018bwib"]
+
+[ext_resource type="AudioStream" uid="uid://daia6g5u6sevt" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorsePain1.wav" id="1_5tjt7"]
+[ext_resource type="AudioStream" uid="uid://cq3fidhvl1dgx" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorsePain2.wav" id="2_snrqx"]
+[ext_resource type="AudioStream" uid="uid://odf5qytxklj8" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorsePain3.wav" id="3_x3f7k"]
+[ext_resource type="AudioStream" uid="uid://bxk3bys4wyxwn" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorsePain4.wav" id="4_ein1b"]
+[ext_resource type="AudioStream" uid="uid://dfg6x7vcstiji" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorsePain5.wav" id="5_hdy37"]
+
+[resource]
+random_pitch = 1.122462
+random_volume_offset_db = 2.0
+streams_count = 5
+stream_0/stream = ExtResource("1_5tjt7")
+stream_1/stream = ExtResource("2_snrqx")
+stream_2/stream = ExtResource("3_x3f7k")
+stream_3/stream = ExtResource("4_ein1b")
+stream_4/stream = ExtResource("5_hdy37")

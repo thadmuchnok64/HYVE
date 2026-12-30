@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Dialogue" format=3 uid="uid://clylnujdwmq0d"]
+[gd_resource type="Resource" format=3 uid="uid://clylnujdwmq0d"]
 
 [ext_resource type="Script" uid="uid://f6usnpgv8asu" path="res://Scripts/Data/Dialogue/Dialogue.cs" id="1_bwsaw"]
 
