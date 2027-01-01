@@ -2,17 +2,16 @@
 
 [ext_resource type="Script" uid="uid://dx8clpb6wdiwl" path="res://Scripts/Entities/Enemies/Rusher/Rusher.cs" id="1_6w0c7"]
 [ext_resource type="AudioStream" uid="uid://jalv32as1hk8" path="res://Sound/SFX/Impacts/HeadBumps.tres" id="2_nuj1i"]
+[ext_resource type="ArrayMesh" uid="uid://cehe72ovid7qi" path="res://Meshes/Characters/Enemies/Rusher/RusherMeshSpineExposed.mesh" id="5_c3sxd"]
 [ext_resource type="AudioStream" uid="uid://dbcoj7lbwrydu" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorseImpact.tres" id="7_3cd68"]
 [ext_resource type="AudioStream" uid="uid://b411divep3jmm" path="res://Sound/SFX/Impacts/HeadBump3.wav" id="8_3cd68"]
 [ext_resource type="PackedScene" uid="uid://b78xs5awfq6e7" path="res://Prefab Nodes/Effects/blood_chunks_Single_narrow.tscn" id="8_mnccp"]
 [ext_resource type="AudioStream" uid="uid://bhym5306ywbf6" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorseAgro.wav" id="8_p85f5"]
 [ext_resource type="AudioStream" uid="uid://dmnuah018bwib" path="res://Sound/SFX/MonsterSFX/Vocals/Horse/HorsePain.tres" id="9_c3sxd"]
 [ext_resource type="PackedScene" uid="uid://css31k4upmb0y" path="res://Prefab Nodes/Effects/scrawny_head.tscn" id="9_rg34r"]
-[ext_resource type="ArrayMesh" uid="uid://d22gfwljhhx6n" path="res://Meshes/Characters/Enemies/Scrawny/ScrawnyHeadless.tres" id="10_54eyv"]
 [ext_resource type="PackedScene" uid="uid://crat431nw3eln" path="res://Prefab Nodes/Effects/blood_chunks.tscn" id="11_uogjc"]
 [ext_resource type="PackedScene" uid="uid://c2bpajyvfiufj" path="res://Prefab Nodes/Effects/blood_chunks_small.tscn" id="12_x6bi7"]
 [ext_resource type="Script" uid="uid://4wevctnfposn" path="res://Scripts/Entities/Enemies/Rusher/HitWallHeadRecoil.cs" id="14_c3sxd"]
-[ext_resource type="Material" uid="uid://clenj1qe38awy" path="res://Meshes/Characters/Enemies/Scrawny/ScrawnyMat.tres" id="18_p85f5"]
 [ext_resource type="Script" uid="uid://dn60qksmgdtgc" path="res://Scripts/Entities/Enemies/IHE_Idle.cs" id="19_hmlkn"]
 [ext_resource type="Script" uid="uid://cx2mdb18nwimt" path="res://Scripts/Entities/Enemies/IHE_Recoil.cs" id="21_8wsk7"]
 [ext_resource type="Script" uid="uid://1hsvwqv6u64n" path="res://Scripts/Entities/Enemies/Rusher/EnemyRushAttack.cs" id="22_2ekps"]
@@ -23,7 +22,7 @@
 [ext_resource type="Script" uid="uid://d1nptl0lpmm8j" path="res://Scripts/Entities/Enemies/EnemyHitBox.cs" id="30_nlne1"]
 [ext_resource type="Script" uid="uid://c1xj313qt8lx3" path="res://Scripts/Entities/Enemies/EnemyMeleeContact.cs" id="34_r8uls"]
 [ext_resource type="AudioStream" uid="uid://yc7s5e605cwt" path="res://Sound/SFX/GoreSFX/BRS_Stab_Meat_Wood_Fork.wav" id="35_lhs0q"]
-[ext_resource type="PackedScene" uid="uid://coj7rjh13s068" path="res://Meshes/Characters/Enemies/Rusher/Rusher.fbx" id="36_x1er5"]
+[ext_resource type="PackedScene" uid="uid://da0g42q08ooai" path="res://Meshes/Characters/Enemies/Rusher/Rusher.fbx" id="36_x1er5"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_37wrs"]
 radius = 0.29003906
@@ -2359,8 +2358,8 @@ meshRoot = NodePath("../Rusher")
 anim = NodePath("../Rusher/AnimationTree")
 startingState = NodePath("../States/IdleState")
 detectionSphere = NodePath("../Area3D")
-meshInstance = NodePath("../Rusher/root/Skeleton3D/Cube_013")
-headlessMesh = ExtResource("10_54eyv")
+meshInstance = NodePath("../Rusher/root/Skeleton3D/Rusher")
+headlessMesh = ExtResource("5_c3sxd")
 bloodSplat = ExtResource("11_uogjc")
 bloodSplatSmall = ExtResource("12_x6bi7")
 sfx = Array[AudioStream]([ExtResource("7_3cd68"), ExtResource("8_3cd68")])
@@ -2449,25 +2448,25 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46303707, 0.18756586, 0)
 
 [node name="Rusher" parent="." unique_id=698293545 instance=ExtResource("36_x1er5")]
 
-[node name="Skeleton3D" parent="Rusher/root" parent_id_path=PackedInt32Array(698293545, 1967176566) index="0" unique_id=591379551]
-bones/0/position = Vector3(-7.186085e-06, -0.31499726, 1.1954751)
-bones/0/rotation = Quaternion(0.9941456, 4.1279945e-05, -0.05601359, -0.09239633)
+[node name="Skeleton3D" parent="Rusher/root" parent_id_path=PackedInt32Array(698293545, 144258179) index="0" unique_id=1433646511]
+bones/0/position = Vector3(-0.00053793564, -0.33458266, 1.2668184)
+bones/0/rotation = Quaternion(0.988672, -0.002493219, -0.058214176, -0.13832094)
 bones/0/scale = Vector3(1, 1.0000001, 1.0000001)
-bones/1/position = Vector3(0.0021656523, 0.17471288, -0.032691464)
-bones/1/rotation = Quaternion(0.16639777, -0.02153078, -0.007037639, 0.9857985)
+bones/1/position = Vector3(0.009978054, 0.21588406, 0.030686062)
+bones/1/rotation = Quaternion(0.10780594, -0.007080801, 0.0009875912, 0.99414635)
 bones/1/scale = Vector3(0.9999999, 1, 1)
-bones/2/position = Vector3(2.6847245e-05, 0.181028, 0.00018285713)
-bones/2/rotation = Quaternion(0.22319277, -0.009671345, -0.002371839, 0.9747235)
+bones/2/position = Vector3(0.0016934825, 0.18579012, 0.011534231)
+bones/2/rotation = Quaternion(0.24539247, -0.00648366, -0.0051354663, 0.9693886)
 bones/2/scale = Vector3(1, 0.9999999, 0.99999994)
-bones/3/position = Vector3(0.0033983523, 0.22544727, -0.0072132945)
-bones/3/rotation = Quaternion(0.07268791, -0.005375951, -0.0013767155, 0.9973393)
+bones/3/position = Vector3(0.006960098, 0.2711647, -0.0147734415)
+bones/3/rotation = Quaternion(0.22377612, -0.029202938, -0.016600575, 0.97406155)
 bones/3/scale = Vector3(1, 1, 1)
 bones/4/position = Vector3(-1.31329454e-20, 0.18094368, 1.0084261e-09)
 bones/4/rotation = Quaternion(0.019330833, -1.6183925e-16, 8.369893e-15, 0.9998132)
 bones/4/scale = Vector3(1, 1, 0.9999998)
-bones/5/position = Vector3(-0.0010342996, 0.1792055, -0.016602047)
-bones/5/rotation = Quaternion(0.08219684, 0.038560715, -0.0036498397, 0.9958632)
-bones/5/scale = Vector3(0.99999994, 1.0000001, 1)
+bones/5/position = Vector3(-0.021538466, 0.15075177, -0.18998104)
+bones/5/rotation = Quaternion(0.057191476, 0.030629741, -0.029011257, 0.9974715)
+bones/5/scale = Vector3(0.99999994, 1.0000002, 1.0000001)
 bones/6/position = Vector3(0.14405833, 0.10255308, 0.15163237)
 bones/6/rotation = Quaternion(0.62081736, 0.16633649, -0.19579163, 0.7406643)
 bones/6/scale = Vector3(1, 1, 0.99999994)
@@ -2475,44 +2474,41 @@ bones/7/position = Vector3(-0.14405833, 0.10255308, 0.15163237)
 bones/7/rotation = Quaternion(0.620389, -0.16835804, 0.1977966, 0.7400335)
 bones/7/scale = Vector3(0.99999994, 1, 1)
 bones/8/position = Vector3(0.19960608, -0.13840027, -5.6442997e-07)
-bones/8/rotation = Quaternion(0.45696855, 0.6181134, -0.04483979, 0.6380478)
+bones/8/rotation = Quaternion(0.46537548, 0.5868406, -0.027997259, 0.66201204)
 bones/8/scale = Vector3(0.9999994, 0.99999577, 0.9999995)
 bones/9/position = Vector3(-1.0196547e-08, -4.36264e-09, -1.551762e-08)
-bones/9/rotation = Quaternion(-9.807516e-08, 0.6198, 1.0296855e-07, 0.7847598)
+bones/9/rotation = Quaternion(-1.2589271e-07, 0.6001225, 1.5216038e-07, 0.7999081)
 bones/9/scale = Vector3(1, 1.0000001, 1.0000001)
 bones/10/position = Vector3(2.62905e-08, 0.61022973, 1.2927398e-08)
-bones/10/rotation = Quaternion(-4.944462e-07, 2.2550894e-07, 0.65094936, 0.7591211)
+bones/10/rotation = Quaternion(-4.220346e-07, 2.1397959e-07, 0.5648852, 0.8251696)
 bones/10/scale = Vector3(1, 1.0000006, 0.9999999)
 bones/11/position = Vector3(8.091204e-09, 0.6471695, -4.770014e-08)
-bones/11/rotation = Quaternion(0.36722553, 0.69901776, -0.589038, 0.17191239)
+bones/11/rotation = Quaternion(0.3402493, 0.71326077, -0.5799621, 0.19782223)
 bones/11/scale = Vector3(0.9999905, 1.0000002, 0.99999964)
 bones/12/position = Vector3(-3.9006398e-08, 0.37311858, 4.852152e-08)
 bones/12/rotation = Quaternion(4.205038e-06, 0.99262935, 0.121189825, 1.1095159e-07)
 bones/12/scale = Vector3(0.99999994, 0.9999998, 0.99999994)
 bones/13/position = Vector3(5.5231617e-08, 0.32358482, 2.907576e-09)
-bones/13/rotation = Quaternion(-2.6256696e-08, 0.039527074, -4.7107402e-08, 0.9992186)
+bones/13/rotation = Quaternion(-3.6234933e-08, 0.03425231, -1.3681088e-07, 0.99941325)
 bones/13/scale = Vector3(0.99999994, 1, 0.9999999)
 bones/14/position = Vector3(-0.19960608, -0.13840027, 5.6442997e-07)
-bones/14/rotation = Quaternion(0.4674145, -0.5334654, -0.03676548, 0.70397913)
+bones/14/rotation = Quaternion(0.47046918, -0.5000483, -0.06739065, 0.7239262)
 bones/14/scale = Vector3(1, 0.99999607, 0.9999996)
 bones/15/position = Vector3(9.843263e-08, 1.4267991e-07, 2.456599e-08)
-bones/15/rotation = Quaternion(1.9717532e-08, -0.5146145, 1.0684448e-07, 0.8574217)
+bones/15/rotation = Quaternion(6.4723096e-08, -0.4717315, 3.591981e-08, 0.88174236)
 bones/15/scale = Vector3(1.0000001, 1.0000004, 1.0000001)
 bones/16/position = Vector3(6.426891e-08, 0.61022985, 3.214701e-08)
-bones/16/rotation = Quaternion(-4.6699412e-07, -1.7561113e-07, -0.6073349, 0.794446)
+bones/16/rotation = Quaternion(-3.4197703e-07, 2.0980439e-08, -0.5065349, 0.8622195)
 bones/16/scale = Vector3(1, 1.0000001, 0.99999994)
 bones/17/position = Vector3(-1.7051457e-08, 0.64716923, -2.0578723e-08)
-bones/17/rotation = Quaternion(-0.35175627, 0.70765126, -0.5830686, -0.18848935)
+bones/17/rotation = Quaternion(-0.31835735, 0.7237571, -0.57222635, -0.21767259)
 bones/17/scale = Vector3(0.9999902, 0.9999998, 0.99999976)
 bones/18/position = Vector3(4.2581334e-08, 0.3731186, -6.960402e-08)
-bones/18/rotation = Quaternion(8.2361777e-07, 0.9926191, 0.121274106, 1.3864745e-06)
+bones/18/rotation = Quaternion(1.0061163e-07, 0.9926147, 0.1213105, 2.4203746e-06)
 bones/18/scale = Vector3(1, 0.9999993, 1)
 bones/19/position = Vector3(-5.168588e-08, 0.32358453, -9.727964e-09)
-bones/19/rotation = Quaternion(3.3141154e-09, -0.035800923, 3.831965e-08, 0.999359)
+bones/19/rotation = Quaternion(-1.8380302e-08, -0.032806903, 8.5588816e-08, 0.99946177)
 bones/19/scale = Vector3(1, 1, 1)
-
-[node name="Cube_013" parent="Rusher/root/Skeleton3D" index="0" unique_id=1823227332]
-material_override = ExtResource("18_p85f5")
 
 [node name="BoneAttachment3D" type="BoneAttachment3D" parent="Rusher/root/Skeleton3D" index="1" unique_id=916933064]
 bone_name = "head.x"
@@ -2686,7 +2682,13 @@ transform = Transform3D(0.99997187, 0.0065258183, 0.0037268177, -0.0067520454, 0
 shape = SubResource("CapsuleShape3D_bdp38")
 debug_color = Color(0.88344264, 0.33353436, 5.7756904e-07, 0.92156863)
 
-[node name="AnimationPlayer" parent="Rusher" index="1" unique_id=1402437012]
+[node name="RusherGore" parent="Rusher/root/Skeleton3D" index="11" unique_id=89862016]
+visible = false
+
+[node name="RusherGore2" parent="Rusher/root/Skeleton3D" index="12" unique_id=1141277375]
+visible = false
+
+[node name="AnimationPlayer" parent="Rusher" index="1" unique_id=1551025796]
 libraries/ = SubResource("AnimationLibrary_qux3h")
 
 [node name="AnimationTree" type="AnimationTree" parent="Rusher" unique_id=377041781]

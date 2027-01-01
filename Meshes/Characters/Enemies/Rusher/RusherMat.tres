@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://baypc22mrj8c2"]
+
+[ext_resource type="Shader" uid="uid://dotqnjoimydtx" path="res://Meshes/Characters/Sierra/CharacterShader3.gdshader" id="1_nj2k6"]
+[ext_resource type="Texture2D" uid="uid://5e7duhaju6vi" path="res://Meshes/Characters/Enemies/Rusher/BulkerSubstance_Bulker_BaseMap.1001.png" id="2_ucml8"]
+[ext_resource type="Texture2D" uid="uid://c5ms8mx40kggu" path="res://Meshes/Characters/Enemies/Rusher/BulkerSubstance_Bulker_Emissive.1001.png" id="3_eptkb"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_nj2k6")
+shader_parameter/Albedo = ExtResource("2_ucml8")
+shader_parameter/Emission = ExtResource("3_eptkb")
+shader_parameter/Emissiveness = 2.775
+shader_parameter/bloodAmount = 0.7
+shader_parameter/mouthEyeCutoffMod = 0.21
+shader_parameter/changeableFaces = false
+shader_parameter/eye = 0
+shader_parameter/mouth = 0
